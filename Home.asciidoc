@@ -19,6 +19,10 @@ The `codegen` project is used to build language support from a basic interface. 
 
 Like https://github.com/vert-x3/codegen[codegen], this project generates files for languages. In this case, it will generate language specific documentation. In the current state, it will only generate documentation for Java, but support for all languages is coming (if they’ve added support).
 
+.https://github.com/vert-x3/codetrans[codetrans]
+
+The `codetrans` project is used to translate Java code source to a target language. The supported Java source is restricted to what can be translated to other languages, such as using only specific Java Apis (like `System.out.println()`, Vert.x Apis (Json, Options)).
+
 === Pluggable implementations
 
 Vert.x itself can use various different components that are pluggable. If you need to use a different component than the default ones, you can implement the components.
