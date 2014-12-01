@@ -42,7 +42,7 @@ The default cluster manager component is https://github.com/vert-x3/vertx-hazelc
 All language projects provide an MVEL template that https://github.com/vert-x3/codegen[codegen] uses to generate a wrapper around the public interfaces in Vert.x that are annotated with `@VertxGen`. To add language support for your favorite language, see https://github.com/vert-x3/codegen[codegen] and the various language implementations listed below.
 
 * https://github.com/vert-x3/vertx-ceylon[Ceylon] - A lot of templating features are used here. If your language can handle types and Futures, have a look over here.
-* https://github.com/vert-x3/vertx-groovy[Groovy] - State unknown
+* https://github.com/vert-x3/vertx-groovy[Groovy] - Should be ready to use
 * https://github.com/vert-x3/vertx-js[JavaScript] - Should be ready to use.
 * https://github.com/vert-x3/vertx-python[Python] - State unknown
 * https://github.com/vert-x3/vertx-scala[Scala] - Under construction
@@ -52,8 +52,8 @@ All language projects provide an MVEL template that https://github.com/vert-x3/c
 Modules in Vert.x 3 are usually done as services. A service provides polyglot APIs and is available through the event bus. ???
 
 * https://github.com/vert-x3/service-proxy[service-proxy] - Generates code for event bus and language support for any module. Module developers need to write a small interface and implement it. The generator will create language support and boilerplate code that users can communicate with the module via the event bus.
-* https://github.com/vert-x3/vertx-service-factory[vertx-service-factory] - For deploying services. ???
-* https://github.com/vert-x3/maven-service-factory[maven-service-factory] - If used, this will try to find modules in a configured maven repository. ???
+* https://github.com/vert-x3/vertx-service-factory[vertx-service-factory] - For packaging services and deploying them at runtime..
+* https://github.com/vert-x3/maven-service-factory[maven-service-factory] - An extension of the `vertx-service-factory` for deploying services from a Maven repository.
 
 === The extension stack
 
@@ -67,12 +67,12 @@ The whole https://github.com/vert-x3/ext[extension stack] hosts a couple of modu
 * https://github.com/vert-x3/ext/tree/master/ext-mysql-postgresql[ext-mysql-postgresql] - A MySQL and PostgreSQL connector that uses https://github.com/mauricio/postgresql-async[Mauricio Linhares MySQL/PostgreSQL driver] to communicate asynchronously with a MySQL and/or PostgreSQL server.
 * https://github.com/vert-x3/ext/tree/master/ext-reactive-streams[ext-reactive-streams] - ???
 * https://github.com/vert-x3/ext/tree/master/ext-routematcher[ext-routematcher] - ???
-* https://github.com/vert-x3/ext/tree/master/ext-rx[ext-rx] - ???
 * https://github.com/vert-x3/ext/tree/master/ext-sockjs[ext-sockjs] - A SockJS service that is used to provide real-time communication between web browsers and a Vert.x server through the event bus.
 
 === Other modules
 
 * https://github.com/vert-x3/apex[vertx-apex] - For your web related needs. It is the future version of Yoke, the express-like framework written for Vert.x 2.
+* https://github.com/vert-x3/vertx-rx[vertx-rx] - Vert.x module adding support for Reactive Extensions (Rx) using the Rx libraries.
 * https://github.com/vert-x3/vertx-jca[vertx-jca] - A JCA resource adapter for Vert.x.
 * https://github.com/vert-x3/vertx-jdbc[vertx-jdbc] - JDBC support for Vert.x. This provides an asynchronous frontend to the blocking JDBC framework. When deploying / using this service, be aware to use a worker.
 
