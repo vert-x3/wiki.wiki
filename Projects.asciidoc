@@ -1,4 +1,4 @@
-= Overview over the various projects under `vert-x3`
+= Overview over the various projects under vert-x3
 
 There are a lot of different projects under the https://github.com/vert-x3[vert-x3] organization. The projects over here are needed to build the whole Vert.x platform with all its language support and extensions. The main project is still under https://github.com/eclipse/vert.x[eclipse/vert.x], which has Vert.x 3 as https://github.com/eclipse/vert.x/tree/master[master] branch and Vert.x 2 under https://github.com/eclipse/vert.x/tree/2.x[2.x].
 
