@@ -47,9 +47,9 @@ All language projects provide an MVEL template that https://github.com/vert-x3/c
 * https://github.com/vert-x3/vertx-python[Python] - State unknown
 * https://github.com/vert-x3/vertx-scala[Scala] - Under construction
 
-=== Modules related
+=== Services
 
-Modules in Vert.x 3 are usually done as services. A service provides polyglot APIs and is available through the event bus. ???
+A service provides polyglot APIs and is available through the event bus. ???
 
 * https://github.com/vert-x3/service-proxy[service-proxy] - Generates code for event bus and language support for any module. Module developers need to write a small interface and implement it. The generator will create language support and boilerplate code that users can communicate with the module via the event bus.
 * https://github.com/vert-x3/vertx-service-factory[vertx-service-factory] - For packaging services and deploying them at runtime..
@@ -57,9 +57,9 @@ Modules in Vert.x 3 are usually done as services. A service provides polyglot AP
 
 ==== The extension stack
 
-These modules are endorsed by Vert.x and will provide all supported languages. Most of them are written in Java and will be maintained by Vert.x 3 team members.
+These modules are endorsed by Vert.x and will provide all supported languages. Most of them are written in Java and will be maintained by the Vert.x extended team.
 
-The whole https://github.com/vert-x3/ext[extension stack] hosts a couple of modules:
+The whole https://github.com/vert-x3/ext[extension stack] hosts several modules:
 
 * https://github.com/vert-x3/ext/tree/master/ext-metrics[ext-metrics] for Metrics support (JMX)
 * https://github.com/vert-x3/ext/tree/master/ext-mongo-embedded-db[ext-mongo-embedded-db] - Uses Flapdoodle to create an in-memory MongoDB on the fly. Used in testing from https://github.com/vert-x3/ext/tree/master/ext-mongo[ext-mongo]
@@ -69,7 +69,7 @@ The whole https://github.com/vert-x3/ext[extension stack] hosts a couple of modu
 * https://github.com/vert-x3/ext/tree/master/ext-routematcher[ext-routematcher] - ???
 * https://github.com/vert-x3/ext/tree/master/ext-sockjs[ext-sockjs] - A SockJS service that is used to provide real-time communication between web browsers and a Vert.x server through the event bus.
 
-==== Other modules
+==== Other services
 
 * https://github.com/vert-x3/apex[vertx-apex] - For your web related needs. It is the future version of Yoke, the express-like framework written for Vert.x 2.
 * https://github.com/vert-x3/vertx-rx[vertx-rx] - Vert.x module adding support for Reactive Extensions (Rx) using the Rx libraries.
