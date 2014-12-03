@@ -1,4 +1,4 @@
-# We should use the follow naming conventions for Vert.x projects
+We should use the follow naming conventions for Vert.x projects
 
 ## For language implementations:
 
