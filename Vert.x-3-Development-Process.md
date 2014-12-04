@@ -22,7 +22,7 @@ Here is the process:
     * New projects must provide a README.md which, at the least, gives an overview of the component.
     * You would be happy to personally use your work in an application upon which your livelihood depended.
 * If you are happy that the work meets the above criteria then submit a pull request against the `master` branch and drop an email on `vertx-dev@googlegroups.com` to ask another developer to review it (or ask them directly).
-* The PR must be reviewed by at least one other developer. Other developers are welcome to make comments on the PR too. The review should be carried out by placing comments on the PR in GitHub. This provides visibility and provides a public record.
+* The PR must be reviewed by at least one other developer. Other developers are welcome to make comments on the PR too. The review should be carried out by placing comments on the PR in GitHub, not by sending private emails or other means. This provides visibility and provides a public record.
 * Review comments will probably require further changes to the code before the PR is accepted. This is *completely normal*. Do not expect PRs to be accepted without further changes. Make those changes and tell the reviewer by adding a comment on the PR that you have made them and are ready for the changes to be reviewed (e.g. @joebloggs hey I made those changes we discussed, can you take a look again?). Do not expect the reviewer to know when you have made any further changes and are ready to have them reviewed without prompting them first.
 * Repeat the above to and fro until there is agreement the work is ready to be merged into master. Once that point is reached, it can be merged.
 * The process is fair and is applied to every developer, *without exception*.
