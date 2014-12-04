@@ -8,7 +8,7 @@ Fundamentally you should be able to infer the guidelines just by looking at the 
 
 ## Indentation
 
-We use a variation of the 1TBS [1TBS (One True Brace Style)](http://en.wikipedia.org/wiki/Indent_style) - this is basically a variatio of K&R style, and is characterised by breaking after the opening brace of a code block, including classes Here is an example:
+We use a variation of the 1TBS [1TBS (One True Brace Style)](http://en.wikipedia.org/wiki/Indent_style) - this is basically a variation of K&R style, and is characterised by breaking after the opening brace of a code block, including classes Here is an example:
 
     class Foo {
       void aMethod(int x) {
