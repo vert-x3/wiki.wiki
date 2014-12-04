@@ -16,7 +16,7 @@ Here is the process:
     * It provides visibility to the other developers, and to the wider community about the approach you are taking. Other developers can make comments on commits and discuss progress. It avoids situations where a developer has spent 2 months working on something behind closed doors before presenting it, only to find out it's taken a completely wrong approach. If you don't push the assumption will be no coding is going on.
     * It provides a backup.
 * After working on your work branch, when you think your code is ready to be merged to master, you need to make sure it meets the following criteria:
-    * It must adhere to the *project code-style guide-lines*. (*)
+    * It must adhere to the project [code style guidelines](https://github.com/vert-x3/issues-and-wiki/wiki/Vert.x-code-style-guidelines).
     * There must be very good test coverage that covers all functionality.
     * The public interface(s) of the component must have JavaDoc that can be used by the docgen tool to generate manual documentation [This requirement won't come into action until docgen is complete]
     * New projects must provide a README.md which, at the least, gives an overview of the component.
