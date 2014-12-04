@@ -1,27 +1,29 @@
 == Overview over the various projects under vert-x3
 
-There are a lot of different projects under the https://github.com/vert-x3[vert-x3] organization. The projects over here are needed to build the whole Vert.x platform with all its language support and extensions. The main project is still under https://github.com/eclipse/vert.x[eclipse/vert.x], which has Vert.x 3 as https://github.com/eclipse/vert.x/tree/master[master] branch and Vert.x 2 under https://github.com/eclipse/vert.x/tree/2.x[2.x].
+There are a lot of different projects under the https://github.com/vert-x3[vert-x3] organization. The projects over here are needed to build the whole Vert.x stack with all its language support and extensions. 
+Vert.x 3.0 is modular you only use the parts that you need.
+The core repository (vertx-core) is still under https://github.com/eclipse/vert.x[eclipse/vert.x], which has Vert.x 3 as https://github.com/eclipse/vert.x/tree/master[master] branch and Vert.x 2 under https://github.com/eclipse/vert.x/tree/2.x[2.x].
 
-Note on the https://github.com/vert-x3/vertx-stack[Stack] project: This is used to pull in all core projects and the whole set of extensions to build the various jars. 
+Note on the https://github.com/vert-x3/vertx-stack[Stack] project: This is used to pull in various parts of the Vert.x stack to create different distributions suited to different needs (full, minimal etc). Many people will not use a Vert.x 3.0 distribution at all as they can pull the Vert.x dependencies directly from Maven Central.
 
-=== Core projects
+=== The Vert.x stack
 
-Vert.x needs these projects for building the platform.
+These projects make up the official Vert.x stack
 
-.https://github.com/eclipse/vert.x[vert.x]
-Vert.x core (this is inside the eclipse organization) with everything essential for the Vert.x CLI and needed jars.
+.https://github.com/eclipse/vert.x[vertx-core]
+Vert.x core - this is inside the eclipse organization. This project includes stuff like the core low-level Vert.x API (things like http, tcp, eventbus etc) and the command line Starter.
 
-.https://github.com/vert-x3/codegen[codegen]
+.https://github.com/vert-x3/vertx-codegen[vertx-codegen]
 
-The `codegen` project is used to build language support from a basic interface. Inside a project that supports all languages, you use a couple of annotations to let codegen know what you want to "translate" into all languages. You write a small interface and codegen uses the provided language templates to generate an implementation in all languages which only delegate to a base implementation provided usually in Java.
+The `vertx-codegen` project is used to build language support from a basic interface. Inside a project that supports all languages, you use a couple of annotations to let codegen know what you want to "translate" into all languages. You write a small interface and codegen uses the provided language templates to generate an implementation in all languages which only delegate to a base implementation provided usually in Java.
 
-.https://github.com/vert-x3/docgen[docgen]
+.https://github.com/vert-x3/vertx-docgen[vertx-docgen]
 
-Like https://github.com/vert-x3/codegen[codegen], this project generates files for languages. In this case, it will generate language specific documentation. In the current state, it will only generate documentation for Java, but support for all languages is coming (if they’ve added support).
+In Vert.x 3.0 the raw documentation is maintained in the Java source files. This project generates asciidoc files and readable documentation (pdf/html) from those source files. This documentation is then used on the web-site and for other uses. It uses `vertx-codetrans` to translate code examples from Java to other languages so we only have to maintain them in Java.
 
-.https://github.com/vert-x3/codetrans[codetrans]
+.https://github.com/vert-x3/vertx-codetrans[vertx-codetrans]
 
-The `codetrans` project is used to translate Java code source to a target language. The supported Java source is restricted to what can be translated to other languages, such as using only specific Java Apis (like `System.out.println()`, Vert.x Apis (Json, Options)).
+This project is used to translate code examples in the documentation to a target language. The supported Java source is restricted to what can be translated to other languages, such as using only specific Java Apis (like `System.out.println()`, Vert.x Apis (Json, Options)).
 
 ==== Pluggable implementations
 
