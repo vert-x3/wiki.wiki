@@ -88,7 +88,7 @@ The following are official services provided in the stack.
 * https://github.com/vert-x3/ext/tree/master/ext-routematcher[ext-routematcher] - ???
 * https://github.com/vert-x3/ext/tree/master/ext-sockjs[ext-sockjs] - A SockJS support that is used to provide real-time communication between web browsers and a Vert.x server through the event bus.
 * https://github.com/vert-x3/vertx-rx[vertx-rx] - Vert.x module adding support for Reactive Extensions (Rx) using the Rx libraries.
-* https://github.com/vert-x3/vertx-jca[vertx-jca] - A JCA resource adapter for Vert.x.
+* https://github.com/vert-x3/vertx-jca[vertx-jca] - A JCA resource adapter for Vert.x -this means you can interoperate with JavaEE application servers (e.g. Wildfly), e.g. by a MDB consuming messages from the Vert.x event bus or by sending messages to the Vert.x event bus from JavaEE components.
 
 === Examples and other repositories
 
