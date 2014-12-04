@@ -1,4 +1,4 @@
-The aim of the development process is to ensure a high quality of code in official Vert.x repositories. That's anything in the Vert.x 2 stack. Every project that's part of that stack must follow the process.
+The aim of the development process is to ensure a high quality of code in official Vert.x repositories. That's anything in the Vert.x 3 stack. Every project that's part of that stack must follow the process.
 
 The main aims of the development process are:
 
