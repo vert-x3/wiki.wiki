@@ -24,7 +24,7 @@ We use a variation of the 1TBS [1TBS (One True Brace Style)](http://en.wikipedia
 
 ## Tab / spaces
 
-We never use tabs, only spaces. Number of spaces an indent is always 2. We use this small number because there's sometimes quite a lot of nested indents in callback based code.
+We never use tabs, only spaces. Number of spaces in an indent is always 2. We use this small number because there's sometimes quite a lot of nested indents in callback based code.
 
 ## Other Whitespace
 
