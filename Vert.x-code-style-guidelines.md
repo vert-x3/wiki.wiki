@@ -4,6 +4,8 @@ Any non Java code should try and remain as to close to them as possible, where a
 
 Our guidelines should be familiar to most developers as they are pretty much the IntelliJ defaults / Oracle codestyle guidelines with some minor changes.
 
+There is codestyle xml file for IntelliJ idea here [here](https://github.com/eclipse/vert.x/blob/master/vertx_code_style.xml)
+
 Fundamentally you should be able to infer the guidelines just by looking at the current code in a `master` branch. However for clarity here they are:
 
 ## Indentation
