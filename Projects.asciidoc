@@ -1,7 +1,7 @@
 == Overview over the various projects under vert-x3
 
 There are a lot of different projects under the https://github.com/vert-x3[vert-x3] organization. The projects over here are needed to build the whole Vert.x stack with all its language support and extensions. 
-Vert.x 3.0 is modular you only use the parts that you need.
+Vert.x 3.0 is modular and you only use the parts that you need.
 The core repository (vertx-core) is still under https://github.com/eclipse/vert.x[eclipse/vert.x], which has Vert.x 3 as https://github.com/eclipse/vert.x/tree/master[master] branch and Vert.x 2 under https://github.com/eclipse/vert.x/tree/2.x[2.x].
 
 Note on the https://github.com/vert-x3/vertx-stack[Stack] project: This is used to pull in various parts of the Vert.x stack to create different distributions suited to different needs (full, minimal etc). Many people will not use a Vert.x 3.0 distribution at all as they can pull the Vert.x dependencies directly from Maven Central.
@@ -27,56 +27,66 @@ This project is used to translate code examples in the documentation to a target
 
 ==== Pluggable implementations
 
-Vert.x itself can use various different components that are pluggable. If you need to use a different component than the default ones, you can implement the components.
+Vert.x itself can use various different components that are pluggable. If you need to use a different component than the default ones, you can implement the SPI.
 
 ===== Cluster-Manager
 
-The default cluster manager component is https://github.com/vert-x3/vertx-hazelcast[vertx-hazelcast]. It is not used to share data between instances - it will only use it to find and connect to other Vert.x instances.
+The default cluster manager component is https://github.com/vert-x3/vertx-hazelcast[vertx-hazelcast]. It is not used to share data between instances - it will only use it to find and connect to other Vert.x instances and to maintain subscription information.
 
 * https://github.com/vert-x3/vertx-hazelcast[vertx-hazelcast] - Uses Hazelcast as a cluster-manager to find and connect to other Vert.x instances.
 
-===== Event-Bus wire protocol
-
-* https://github.com/vert-x3/vertx-eb-wire-protocol[vertx-eb-wire-protocol] - ???
 
 ==== Language projects
 
-All language projects provide an MVEL template that https://github.com/vert-x3/codegen[codegen] uses to generate a wrapper around the public interfaces in Vert.x that are annotated with `@VertxGen`. To add language support for your favorite language, see https://github.com/vert-x3/codegen[codegen] and the various language implementations listed below.
+All language projects provide an MVEL template that https://github.com/vert-x3/vertx-codegen[vertx-codegen] uses to generate a wrapper around the public interfaces in Vert.x that are annotated with `@VertxGen`. To add language support for your favorite language, see https://github.com/vert-x3/vertx-codegen[vertx-codegen] and the various language implementations listed below.
 
-* https://github.com/vert-x3/vertx-ceylon[Ceylon] - A lot of templating features are used here. If your language can handle types and Futures, have a look over here.
-* https://github.com/vert-x3/vertx-groovy[Groovy] - Should be ready to use
-* https://github.com/vert-x3/vertx-js[JavaScript] - Should be ready to use.
-* https://github.com/vert-x3/vertx-python[Python] - State unknown
-* https://github.com/vert-x3/vertx-scala[Scala] - Under construction
+* https://github.com/vert-x3/vertx-lang-ceylon[Ceylon] - A lot of templating features are used here. If your language can handle types and Futures, have a look over here.
+* https://github.com/vert-x3/vertx-lang-groovy[Groovy] - Should be ready to use
+* https://github.com/vert-x3/vertx-lang-js[JavaScript] - Should be ready to use.
+* https://github.com/vert-x3/vertx-lang-python[Python] - State unknown
+* https://github.com/vert-x3/vertx-lang-scala[Scala] - Under construction
 
 === Services
 
-A service provides polyglot APIs and is available through the event bus. ???
+Services can be deployed using a name that does not depend on the implementation details of the service (e.g. class name).
 
-* https://github.com/vert-x3/service-proxy[service-proxy] - Generates code for event bus and language support for any module. Module developers need to write a small interface and implement it. The generator will create language support and boilerplate code that users can communicate with the module via the event bus.
-* https://github.com/vert-x3/vertx-service-factory[vertx-service-factory] - For packaging services and deploying them at runtime..
-* https://github.com/vert-x3/maven-service-factory[maven-service-factory] - An extension of the `vertx-service-factory` for deploying services from a Maven repository.
+Optionally services can also provide rich client-side proxies so you can invoke them without having to manually send messages over the event bus.
+
+* https://github.com/vert-x3/vertx-service-factory[vertx-service-factory] - Defines what a service is and contains the logic for deploying them. Service developers need to write a small interface and implement it.
+* https://github.com/vert-x3/vertx-maven-service-factory[vertx-maven-service-factory] - An extension of the `vertx-service-factory` that allows services to be deployed from a Maven repository at run-time.
+* https://github.com/vert-x3/vertx-service-proxy[vertx-service-proxy] - Generates event bus proxies for services. The generator will create language support and boilerplate code that users can communicate with the module via the event bus.
+
 
 ==== The extension stack
 
-These modules are endorsed by Vert.x and will provide all supported languages. Most of them are written in Java and will be maintained by the Vert.x extended team.
+These components are endorsed by Vert.x and will be usable from all supported languages (we get this for free because of vertx-codegen).
 
-The whole https://github.com/vert-x3/ext[extension stack] hosts several modules:
+There will be many more components in the official stack over time.
 
-* https://github.com/vert-x3/ext/tree/master/ext-metrics[ext-metrics] for Metrics support (JMX)
-* https://github.com/vert-x3/ext/tree/master/ext-mongo-embedded-db[ext-mongo-embedded-db] - Uses Flapdoodle to create an in-memory MongoDB on the fly. Used in testing from https://github.com/vert-x3/ext/tree/master/ext-mongo[ext-mongo]
+===== Services
+
+The following are official services provided in the stack. 
+
 * https://github.com/vert-x3/ext/tree/master/ext-mongo[ext-mongo] - A MongoDB service that can be used to interact with a MongoDB server.
 * https://github.com/vert-x3/ext/tree/master/ext-mysql-postgresql[ext-mysql-postgresql] - A MySQL and PostgreSQL connector that uses https://github.com/mauricio/postgresql-async[Mauricio Linhares MySQL/PostgreSQL driver] to communicate asynchronously with a MySQL and/or PostgreSQL server.
+* https://github.com/vert-x3/vertx-jdbc[vertx-jdbc] - JDBC support for Vert.x. This provides an asynchronous frontend to the blocking JDBC framework. When deploying / using this service, be aware to use a worker.
+* vertx-redis
+* vertx-mail
+* vertx-amqp
+* vertx-workqueue
+* vertx-auth
+
+
+===== Other components
+
+* https://github.com/vert-x3/ext/tree/master/ext-metrics[ext-metrics] for Metrics support (JMX and Event Bus)
+* https://github.com/vert-x3/apex[vertx-apex] - For your web related needs. It is the future version of Yoke, the express-like framework written for Vert.x 2.
+* https://github.com/vert-x3/ext/tree/master/ext-mongo-embedded-db[ext-mongo-embedded-db] - Uses Flapdoodle to create an in-memory MongoDB on the fly. Used in testing from https://github.com/vert-x3/ext/tree/master/ext-mongo[ext-mongo]
 * https://github.com/vert-x3/ext/tree/master/ext-reactive-streams[ext-reactive-streams] - ???
 * https://github.com/vert-x3/ext/tree/master/ext-routematcher[ext-routematcher] - ???
-* https://github.com/vert-x3/ext/tree/master/ext-sockjs[ext-sockjs] - A SockJS service that is used to provide real-time communication between web browsers and a Vert.x server through the event bus.
-
-==== Other services
-
-* https://github.com/vert-x3/apex[vertx-apex] - For your web related needs. It is the future version of Yoke, the express-like framework written for Vert.x 2.
+* https://github.com/vert-x3/ext/tree/master/ext-sockjs[ext-sockjs] - A SockJS support that is used to provide real-time communication between web browsers and a Vert.x server through the event bus.
 * https://github.com/vert-x3/vertx-rx[vertx-rx] - Vert.x module adding support for Reactive Extensions (Rx) using the Rx libraries.
 * https://github.com/vert-x3/vertx-jca[vertx-jca] - A JCA resource adapter for Vert.x.
-* https://github.com/vert-x3/vertx-jdbc[vertx-jdbc] - JDBC support for Vert.x. This provides an asynchronous frontend to the blocking JDBC framework. When deploying / using this service, be aware to use a worker.
 
 === Examples and other repositories
 
