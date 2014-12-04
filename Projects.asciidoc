@@ -63,6 +63,8 @@ These components are endorsed by Vert.x and will be usable from all supported la
 
 There will be many more components in the official stack over time.
 
+You can of course use any community components with Vert.x as well if you wish.
+
 ===== Services
 
 The following are official services provided in the stack. 
