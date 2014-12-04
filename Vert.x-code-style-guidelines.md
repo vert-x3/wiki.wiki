@@ -2,7 +2,7 @@ All Java code code in the `vertx-core` repository or any repositories under the 
 
 Any non Java code should try and remain as to close to them as possible, where appropriate.
 
-Our guidelines should be familiar to most developers as they are pretty much the IntelliJ defaults / Oracle codestyle guidelines with some minor changes.
+Our guidelines should be familiar to most developers as they are pretty much the IntelliJ defaults / Oracle codestyle guidelines with some minor changes. So they're pretty much defacto standard Java code style anyway.
 
 There is codestyle xml file for IntelliJ idea here [here](https://github.com/eclipse/vert.x/blob/master/vertx_code_style.xml)
 
