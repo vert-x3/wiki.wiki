@@ -67,5 +67,5 @@ Not this:
 
 ## Page width
 
-Max page width is 120 chars, not 80. We don't program on green screens or print stuff using dot matrix printers any more.
+Max page width is 120 chars, not 80. We don't program on green screens or print stuff using line printers any more.
 
