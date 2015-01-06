@@ -12,7 +12,7 @@ Issues found during the process:
 
 - the _vertx.version_ property allow a single version to be used and does not meet the mixed versions requirements
 - the _version_ Maven plugin does not fail when the _vertx.version_ property is not change to the release version (for instance on un unreleased dependency the release version does not exist and the property remains to the current snapshot version)
-- the _version_ Maven plugin cannot set a version to a SNAPSHOT property
+- the _version_ Maven plugin cannot set a version to a snapshot value
 
 ## Attempt 2 (current)
 
