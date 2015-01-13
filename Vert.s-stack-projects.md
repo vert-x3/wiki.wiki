@@ -31,6 +31,8 @@ The projects of the current stack (more projects will be part of this stack late
     - vertx-jdbc-service : JDBC service
     - vertx-apex : a set of building blocks for building web applications with Vert.x
 
+![](http://yuml.me/fe2f5dc4)
+
 ## Dependency management
 
 There is one extra project that is not mentioned above whose goal is to centralise the version of the projects. This project is called _vertx-dependencies_ it defines the current versions of the stack via _dependency-management_ sections.
