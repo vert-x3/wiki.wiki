@@ -32,6 +32,7 @@ The projects of the current stack (more projects will be part of this stack late
     - vertx-apex : a set of building blocks for building web applications with Vert.x
 
 ![](http://yuml.me/fe2f5dc4)
+[Update this diagram](http://yuml.me/edit/13f5ca7c)
 
 ## Dependency management
 
