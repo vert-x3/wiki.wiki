@@ -55,3 +55,17 @@ The benefits of this dependency management are:
 
 - we keep the stack versions in a single central place of the project, instead of distributing the versions in each projects
 - each project depends *at most* of a single SNAPSHOT declaration, the SNAPSHOT version of the _vertx-dependencies_ pom. This ease much the release process, since when a release happens, the _vertx-dependencies_ pom is first deployed with all the correct versions, then each project updates its version of the _vertx-dependencies_pom and then can be deployed
+
+## Managing Maven project
+
+In the previous section we explained how we want to maintain dependencies, let's now give the simple rules that stack project need to follow
+
+*a project declare at most a single external snapshot : the _vertx-dependencies_*
+
+- Dependency versions come from this _vertx-dependencies_ definition
+- It is not mandatory, for instance _vertx-codegen_ does not depend on it
+- It include parent pom, the parent pom should be either _vertx-parent_ or _vertx-ext-parent_, such projects are released independently of the stack
+- This includes plugins dependency section: they must not declare dependencies on snapshots
+- On the contrary in a multi module project, the version snapshot needs to be declared, but this is not considered as an *external* dependency (because it is same project)
+
+Keep in mind also that when you do a multi module project, not all your modules should go in the _vertx-dependencies_ defintion. For instance your project can have module for testing purpose (like the _vertx-maven-service-factory_ project)
