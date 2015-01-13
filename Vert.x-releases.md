@@ -25,3 +25,5 @@ Issues found during the process:
     - if we use the _versions_ plugin we are sure this version exists and change should not fail
     - if any project consumed by the project is not released before, then release should fail because the projects depends on a non existing version
 - continue to use the _gradle_ script
+
+[See](https://github.com/vert-x3/issues-and-wiki/wiki/Vert.x-stack-projects) 
