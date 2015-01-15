@@ -38,7 +38,7 @@ The projects of the current stack (more projects will be part of this stack late
 
 There is one extra project that is not mentioned above whose goal is to centralise the version of the projects. This project is called _vertx-dependencies_ it defines the current versions of the stack via _dependency-management_ sections.
 
-Any project consuming an external stack component (i.e not in the same project but via the maven repository) should depends on this component using the maven _dependency_ section. However it must not declare its version, instead the version must be defined by the _vertx-dependencies_ pom. This pom should be consumed by the project using the following declaration:
+Any project consuming an external stack component (i.e not in the same project but via the maven repository) should depends on this component using the maven _dependency_ section. However it must not declare its version, instead the version must be defined by the _vertx-dependencies_ pom. This pom should be consumed by the project using the following declarations:
 
 ~~~
 <dependencyManagement> 
@@ -46,12 +46,20 @@ Any project consuming an external stack component (i.e not in the same project b
     <dependency> 
       <groupId>io.vertx</groupId> 
       <artifactId>vertx-dependencies</artifactId> 
-      <version>3.0.0-SNAPSHOT</version> 
+      <version>${stack.version}</version> 
       <type>pom</type> 
       <scope>import</scope> 
     </dependency> 
   </dependencies> 
 </dependencyManagement> 
+~~~
+
+The _stack.version_ property holds the version of the current stack, this property is managed by the release process that changes when the stack is released. Note that this property can be used for other things such as resource filtering, documentation version, etc...
+
+~~~
+<properties>
+  <stack.version>3.0.0-SNAPSHOT</stack.version>
+</properties>
 ~~~
 
 The benefits of this dependency management are:
@@ -72,3 +80,6 @@ In the previous section we explained how we want to maintain dependencies, let's
 - On the contrary in a multi module project, the version snapshot needs to be declared, but this is not considered as an *external* dependency (because it is same project)
 
 Keep in mind also that when you do a multi module project, not all your modules should go in the _vertx-dependencies_ defintion. For instance your project can have module for testing purpose (like the _vertx-maven-service-factory_ project)
+
+### Stack version property
+
