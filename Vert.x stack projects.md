@@ -34,7 +34,7 @@ The projects of the current stack (more projects will be part of this stack late
 ![](http://yuml.me/fe2f5dc4)
 [Update this diagram](http://yuml.me/edit/13f5ca7c)
 
-## Dependency management
+## Stack versioning and dependency management
 
 There is one extra project that is not mentioned above whose goal is to centralise the version of the projects. This project is called _vertx-dependencies_ it defines the current versions of the stack via _dependency-management_ sections.
 
@@ -82,4 +82,3 @@ In the previous section we explained how we want to maintain dependencies, let's
 Keep in mind also that when you do a multi module project, not all your modules should go in the _vertx-dependencies_ defintion. For instance your project can have module for testing purpose (like the _vertx-maven-service-factory_ project)
 
 ### Stack version property
-
