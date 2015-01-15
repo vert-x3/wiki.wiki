@@ -54,7 +54,7 @@ Any project consuming an external stack component (i.e not in the same project b
 </dependencyManagement> 
 ~~~
 
-The _stack.version_ property holds the version of the current stack, this property is managed by the release process that changes when the stack is released. Note that this property can be used for other things such as resource filtering, documentation version, etc...
+The _stack.version_ property holds the version of the current stack, this property is managed by the release process that changes when the stack is released.
 
 ~~~
 <properties>
@@ -82,3 +82,5 @@ In the previous section we explained how we want to maintain dependencies, let's
 Keep in mind also that when you do a multi module project, not all your modules should go in the _vertx-dependencies_ defintion. For instance your project can have module for testing purpose (like the _vertx-maven-service-factory_ project)
 
 ### Stack version property
+
+The _stack.version_ property is used for controlling the _vertx-dependencies_ version by the release process, it can be used for other things such as resource filtering, documentation version, etc...
