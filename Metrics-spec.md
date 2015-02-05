@@ -12,5 +12,12 @@ The event bus can be used for reporting metrics with a specialised protocol for 
 - remove the dependency of the vertx-metrics project on the monitored system that would increase the complexity of the stack and its version management.
 - provide a polyglot api for reporting metrics.
 
+## Configuration
 
+The base configuration (i.e the minimum required to have metrics reporting) shall be the configuration of a one or several event bus addressed used by the metrics messages.
+
+## Todo
+
+- define the based metrics supported : gauges, meter, etc...
+- define the messages for reporting metrics
 
