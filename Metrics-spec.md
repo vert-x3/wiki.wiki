@@ -1,0 +1,16 @@
+## Description
+
+This spec describes the evolution of the current metrics implementation: only Vert.x core is able to report metrics and we certainly want to extend metrics to more projects like Apex, Mongo, JDBC, etc...
+
+The current metrics architecture requires a tight coupling between the measured system and the reporting system: the reporting system needs to know a set of typed interfaces and provide an implementation reporting to the system. It seems necessary to remove this limitation in order to provide metrics reporting for all Vert.x components but also for user applications.
+
+## Event bus reporting
+
+The event bus can be used for reporting metrics with a specialised protocol for publishing different kind of metrics (meter, gauges), allowing to:
+
+- provide a degree of freedom in the reporting configuration, for instance all reporting could be routed to a node handling metrics globally, or each deployment could handle metrics locally and send them to a central collector.
+- remove the dependency of the vertx-metrics project on the monitored system that would increase the complexity of the stack and its version management.
+- provide a polyglot api for reporting metrics.
+
+
+
