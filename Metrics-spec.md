@@ -21,3 +21,6 @@ The base configuration (i.e the minimum required to have metrics reporting) shal
 - define the based metrics supported : gauges, meter, etc...
 - define the messages for reporting metrics
 
+## Proof of concept
+
+Implement a couple of metrics for Apex for reporting various metrics like Apex sessions, routing, template rendering time, etc...
