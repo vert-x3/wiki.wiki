@@ -20,6 +20,7 @@ The base configuration (i.e the minimum required to have metrics reporting) shal
 
 - define the based metrics supported : gauges, meter, etc...
 - define the messages for reporting metrics
+- provide a polyglot client api for pushing metrics to the event bus
 
 ## Proof of concept
 
