@@ -76,4 +76,4 @@ We use the same layout than for the preview, the `apidocs` is created from the `
 
 Vertx extension can use the `vertx-ext-parent` to take care of most of the task to do for building/archiving documentation.
 
-Some part of the documentation generation can be skipped using the `-DskipDocs` flag to speed up things. Note that the intensive processing is done in the `package` phase, so using the `test` phase will not trigger it.
+TIPS: part of documentation generation can be skipped using the `-DskipDocs` flag to speed up things. Note that the intensive processing is done in the `package` phase, so using the `test` phase will not trigger it.
