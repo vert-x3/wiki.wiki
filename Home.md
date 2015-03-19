@@ -1,6 +1,6 @@
 ## Vert.x 3 wiki index
 
-- [How to submit an issue]()
+- [How to submit an issue](https://github.com/vert-x3/issues-and-wiki/wiki/How-to-submit-an-issue)
 - [Documentation](Documentation)
 - [Project Naming Conventions](https://github.com/vert-x3/issues-and-wiki/wiki/Naming-conventions-for-official-Vert.x-projects)
 - [Development Process](https://github.com/vert-x3/issues-and-wiki/wiki/Development-Process)
