@@ -12,3 +12,7 @@ Kafka
 
 MQTT
 CoAP
+
+## Other
+
+Hystrix
