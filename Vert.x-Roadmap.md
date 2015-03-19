@@ -1,2 +1,3 @@
-1. Build stuff
-2. Profit
+1. Collect underpants
+2. ?
+3. Profit
