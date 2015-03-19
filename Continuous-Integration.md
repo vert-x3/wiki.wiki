@@ -1,0 +1,1 @@
+We have continuous integration builds for all the Vert.x components on [CloudBees](https://vertx.ci.cloudbees.com/view/vert.x-3/) 
