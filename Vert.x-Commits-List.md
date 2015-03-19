@@ -1,0 +1,1 @@
+If you are interested in subscribing to the commits on all Vert.x 3 official repositories you can do [here](https://groups.google.com/forum/?fromgroups#!forum/vertx-commits) 
