@@ -10,3 +10,4 @@
 - [Vert.x stack](https://github.com/vert-x3/issues-and-wiki/wiki/Vert.x-stack-projects)
 - [Vert.x release](https://github.com/vert-x3/issues-and-wiki/wiki/Vert.x-releases)
 - [Continuous Integration](https://github.com/vert-x3/wiki/wiki/Continuous-Integration)
+- [Performance Tuning](https://github.com/vert-x3/wiki/wiki/Performance-Tuning)
