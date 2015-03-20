@@ -9,3 +9,11 @@ All other Vert.x related issues are handled in the relevant GitHub issues of the
 # Submitting an issue
 
 When submitting an issue please make sure you provide a reproducer that allows us to easily reproduce the issue. Not providing a reproducer will probably cause a delay in dealing with your issue or it may be rejected.
+
+# Browsing issues
+
+You can browse all non Vert.x core issues for Vert.x 2.x or Vert.x 3 using the GitHub issues dashboard.
+
+[Issues for Vert.x 2](https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3Avert-x+)
+
+[Issues for Vert.x 3](https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3Avert-x3+)
