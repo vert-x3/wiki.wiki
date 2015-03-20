@@ -1,5 +1,6 @@
 ## Vert.x 3 wiki index
 
+- [Project Information](https://github.com/vert-x3/wiki/wiki/Project-Information)
 - [How to contribute](https://github.com/vert-x3/wiki/wiki/How-to-contribute-to-Vert.x)
 - [Submitting / Handling Issues](https://github.com/vert-x3/issues-and-wiki/wiki/Handling-Issues)
 - [Road-map](https://github.com/vert-x3/issues-and-wiki/wiki/Vert.x-Roadmap)
