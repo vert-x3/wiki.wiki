@@ -1,8 +1,9 @@
 ## Vert.x 3 wiki index
 
+- [How to contribute](https://github.com/vert-x3/wiki/wiki/How-to-contribute-to-Vert.x)
+- [Submitting / Handling Issues](https://github.com/vert-x3/issues-and-wiki/wiki/Handling-Issues)
 - [Road-map](https://github.com/vert-x3/issues-and-wiki/wiki/Vert.x-Roadmap)
 - [Component Wishlist](https://github.com/vert-x3/issues-and-wiki/wiki/Component-Wishlist)
-- [Submitting / Handling Issues](https://github.com/vert-x3/issues-and-wiki/wiki/Handling-Issues)
 - [Project Naming Conventions](https://github.com/vert-x3/issues-and-wiki/wiki/Naming-conventions-for-official-Vert.x-projects)
 - [Development Process](https://github.com/vert-x3/issues-and-wiki/wiki/Development-Process)
 - [Code style guidelines](https://github.com/vert-x3/issues-and-wiki/wiki/Vert.x-code-style-guidelines)
