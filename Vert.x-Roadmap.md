@@ -1,4 +1,4 @@
-## Vert.x 3.0.0-beta1
+## Vert.x 3.0.0-milestone4
 
 ### Language support:
 
@@ -30,7 +30,7 @@
 * Web-site
 * Examples
 
-## Vert.x 3.0.0-beta2
+## Vert.x 3.0.0-milestone5
 
 ### Language Support
 
@@ -45,4 +45,27 @@
 * JGroups cluster manager
 
 * More end-end examples
+* OpenShift example
+
+## Maybe some other milestones then...
+
+## Vert.x 3.0
+
+## Vert.x 3.1
+
+### Language Support:
+
+* Scala
+* Clojure
+* Python
+
+### Components
+
+* MQTT service
+* IoT service
+* JBoss KeyCloak auth provider for auth service
+* Cassandra service
+* Kafka service
+* "Opinionated" configuration of Apex + service (Rails-like, e.g. "Vrails")
+
 
