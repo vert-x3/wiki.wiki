@@ -14,8 +14,8 @@ Support KeyCloak as auth provider
 
 ## IoT
 
-MQTT
-CoAP
+* MQTT
+* CoAP
 
 ## Other
 
