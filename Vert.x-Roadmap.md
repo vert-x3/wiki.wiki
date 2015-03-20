@@ -46,6 +46,7 @@
 * More end-end examples
 * OpenShift example
 * Port work queue
+* OAuth in Apex
 
 ## Maybe some other milestones then...
 
