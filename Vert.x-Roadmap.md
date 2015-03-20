@@ -6,7 +6,7 @@
 * JavaScript (Nashorn)
 * Groovy
 
-### Components
+### Other
 
 * Apex
 * Auth service
@@ -36,7 +36,7 @@
 
 * Ruby (JRuby)
 
-### Components
+### Other
 
 * Redis
 * AMQP client 1.0
@@ -59,7 +59,7 @@
 * Clojure
 * Python
 
-### Components
+### Other
 
 * MQTT service
 * IoT service
@@ -67,5 +67,7 @@
 * Cassandra service
 * Kafka service
 * "Opinionated" configuration of Apex + service (Rails-like, e.g. "Vrails")
+* HTTP2 support
+* Encrypted event bus traffic and authorisation on event bus
 
 
