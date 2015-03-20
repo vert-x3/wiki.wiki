@@ -8,6 +8,10 @@ Cassandra
 
 Kafka
 
+## Security
+
+Support KeyCloak as auth provider
+
 ## IoT
 
 MQTT
