@@ -10,5 +10,5 @@
 - [Performance Tuning](https://github.com/vert-x3/wiki/wiki/Performance-Tuning)
 - [Vert.x Commits List](https://github.com/vert-x3/wiki/wiki/Vert.x-Commits-List)
 - [Vert.x stack](https://github.com/vert-x3/issues-and-wiki/wiki/Vert.x-stack-projects)
-- [Vert.x release](https://github.com/vert-x3/issues-and-wiki/wiki/Vert.x-releases)
-- [Documentation](Documentation)
+- [Vert.x release process](https://github.com/vert-x3/issues-and-wiki/wiki/Vert.x-releases)
+- [How documentation is produced](Documentation)
