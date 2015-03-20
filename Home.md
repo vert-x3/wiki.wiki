@@ -2,7 +2,7 @@
 
 - [Road-map](https://github.com/vert-x3/issues-and-wiki/wiki/Vert.x-Roadmap)
 - [Component Wishlist](https://github.com/vert-x3/issues-and-wiki/wiki/Component-Wishlist)
-- [How to submit an issue](https://github.com/vert-x3/issues-and-wiki/wiki/How-to-submit-an-issue)
+- [Submitting / Handling Issues](https://github.com/vert-x3/issues-and-wiki/wiki/Handling-Issues)
 - [Documentation](Documentation)
 - [Project Naming Conventions](https://github.com/vert-x3/issues-and-wiki/wiki/Naming-conventions-for-official-Vert.x-projects)
 - [Development Process](https://github.com/vert-x3/issues-and-wiki/wiki/Development-Process)
