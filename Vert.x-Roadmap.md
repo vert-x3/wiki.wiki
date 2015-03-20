@@ -43,9 +43,9 @@
 * RabbitMQ client (AMQP 0.9.4)
 * Reactive streams
 * JGroups cluster manager
-
 * More end-end examples
 * OpenShift example
+* Port work queue
 
 ## Maybe some other milestones then...
 
