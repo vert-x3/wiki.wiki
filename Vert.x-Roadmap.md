@@ -58,6 +58,7 @@
 * Scala
 * Clojure
 * Python
+* Ceylon
 
 ### Other
 
