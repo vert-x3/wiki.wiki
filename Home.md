@@ -4,6 +4,7 @@
 - [Submitting / Handling Issues](https://github.com/vert-x3/issues-and-wiki/wiki/Handling-Issues)
 - [Road-map](https://github.com/vert-x3/issues-and-wiki/wiki/Vert.x-Roadmap)
 - [Component Wishlist](https://github.com/vert-x3/issues-and-wiki/wiki/Component-Wishlist)
+- [The Google Groups we use](https://github.com/vert-x3/wiki/wiki/The-google-groups)
 - [Project Naming Conventions](https://github.com/vert-x3/issues-and-wiki/wiki/Naming-conventions-for-official-Vert.x-projects)
 - [Development Process](https://github.com/vert-x3/issues-and-wiki/wiki/Development-Process)
 - [Code style guidelines](https://github.com/vert-x3/issues-and-wiki/wiki/Vert.x-code-style-guidelines)
