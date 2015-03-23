@@ -16,3 +16,4 @@
 - [Project Release Naming Conventions](https://github.com/vert-x3/wiki/wiki/Project-release-naming)
 - [Vert.x release process](https://github.com/vert-x3/issues-and-wiki/wiki/Vert.x-releases)
 - [How documentation is produced](Documentation)
+- [Tuning guide](https://github.com/vert-x3/wiki/wiki/Tuning-guide)
