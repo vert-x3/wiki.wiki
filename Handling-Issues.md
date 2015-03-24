@@ -2,6 +2,10 @@
 
 Issues relating to the [Vert.x core project](https://github.com/eclipse/vert.x) should be submitted in [Eclipse Bugzilla](https://bugs.eclipse.org/bugs/buglist.cgi?component=Core&list_id=6614254&product=Vertx&resolution=---) (the core project is an Eclipse project). You will need an Eclipse login to do that.
 
+# Issues not specific to a particular repository
+
+General Vert.x issues which do not obviously belong to any particular repository should be submitted in the GitHub issues of the [issues repository](https://github.com/vert-x3/issues/issues).
+
 # Other issues
 
 All other Vert.x related issues are handled in the relevant GitHub issues of the particular repository that it pertains to.
