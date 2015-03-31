@@ -23,7 +23,7 @@
 * Service Proxies
 * Maven Service Factory
 * Hazelcast Cluster Manager
-* Codgen
+* Codegen
 * Docgen
 * Codetrans
 * Distro
@@ -58,14 +58,15 @@
 
 * Scala
 * Clojure
-* Python
+* Python (?)
 * Ceylon
 
 ### Other
 
 * MQTT service
-* IoT service
+* CoAP service
 * JBoss KeyCloak auth provider for auth service
+* RHQ integration
 * Cassandra service
 * Kafka service
 * "Opinionated" configuration of Apex + service (Rails-like, e.g. "Vrails")
