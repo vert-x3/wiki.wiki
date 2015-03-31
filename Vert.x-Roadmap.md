@@ -73,5 +73,6 @@
 * "Opinionated" configuration of Apex + service (Rails-like, e.g. "Vrails")
 * HTTP2 support
 * Encrypted event bus traffic and authorisation on event bus
+* Abstract out event bus transport
 
 
