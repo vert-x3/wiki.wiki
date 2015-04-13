@@ -1,4 +1,4 @@
-## Vert.x 3.0.0-milestone4
+## Vert.x 3.0.0-milestone3
 
 ### Language support:
 
@@ -30,7 +30,45 @@
 * Web-site
 * Examples
 
-## Vert.x 3.0.0-milestone5
+## Vert.x 3.0.0-milestone4 (release: 07 April 2015)
+
+* Mail Service : service for sending emails to an mail server via SMTP
+* Core : bug fix to allow worker verticles to send messages
+* Core : Vertx.isClustered() property
+* Apex : now uses /* to match full path
+* Mongo Service : added missing JavaRx API
+* JDBC : getConnection deadlock bug fix
+* Auth Service : API simplifcation make AuthProvider generated class and improve usage of principal/credentials
+* Service Proxy Factory : connection timetout feature
+* Maven Service Factory : service name qualifier support to allow the packaging of multiples services in the same jar
+* Reactive Streams : update to 1.0.0-RC4 reactive-streams
+* RxJava : support for Handler<@DataObject> and Handler<AsyncResult<@DataObject>>
+* RxJava : fix generation of wrong package file name for generated source code
+* RxJava : ContextScheduler now can handle blocking actions
+* Dropwizard Metrics : renamed from Metrics
+* Dropwizard Metrics : HttpRequest URI monitoring is now configurable
+* Dropwizard Metrics : WebSocket reporting support
+* Dropwizard Metrics : Http status code response monitoring
+* Dropwizard Metrics : EventBus monitoring improvements with bytes read/writen and handler metrics
+* Lang Groovy : unwrap GString to String for object arguments - fixing but with EventBus GString usage
+* Lang JS : Improve JS to Java dispatching with usage of method signature to remove dispatch ambiguities between interface and implementation
+
+## Vert.x 3.0.0-milestone5 (release: 04 May 2015)
+
+* Complete email service
+* JRuby implementation
+* 
+
+## Vert.x 3.0.0-milestone6 (release: 28 May 2015)
+
+**Feature complete**
+
+## Vert.x 3.0.0-final (release: 22 June 2015)
+
+* Fix bugs
+* Tweaks
+* Feedback from community
+* Performance tuning
 
 ### Language Support
 
@@ -49,9 +87,6 @@
 * OAuth in Apex
 * OpenShift support
 
-## Maybe some other milestones then...
-
-## Vert.x 3.0
 
 ## Vert.x 3.1
 
