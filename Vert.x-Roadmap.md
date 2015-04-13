@@ -55,38 +55,45 @@
 
 ## Vert.x 3.0.0-milestone5 (release: 04 May 2015)
 
-* Complete email service
+Services:
+
+* Redis
+* AMQP 1.0
+* Email
+* RabbitMQ
+* Work queue
+
+Languages:
+
 * JRuby implementation
-* 
+* Tweak Groovy API
+* Require NPM modules from Node path
+
+* JGroups cluster manager
+* OpenShift example / support
+
+Documentation
+
+* cluster configuration doc
+* finish off core docs
+* vert.x 2 migration doc 
+
+Examples:
+
+* end to end examples - port old vtoons example
+* more database examples - raw jdbc?
+* make sure examples translate ok
 
 ## Vert.x 3.0.0-milestone6 (release: 28 May 2015)
 
 **Feature complete**
-
-## Vert.x 3.0.0-final (release: 22 June 2015)
 
 * Fix bugs
 * Tweaks
 * Feedback from community
 * Performance tuning
 
-### Language Support
-
-* Ruby (JRuby)
-
-### Other
-
-* Redis
-* AMQP client 1.0
-* RabbitMQ client (AMQP 0.9.4)
-* Reactive streams
-* JGroups cluster manager
-* More end-end examples
-* OpenShift example
-* Port work queue
-* OAuth in Apex
-* OpenShift support
-
+## Vert.x 3.0.0-final (release: 22 June 2015)
 
 ## Vert.x 3.1
 
