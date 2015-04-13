@@ -84,16 +84,14 @@ Examples:
 * more database examples - raw jdbc?
 * make sure examples translate ok
 
-## Vert.x 3.0.0-milestone6 (release: 28 May 2015)
+## Vert.x 3.0.0-milestone6 (release: 28 May 2015) **Feature complete**
 
-**Feature complete**
+## Vert.x 3.0.0-final (release: 22 June 2015)
 
 * Fix bugs
 * Tweaks
 * Feedback from community
 * Performance tuning
-
-## Vert.x 3.0.0-final (release: 22 June 2015)
 
 ## Vert.x 3.1
 
