@@ -75,6 +75,8 @@ Languages:
 * Tweak Groovy API
 * Require NPM modules from Node path
 
+Other:
+
 * JGroups cluster manager
 * OpenShift example / support
 
