@@ -55,6 +55,7 @@
 
 ## Vert.x 3.0.0-milestone5 (release: 04 May 2015)
 
+
 Services:
 
 * Redis
@@ -62,6 +63,11 @@ Services:
 * Email
 * RabbitMQ
 * Work queue
+
+Other:
+
+* dynamic service factories from bintray (like maven-service-proxy)
+* maven service factory should support zip artifacts
 
 Languages:
 
