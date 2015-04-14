@@ -58,39 +58,40 @@
 
 Services:
 
-* Redis
-* AMQP 1.0
-* Email
-* RabbitMQ
-* Work queue
+* Redis - 3
+* AMQP 1.0 - 3
+* Email - 1
+* RabbitMQ - 3
+* Work queue - 2
 
 Other:
 
-* dynamic service factories from bintray (like maven-service-proxy)
-* maven service factory should support zip artifacts
+* dynamic service factories from bintray (like maven-service-proxy) - 1
+* maven service factory should support zip artifacts - 1
 
 Languages:
 
-* JRuby implementation
-* Tweak Groovy API
-* Require NPM modules from Node path
+* JRuby implementation (including codetrans) - 1
+* Tweak Groovy API - 1
+* Require NPM modules from Node path - 1
 
 Other:
 
-* JGroups cluster manager
-* OpenShift example / support
+* JGroups cluster manager - 2
+* OpenShift example / support - 1
+* Docker support - 2
 
 Documentation
 
-* cluster configuration doc
-* finish off core docs
-* vert.x 2 migration doc 
+* cluster configuration doc - 1
+* finish off core docs - 1
+* vert.x 2 migration doc  - 2
 
 Examples:
 
-* end to end examples - port old vtoons example
-* more database examples - raw jdbc?
-* make sure examples translate ok
+* end to end examples - port old vtoons example - 1
+* more database examples - raw jdbc? - 1
+* make sure examples translate ok - 1
 
 ## Vert.x 3.0.0-milestone6 (release: 28 May 2015) **Feature complete**
 
