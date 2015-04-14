@@ -58,11 +58,7 @@
 
 Services:
 
-* Redis - 3
-* AMQP 1.0 - 3
 * Email - 1
-* RabbitMQ - 3
-* Work queue - 2
 
 Other:
 
@@ -74,12 +70,6 @@ Languages:
 * JRuby implementation (including codetrans) - 1
 * Tweak Groovy API - 1
 * Require NPM modules from Node path - 1
-
-Other:
-
-* JGroups cluster manager - 2
-* OpenShift example / support - 1
-* Docker support - 2
 
 Documentation
 
@@ -94,6 +84,19 @@ Examples:
 * make sure examples translate ok - 1
 
 ## Vert.x 3.0.0-milestone6 (release: 28 May 2015) **Feature complete**
+
+Services:
+
+* Work queue - 2
+* Redis - 3
+* AMQP 1.0 - 3
+* RabbitMQ - 3
+
+Other:
+
+* JGroups cluster manager - 2
+* OpenShift example / support - 1
+* Docker support - 2
 
 ## Vert.x 3.0.0-final (release: 22 June 2015)
 
