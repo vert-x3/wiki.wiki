@@ -97,6 +97,7 @@ Other:
 * JGroups cluster manager - 2
 * OpenShift example / support - 1
 * Docker support - 2
+* Fabric8 integration/example
 
 ## Vert.x 3.0.0-final (release: 22 June 2015)
 
