@@ -82,6 +82,7 @@ Examples:
 * end to end examples - port old vtoons example - 1
 * more database examples - raw jdbc? - 1
 * make sure examples translate ok - 1
+* tutorials
 
 ## Vert.x 3.0.0-milestone6 (release: 28 May 2015) **Feature complete**
 
