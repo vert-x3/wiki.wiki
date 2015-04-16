@@ -9,5 +9,5 @@
 * 05/14 - Vert.x won the award for "Most Innovative Java Technology" at the JAX Innovation awards
 * 13/11/14 - Vert.x 2.1.5 released
 
-TODO complete this will all releases
+TODO complete this with all releases
 
