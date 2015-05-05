@@ -53,7 +53,7 @@
 * Lang Groovy : unwrap GString to String for object arguments - fixing but with EventBus GString usage
 * Lang JS : Improve JS to Java dispatching with usage of method signature to remove dispatch ambiguities between interface and implementation
 
-## Vert.x 3.0.0-milestone5 (release: 04 May 2015)
+## Vert.x 3.0.0-milestone5 (release: 07 May 2015)
 
 
 Services:
