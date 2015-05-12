@@ -127,10 +127,10 @@ Need more examples:
 * examples of database access
 * examples of using 3rd party APIs
 
-vertx-metrics
+vertx-metrics - JULIEN
 -------------
 
-????????
+
 
 
 
