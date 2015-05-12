@@ -22,7 +22,7 @@ Apex
 
 * Session/Auth refactoring - chase Stephane
 * A few other bugs/issues
-* Implement eventbusbridge events
+* Implement eventbusbridge events - DONE
 
 Codegen
 -------
