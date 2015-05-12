@@ -54,10 +54,11 @@ vertx-hazelcast
 They need to fix this or we would have to refactor Vert.x code to not use
 multimap
 
-http-service=factory
+http-service-factory - JULIEN
 --------------------
 
-all good
+support redirection
+support proxies
 
 maven-service-factory
 ---------------------
