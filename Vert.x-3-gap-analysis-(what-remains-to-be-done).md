@@ -41,7 +41,8 @@
 
 * Http post form example (form fields)
 * Http post file upload example
-* JWT example
+* JWT auth example
+* JDBC auth example
 * Blocking handlers
 * Event bus bridge events
 * CORS example
