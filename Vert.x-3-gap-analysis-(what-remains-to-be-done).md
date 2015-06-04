@@ -61,4 +61,10 @@ Using NPM modules
 
 ### JGroups clustermanager example (demonstrate pluggable cluster managers)
 
+### Maven service factory example
+
+### Service proxy example
+
+
+
 
