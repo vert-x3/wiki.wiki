@@ -34,7 +34,7 @@
 - [ ] Worker verticle example
 - [ ] redeploy example (showing disabling of cache too)
 - [ ] HA example
-- [ ] OSGi metadata
+- [ ] OSGi metadata - in progress (PR submitted)
 
 ### OpenShift examples
 
@@ -43,22 +43,22 @@
 
 ### Fabric8 examples
 
-- [ ] Fabric 8 example
+- [X] Fabric 8 example
 
 ### Web
 
 - [ ] Http post form example (form fields)
 - [ ] Http post file upload example
 - [ ] JWT auth example
-- [ ] Openshift example using the quickstart JDBC auth example
-- [ ] Openshift example using the quickstart Blocking handlers
-- [ ] Openshift example using the quickstart Event bus bridge events
-- [ ] Openshift example using the quickstart CORS example
-- [ ] Openshift example using the quickstart Cookies example
-- [ ] Openshift example using the quickstart Programmatic auth example
-- [ ] Openshift example using the quickstart AngularJS REST example
-- [ ] Openshift example using the quickstart AngularJS eventbusbridge example
-- [ ] Openshift example using the quickstart JDBC web app example
+- [ ] JDBC auth example
+- [ ] Blocking handlers
+- [ ] Event bus bridge events
+- [ ] CORS example
+- [ ] Cookies example
+- [ ] Programmatic auth example
+- [ ] AngularJS REST example
+- [ ] AngularJS eventbusbridge example
+- [ ] JDBC web app example
 
 ### Language specific:
 
@@ -84,14 +84,14 @@ Using NPM modules
 
 ## Mongo client
 
-- [ ] Openshift example using the quickstart Proper date support
-- [ ] Openshift example using the quickstart Support user defined IDs
+- [ ] Proper date support
+- [ ] Support user defined IDs
 
 ## Performance tuning
 
 ## Other
 
-- [ ] Openshift example using the quickstart Page with links to presentations and other Vert.x resources
+- [ ] Page with links to presentations and other Vert.x resources
 
 
 
