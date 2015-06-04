@@ -80,6 +80,7 @@ Using NPM modules
 * Proper date support
 * Support user defined IDs
 
+## Performance tuning
 
 ## Other
 
