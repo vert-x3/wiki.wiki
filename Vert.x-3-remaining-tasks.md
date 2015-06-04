@@ -49,6 +49,9 @@
 * CORS example
 * Cookies example
 * Programmatic auth example
+* AngularJS REST example
+* AngularJS eventbusbridge example
+* JDBC web app example
 
 ### Language specific:
 
