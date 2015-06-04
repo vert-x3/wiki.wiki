@@ -1,0 +1,55 @@
+# V3 gap analysis:
+
+## Web site:
+
+* Tidy up / improve content on home page
+* Code examples on home page
+* Add rest of logos to "Who's using Vert.x?" section
+* Make eclipse and cloudbees logos monochrome on homepage
+* Rejig things on documentation page: Say something about using 3rd party libs and how you can use whatever you want. reference example of using 3rd party lib (with runOnContext) with vert.x
+
+## Documentation
+
+* V2 -> V3 migration guide
+* Trouble shooting clustering
+* Hazelcast clustering config
+* HA docs
+* Running Vert.x from the command line- vertx run arguments
+* Thread safety
+* Security notes
+* Blocking handlers
+* 
+
+## Examples:
+
+### Core
+
+* Worker verticle example
+* redeploy example (showing disabling of cache too)
+* HA example
+
+### OpenShift examples
+
+### Fabric8 examples
+
+### Web
+
+* Http post form example (form fields)
+* Http post file upload example
+* JWT example
+* Blocking handlers
+* Event bus bridge events
+* CORS example
+* Cookies example
+* Programmatic auth example
+
+### Language specific:
+
+#### JS
+
+Using NPM modules
+
+
+### JDBC examples
+
+### Redis examples
