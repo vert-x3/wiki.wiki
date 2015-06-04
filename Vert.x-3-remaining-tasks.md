@@ -75,6 +75,12 @@ Using NPM modules
 
 ### Service proxy example
 
+## Mongo client
+
+* Proper date support
+* Support user defined IDs
+
+
 ## Other
 
 * Page with links to presentations and other Vert.x resources
