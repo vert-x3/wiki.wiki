@@ -7,6 +7,7 @@
 * Add rest of logos to "Who's using Vert.x?" section
 * Make eclipse and cloudbees logos monochrome on homepage
 * Rejig things on documentation page: Say something about using 3rd party libs and how you can use whatever you want. reference example of using 3rd party lib (with runOnContext) with vert.x
+* vertx-awesome repo
 
 ## Documentation
 
@@ -70,6 +71,12 @@ Using NPM modules
 ### Maven service factory example
 
 ### Service proxy example
+
+## Other
+
+* Page with links to presentations and other Vert.x resources
+
+
 
 
 
