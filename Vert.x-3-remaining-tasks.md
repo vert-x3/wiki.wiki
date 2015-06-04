@@ -22,7 +22,7 @@
 - [ ] Web Blocking handlers
 - [ ] Web CORS
 - [ ] Core context docs
-- [ ] Core server sharing docs
+- [ ] Core server sharing docs - in progress PR submitted
 - [ ] Core Http client exception handler docs
 - [ ] Core Asynchronous files - in progress - PR submitted
 - [ ] Core parse tools
