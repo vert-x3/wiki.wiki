@@ -17,7 +17,8 @@
 * Running Vert.x from the command line- vertx run arguments
 * Thread safety
 * Security notes
-* Blocking handlers
+* Web Blocking handlers
+* Web CORS
 * Core context docs
 * Core server sharing docs
 * Core Http client exception handler docs
