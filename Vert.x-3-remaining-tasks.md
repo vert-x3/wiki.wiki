@@ -34,7 +34,7 @@
 - [ ] Worker verticle example
 - [ ] redeploy example (showing disabling of cache too)
 - [ ] HA example
-- [-] OSGi metadata - in progress (PR submitted, PR for examples submitted too)
+- [ ] OSGi metadata - in progress (PR submitted, PR for examples submitted too)
 
 ### OpenShift examples
 
