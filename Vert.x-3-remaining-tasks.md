@@ -53,7 +53,7 @@
 - [ ] JDBC auth example
 - [ ] Blocking handlers
 - [ ] Event bus bridge events
-- [ ] CORS example (Paulo)
+- [X] CORS example
 - [ ] Cookies example (Paulo)
 - [ ] Programmatic auth example
 - [ ] AngularJS REST example (Paulo)
