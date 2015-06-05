@@ -31,7 +31,7 @@
 
 ### Core
 
-- [ ] Worker verticle example
+- [ ] Worker verticle example - in progress (PR submitted)
 - [ ] redeploy example (showing disabling of cache too)
 - [ ] HA example
 - [ ] OSGi metadata - in progress (PR submitted, PR for examples submitted too)
