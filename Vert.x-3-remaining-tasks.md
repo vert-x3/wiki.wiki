@@ -38,8 +38,8 @@
 
 ### OpenShift examples
 
-- [ ] Openshift example using the quickstart - Clement
-- [ ] Openshift example using the cartridge - Clement
+- [ ] Openshift example using the quickstart - in progress (PR submitted)
+- [ ] Openshift example using the cartridge - in progress (PR submitted)
 
 ### Fabric8 examples
 
