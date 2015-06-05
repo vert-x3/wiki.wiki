@@ -53,10 +53,10 @@
 - [ ] JDBC auth example
 - [ ] Blocking handlers
 - [ ] Event bus bridge events
-- [ ] CORS example
-- [ ] Cookies example
+- [ ] CORS example (Paulo)
+- [ ] Cookies example (Paulo)
 - [ ] Programmatic auth example
-- [ ] AngularJS REST example
+- [ ] AngularJS REST example (Paulo)
 - [ ] AngularJS eventbusbridge example
 - [ ] JDBC web app example
 
