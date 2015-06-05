@@ -88,6 +88,10 @@ Using NPM modules
 - [ ] Support user defined IDs
 - [ ] Nested Json Objects https://github.com/vert-x3/vertx-mongo-client/issues/13
 
+## Redis client
+
+* A few outstanding bugs
+
 ## Performance tuning
 
 ## Other
