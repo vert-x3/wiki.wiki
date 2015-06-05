@@ -34,7 +34,7 @@
 - [ ] Worker verticle example
 - [ ] redeploy example (showing disabling of cache too)
 - [ ] HA example
-- [ ] OSGi metadata - in progress (PR submitted)
+- [-] OSGi metadata - in progress (PR submitted, PR for examples submitted too)
 
 ### OpenShift examples
 
@@ -43,7 +43,7 @@
 
 ### Fabric8 examples
 
-- [X] Fabric 8 example
+- [X] Fabric 8 examples
 
 ### Web
 
