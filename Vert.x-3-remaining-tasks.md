@@ -16,7 +16,7 @@
 - [ ] Fix cross linking between docs (e.g. from JDBC docs to SQL Common docs)
 - [ ] Hazelcast clustering config
 - [ ] HA docs
-- [ ] Running Vert.x from the command line- vertx run arguments
+- [ ] Running Vert.x from the command line- vertx run arguments - Clement
 - [ ] Thread safety
 - [ ] Security notes
 - [ ] Web Blocking handlers
