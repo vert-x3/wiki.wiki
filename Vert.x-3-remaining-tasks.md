@@ -16,7 +16,7 @@
 - [ ] Fix cross linking between docs (e.g. from JDBC docs to SQL Common docs)
 - [ ] Hazelcast clustering config
 - [ ] HA docs
-- [ ] Running Vert.x from the command line- vertx run arguments - Clement
+- [ ] Running Vert.x from the command line- vertx run arguments - in progress PR submitted
 - [ ] Thread safety
 - [ ] Security notes
 - [ ] Web Blocking handlers
@@ -31,15 +31,15 @@
 
 ### Core
 
-- [ ] Worker verticle example - in progress (PR submitted)
+- [X] Worker verticle example
 - [ ] redeploy example (showing disabling of cache too)
 - [ ] HA example
-- [ ] OSGi metadata - in progress (PR submitted, PR for examples submitted too)
+- [X] OSGi metadata
 
 ### OpenShift examples
 
-- [ ] Openshift example using the quickstart - in progress (PR submitted)
-- [ ] Openshift example using the cartridge - in progress (PR submitted)
+- [X] Openshift example using the quickstart
+- [X] Openshift example using the cartridge
 
 ### Fabric8 examples
 
