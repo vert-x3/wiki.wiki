@@ -54,7 +54,7 @@
 - [ ] Blocking handlers
 - [ ] Event bus bridge events
 - [X] CORS example
-- [ ] Cookies example (Paulo)
+- [X] Cookies example
 - [ ] Programmatic auth example
 - [ ] AngularJS REST example (Paulo)
 - [ ] AngularJS eventbusbridge example
