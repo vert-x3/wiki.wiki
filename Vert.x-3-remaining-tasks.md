@@ -47,9 +47,9 @@
 
 ### Web
 
-- [ ] Http post form example (form fields)
-- [ ] Http post file upload example
-- [ ] JWT auth example
+- [X] Http post form example (form fields)
+- [X] Http post file upload example
+- [X] JWT auth example
 - [ ] JDBC auth example
 - [ ] Blocking handlers
 - [ ] Event bus bridge events
