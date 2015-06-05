@@ -86,6 +86,7 @@ Using NPM modules
 
 - [ ] Proper date support
 - [ ] Support user defined IDs
+- [ ] Nested Json Objects https://github.com/vert-x3/vertx-mongo-client/issues/13
 
 ## Performance tuning
 
