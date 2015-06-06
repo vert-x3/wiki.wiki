@@ -12,21 +12,21 @@
 ## Documentation
 
 - [ ] V2 -> V3 migration guide
-- [ ] Trouble shooting clustering - Tim
+- [X] Trouble shooting clustering - Tim
 - [ ] Fix cross linking between docs (e.g. from JDBC docs to SQL Common docs)
-- [ ] Hazelcast clustering config - Tim
+- [X] Hazelcast clustering config - Tim
 - [ ] HA docs - Clement
-- [ ] Running Vert.x from the command line- vertx run arguments - in progress PR submitted
-- [ ] Thread safety - Tim
-- [ ] Security notes - Tim
-- [ ] Web Blocking handlers - Tim
+- [X] Running Vert.x from the command line- vertx run arguments - in progress PR submitted
+- [X] Thread safety - Tim
+- [X] Security notes - Tim
+- [X] Web Blocking handlers - Tim
 - [ ] Web CORS
 - [ ] Core context docs
-- [ ] Core server sharing docs - in progress PR submitted
+- [X] Core server sharing docs - in progress PR submitted
 - [ ] Core Http client exception handler docs - Clement
 - [ ] Core Asynchronous files - in progress - PR submitted
 - [ ] Core parse tools
-- [ ] Core logging docs - how to override logging and config files - Tim
+- [X] Core logging docs - how to override logging and config files - Tim
 
 ## Examples:
 
@@ -52,8 +52,8 @@
 - [X] Http post file upload example
 - [X] JWT auth example
 - [ ] JDBC auth example
-- [ ] Blocking handlers - Tim
-- [ ] Event bus bridge events - Tim
+- [X] Blocking handlers - Tim
+- [X] Event bus bridge events - Tim
 - [X] CORS example
 - [X] Cookies example
 - [ ] Programmatic auth example - Paulo 
