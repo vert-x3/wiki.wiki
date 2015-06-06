@@ -52,8 +52,8 @@
 - [X] Http post file upload example
 - [X] JWT auth example
 - [ ] JDBC auth example
-- [ ] Blocking handlers
-- [ ] Event bus bridge events
+- [ ] Blocking handlers - Tim
+- [ ] Event bus bridge events - Tim
 - [X] CORS example
 - [X] Cookies example
 - [ ] Programmatic auth example - Paulo 
