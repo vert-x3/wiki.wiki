@@ -12,9 +12,9 @@
 ## Documentation
 
 - [ ] V2 -> V3 migration guide
-- [ ] Trouble shooting clustering
+- [ ] Trouble shooting clustering - Tim
 - [ ] Fix cross linking between docs (e.g. from JDBC docs to SQL Common docs)
-- [ ] Hazelcast clustering config
+- [ ] Hazelcast clustering config - Tim
 - [ ] HA docs - Clement
 - [ ] Running Vert.x from the command line- vertx run arguments - in progress PR submitted
 - [ ] Thread safety
