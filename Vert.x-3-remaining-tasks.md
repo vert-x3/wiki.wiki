@@ -26,6 +26,7 @@
 - [ ] Core Http client exception handler docs - Clement
 - [ ] Core Asynchronous files - in progress - PR submitted
 - [ ] Core parse tools
+- [ ] Core logging docs - how to override logging and config files
 
 ## Examples:
 
