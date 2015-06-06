@@ -80,7 +80,7 @@
 
 - [ ] Proper date support
 - [ ] Support user defined IDs
-- [ ] Nested Json Objects https://github.com/vert-x3/vertx-mongo-client/issues/13
+- [X] Nested Json Objects https://github.com/vert-x3/vertx-mongo-client/issues/13
 
 ## Redis client
 
