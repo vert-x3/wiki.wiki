@@ -65,23 +65,16 @@
 
 #### JS
 
-Using NPM modules
+- [ ] Using NPM modules
 
+### Other examples
 
-### JDBC examples
-
-### Redis examples
-
-
-### AMQP examples?
-
-### Reactive streams example
-
-### JGroups clustermanager example (demonstrate pluggable cluster managers)
-
-### Maven service factory example
-
-### Service proxy example
+- [ ] JDBC examples
+- [ ] Redis examples
+- [ ] Reactive streams example
+- [ ] clustermanager example (demonstrate pluggable cluster managers)
+- [ ]  Maven service factory example
+- [ ]  Service proxy example
 
 ## Mongo client
 
