@@ -19,7 +19,7 @@
 - [ ] Running Vert.x from the command line- vertx run arguments - in progress PR submitted
 - [ ] Thread safety - Tim
 - [ ] Security notes - Tim
-- [ ] Web Blocking handlers
+- [ ] Web Blocking handlers - Tim
 - [ ] Web CORS
 - [ ] Core context docs
 - [ ] Core server sharing docs - in progress PR submitted
