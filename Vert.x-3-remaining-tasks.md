@@ -33,7 +33,7 @@
 ### Core
 
 - [X] Worker verticle example
-- [ ] redeploy example (showing disabling of cache too) - Tim
+- [X] redeploy example (showing disabling of cache too) - Tim
 - [ ] HA example - Clement
 - [X] OSGi metadata
 
