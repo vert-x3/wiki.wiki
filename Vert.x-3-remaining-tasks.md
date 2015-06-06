@@ -17,8 +17,8 @@
 - [ ] Hazelcast clustering config - Tim
 - [ ] HA docs - Clement
 - [ ] Running Vert.x from the command line- vertx run arguments - in progress PR submitted
-- [ ] Thread safety
-- [ ] Security notes
+- [ ] Thread safety - Tim
+- [ ] Security notes - Tim
 - [ ] Web Blocking handlers
 - [ ] Web CORS
 - [ ] Core context docs
