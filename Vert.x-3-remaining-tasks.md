@@ -24,7 +24,7 @@
 - [ ] Core context docs
 - [X] Core server sharing docs - in progress PR submitted
 - [ ] Core Http client exception handler docs - Clement
-- [ ] Core Asynchronous files - in progress - PR submitted
+- [X] Core Asynchronous files - in progress - PR submitted
 - [ ] Core parse tools
 - [X] Core logging docs - how to override logging and config files - Tim
 
