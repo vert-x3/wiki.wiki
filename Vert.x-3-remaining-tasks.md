@@ -27,6 +27,7 @@
 - [X] Core Asynchronous files - in progress - PR submitted
 - [ ] Core parse tools
 - [X] Core logging docs - how to override logging and config files - Tim
+- [ ] Document cipher suites in the core manual - Julien
 
 ## Examples:
 
