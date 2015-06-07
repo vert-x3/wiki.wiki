@@ -2,11 +2,11 @@
 
 ## Web site:
 
-- [ ] Tidy up / improve content on home page
-- [ ] Code examples on home page
+- [X] Tidy up / improve content on home page - Tim
+- [X] Code examples on home page - Tim
 - [ ] Add rest of logos to "Who's using Vert.x?" section
 - [ ] Make eclipse and cloudbees logos monochrome on homepage
-- [ ] Rejig things on documentation page: Say something about using 3rd party libs and how you can use whatever you want. reference example of using 3rd party lib (with runOnContext) with vert.x
+- [X] Rejig things on documentation page: Say something about using 3rd party libs and how you can use whatever you want.
 - [ ] vertx-awesome repo
 
 ## Documentation
