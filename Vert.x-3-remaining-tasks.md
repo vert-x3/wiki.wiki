@@ -51,7 +51,7 @@
 - [X] Http post form example (form fields)
 - [X] Http post file upload example
 - [X] JWT auth example
-- [ ] JDBC auth example - Tim
+- [ ] JDBC auth example
 - [X] Blocking handlers - Tim
 - [X] Event bus bridge events - Tim
 - [X] CORS example
