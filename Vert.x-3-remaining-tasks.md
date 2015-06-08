@@ -16,15 +16,15 @@
 - [ ] Fix cross linking between docs (e.g. from JDBC docs to SQL Common docs)
 - [X] Hazelcast clustering config - Tim
 - [ ] HA docs - Clement
-- [X] Running Vert.x from the command line- vertx run arguments - in progress PR submitted
+- [X] Running Vert.x from the command line- vertx run arguments
 - [X] Thread safety - Tim
 - [X] Security notes - Tim
 - [X] Web Blocking handlers - Tim
 - [ ] Web CORS
 - [ ] Core context docs
-- [X] Core server sharing docs - in progress PR submitted
+- [X] Core server sharing docs
 - [ ] Core Http client exception handler docs - Clement
-- [X] Core Asynchronous files - in progress - PR submitted
+- [X] Core Asynchronous files
 - [ ] Core parse tools
 - [X] Core logging docs - how to override logging and config files - Tim
 - [ ] Document cipher suites in the core manual - Julien
