@@ -23,7 +23,7 @@
 - [ ] Web CORS
 - [ ] Core context docs
 - [X] Core server sharing docs
-- [ ] Core Http client exception handler docs - Clement
+- [ ] Core Http client exception handler docs - in progress (PR submitted)
 - [X] Core Asynchronous files
 - [ ] Core parse tools
 - [X] Core logging docs - how to override logging and config files - Tim
