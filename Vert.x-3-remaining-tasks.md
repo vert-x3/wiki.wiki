@@ -15,13 +15,13 @@
 - [X] Trouble shooting clustering - Tim
 - [ ] Fix cross linking between docs (e.g. from JDBC docs to SQL Common docs)
 - [X] Hazelcast clustering config - Tim
-- [X] HA docs - in progress (PR submitted)
+- [X] HA docs
 - [X] Running Vert.x from the command line- vertx run arguments
 - [X] Thread safety - Tim
 - [X] Security notes - Tim
 - [X] Web Blocking handlers - Tim
 - [ ] Web CORS
-- [X] Core context docs - in progress (PR submitted)
+- [X] Core context docs
 - [X] Core server sharing docs
 - [X] Core Http client exception handler docs - in progress (PR submitted)
 - [X] Core Asynchronous files
@@ -35,7 +35,7 @@
 
 - [X] Worker verticle example
 - [X] redeploy example (showing disabling of cache too) - Tim
-- [X] HA example - in progress (PR submitted)
+- [X] HA example
 - [X] OSGi metadata
 
 ### OpenShift examples
