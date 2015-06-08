@@ -74,8 +74,8 @@
 - [ ] Redis examples
 - [ ] Reactive streams example
 - [ ] clustermanager example (demonstrate pluggable cluster managers)
-- [ ]  Maven service factory example
-- [ ]  Service proxy example
+- [ ]  Maven service factory example - Clement
+- [ ]  Service proxy example - Clement
 
 ## Mongo client
 
