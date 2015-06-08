@@ -21,7 +21,7 @@
 - [X] Security notes - Tim
 - [X] Web Blocking handlers - Tim
 - [ ] Web CORS
-- [ ] Core context docs - Clement
+- [ ] Core context docs - in progress (PR submitted)
 - [X] Core server sharing docs
 - [ ] Core Http client exception handler docs - in progress (PR submitted)
 - [X] Core Asynchronous files
