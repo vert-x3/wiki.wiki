@@ -60,7 +60,7 @@
 - [ ] Programmatic auth example - Paulo 
 - [X] AngularJS REST example
 - [ ] AngularJS eventbusbridge example (Paulo)
-- [ ] JDBC web app example - Paulo 
+- [X] JDBC web app example - Paulo 
 
 ### Language specific:
 
