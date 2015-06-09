@@ -57,7 +57,7 @@
 - [X] Event bus bridge events - Tim
 - [X] CORS example
 - [X] Cookies example
-- [ ] Programmatic auth example
+- [X] Programmatic auth example
 - [X] AngularJS REST example
 - [X] AngularJS eventbusbridge example
 - [X] JDBC web app example 
