@@ -23,7 +23,7 @@
 - [ ] Web CORS
 - [X] Core context docs
 - [X] Core server sharing docs
-- [X] Core Http client exception handler docs - in progress (PR submitted)
+- [X] Core Http client exception handler docs
 - [X] Core Asynchronous files
 - [ ] Core parse tools
 - [X] Core logging docs - how to override logging and config files - Tim
@@ -76,7 +76,7 @@
 - [ ] Reactive streams example
 - [ ] clustermanager example (demonstrate pluggable cluster managers)
 - [ ]  Maven service factory example - Clement
-- [ ]  Service proxy example - Clement
+- [ ]  Service proxy example - in progress (PR submitted)
 
 ## Mongo client
 
