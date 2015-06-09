@@ -70,6 +70,7 @@
 
 ### Other examples
 
+- [ ] Spring Boot example - show Vert.x (e.g. Apex web app) embedded in a Spring Boot app
 - [ ] JDBC examples
 - [ ] Redis examples
 - [ ] Reactive streams example
