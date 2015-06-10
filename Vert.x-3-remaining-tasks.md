@@ -72,10 +72,10 @@
 
 - [X] Spring Boot example - show Vert.x (e.g. Apex web app) embedded in a Spring Boot app
 - [ ] JDBC examples
-- [ ] Redis examples (Clement)
+- [ ] Redis examples - in progress (PR submitted)
 - [ ] Reactive streams example
 - [ ] clustermanager example (demonstrate pluggable cluster managers)
-- [ ]  Maven service factory example - in progress (PR submitted)
+- [X]  Maven service factory example
 - [X]  Service proxy example
 
 ## Mongo client
