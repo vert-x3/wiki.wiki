@@ -70,13 +70,13 @@
 
 ### Other examples
 
-- [ ] Spring Boot example - show Vert.x (e.g. Apex web app) embedded in a Spring Boot app
+- [X] Spring Boot example - show Vert.x (e.g. Apex web app) embedded in a Spring Boot app
 - [ ] JDBC examples
-- [ ] Redis examples
+- [ ] Redis examples (Clement)
 - [ ] Reactive streams example
 - [ ] clustermanager example (demonstrate pluggable cluster managers)
-- [ ]  Maven service factory example - Clement
-- [ ]  Service proxy example - in progress (PR submitted)
+- [ ]  Maven service factory example - in progress (PR submitted)
+- [X]  Service proxy example
 
 ## Mongo client
 
