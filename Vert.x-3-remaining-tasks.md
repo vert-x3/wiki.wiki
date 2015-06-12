@@ -66,7 +66,7 @@
 
 #### JS
 
-- [ ] Using NPM modules
+- [ ] Using NPM modules (Clement)
 
 ### Other examples
 
