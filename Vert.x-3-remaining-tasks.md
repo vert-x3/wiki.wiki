@@ -71,7 +71,7 @@
 ### Other examples
 
 - [X] Spring Boot example - show Vert.x (e.g. Apex web app) embedded in a Spring Boot app
-- [ ] JDBC examples - Paulo
+- [ ] JDBC examples - Paulo (PR submitted)
 - [ ] Redis examples - in progress (PR submitted)
 - [ ] Reactive streams example
 - [ ] clustermanager example (demonstrate pluggable cluster managers)
