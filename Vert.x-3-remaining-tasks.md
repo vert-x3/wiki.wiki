@@ -29,7 +29,7 @@
 - [X] Core server sharing docs
 - [X] Core Http client exception handler docs
 - [X] Core Asynchronous files
-- [ ] Core parse tools
+- [ ] Core parse tools - Clement, in progress
 - [X] Core logging docs - how to override logging and config files - Tim
 - [X] Document cipher suites in the core manual
 
