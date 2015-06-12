@@ -1,5 +1,9 @@
 # V3 remaining tasks
 
+## Infra and other tasks
+
+
+
 ## Web site:
 
 - [X] Tidy up / improve content on home page - Tim
@@ -66,13 +70,13 @@
 
 #### JS
 
-- [ ] Using NPM modules (Clement)
+- [ ] Using NPM modules (Clement, in progress - PR submitted)
 
 ### Other examples
 
 - [X] Spring Boot example - show Vert.x (e.g. Apex web app) embedded in a Spring Boot app
 - [X] JDBC examples
-- [ ] Redis examples - in progress (PR submitted)
+- [X] Redis examples
 - [ ] Reactive streams example
 - [ ] clustermanager example (demonstrate pluggable cluster managers)
 - [X]  Maven service factory example
