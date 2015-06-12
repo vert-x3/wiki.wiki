@@ -71,7 +71,7 @@
 ### Other examples
 
 - [X] Spring Boot example - show Vert.x (e.g. Apex web app) embedded in a Spring Boot app
-- [ ] JDBC examples
+- [ ] JDBC examples - Paulo
 - [ ] Redis examples - in progress (PR submitted)
 - [ ] Reactive streams example
 - [ ] clustermanager example (demonstrate pluggable cluster managers)
@@ -80,14 +80,14 @@
 
 ## Mongo client
 
-- [ ] Proper date support (Paulo)
+- [ ] Proper date support (Ready needs discussion)
 - [ ] Support user defined IDs (Paulo)
 - [X] Nested Json Objects https://github.com/vert-x3/vertx-mongo-client/issues/13
 
 ## Redis client
 
-- [X] Bug parsing null arrays
-- [X] Handlers not called in context
+- [X] Bug parsing null arrays (PR ready)
+- [X] Handlers not called in context (PR ready)
 
 ## Performance tuning
 
