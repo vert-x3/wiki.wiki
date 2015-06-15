@@ -86,14 +86,14 @@
 
 ## Mongo client
 
-- [ ] Proper date support (Ready needs discussion)
-- [ ] Support user defined IDs (Paulo)
+- [X] Proper date support
+- [X] Support user defined IDs (already does, there are tests for it)
 - [X] Nested Json Objects https://github.com/vert-x3/vertx-mongo-client/issues/13
 
 ## Redis client
 
-- [X] Bug parsing null arrays (PR ready)
-- [X] Handlers not called in context (PR ready)
+- [X] Bug parsing null arrays
+- [X] Handlers not called in context
 
 ## Performance tuning
 
