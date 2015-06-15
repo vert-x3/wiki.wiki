@@ -2,7 +2,9 @@
 
 ## Infra and other tasks
 
-- [ ] Use parent 14 in extension
+- [X] Use parent 14 in extension
+- [ ] Configure vert.x stack to include Redis
+- [ ] Update redis example to remove redis-client copy
 
 ## Web site:
 
@@ -70,7 +72,7 @@
 
 #### JS
 
-- [ ] Using NPM modules (Clement, in progress - PR submitted)
+- [X] Using NPM modules
 
 ### Other examples
 
