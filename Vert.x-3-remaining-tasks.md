@@ -3,8 +3,8 @@
 ## Infra and other tasks
 
 - [X] Use parent 14 in extension
-- [ ] Configure vert.x stack to include Redis
-- [ ] Update redis example to remove redis-client copy
+- [X] Configure vert.x stack to include Redis
+- [X] Update redis example to remove redis-client copy
 
 ## Web site:
 
