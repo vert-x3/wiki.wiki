@@ -28,3 +28,4 @@
 * 26/10/14 - Tim Fox - JavaOne - https://www.youtube.com/watch?v=AhePaf7a6pY
 * 06/11/14 - Tim Fox - GOTO Berlin - https://www.youtube.com/watch?v=EMtoN9wFEOU
 * 23/11/14 - Tim Fox - Philly ETE - http://www.infoq.com/presentations/reactive-apps-vertx
+* 26/06/15 - Bartek Zdanowski - JBCN Conf - https://speakerdeck.com/zdanek/vert-dot-x-3-high-performance-polyglot-application-platform
