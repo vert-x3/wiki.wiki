@@ -109,24 +109,4 @@ Other:
 
 ## Vert.x 3.1
 
-### Language Support:
-
-* Scala
-* Clojure
-* Python (?)
-* Ceylon
-
-### Other
-
-* MQTT service
-* CoAP service
-* JBoss KeyCloak auth provider for auth service
-* RHQ integration
-* Cassandra service
-* Kafka service
-* "Opinionated" configuration of Apex + service (Rails-like, e.g. "Vrails")
-* HTTP2 support
-* Encrypted event bus traffic and authorisation on event bus
-* Abstract out event bus transport
-
-
+TBD
