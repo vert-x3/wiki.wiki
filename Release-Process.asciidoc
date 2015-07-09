@@ -3,7 +3,7 @@ _This page presents the Vert.x Stack release process. It's presented as an order
 
 # Prerequisites
 
-Determine what's come in the task
+Determine what's come in the stack
 
 # Eclipse Release Preparation
 
@@ -12,6 +12,14 @@ Determine what's come in the task
 # Web Site
 
 # Docker
+
+**This step requires that artifacts are published on Maven Central**.
+
+Docker images need to be build and deployed to DockerHub.
+
+1. Checkout the branch corresponding to the released _$version_ 
+2. Built it (`mvn clean install`)
+3. ???? - there is something to do with the tags 
 
 # NPM and WebJars
 
