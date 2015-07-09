@@ -1,0 +1,18 @@
+_This page presents the Vert.x Stack release process. It's presented as an ordered checklist._
+
+
+# Prerequisites
+
+Determine what's come in the task
+
+# Eclipse Release Preparation
+
+# Maven Release Process
+
+# Web Site
+
+# Docker
+
+# NPM and WebJars
+
+# Eclipse release
