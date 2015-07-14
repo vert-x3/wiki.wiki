@@ -109,7 +109,7 @@ The roadmap for the official stack is determined by the Vert.x committers so a c
 
 ## Web site
 
-* Website - Julien Viet
+* Website
 
 
 
