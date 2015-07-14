@@ -38,16 +38,6 @@ If the community believes a new component should be included in the official sta
 
 It is the responsibility of the maintainer to ensure that code quality and documentation of the component is brought to a sufficiently high level to allow its inclusion in the stack.
 
-# Current Vert.x committers
-
-* Tim Fox
-* Julien Viet
-* Clement Escoffier
-* Paulo Lopes
-* Fabio Marinelli
-* Alex Lehmann
-* Rajith Attapattu
-
 # Component maintainers
 
 ## Base
@@ -90,6 +80,7 @@ It is the responsibility of the maintainer to ensure that code quality and docum
 
 * Hazelcast Cluster Manager - Tim Fox
 * JGroups Cluster Manager - Fabio Marinelli
+* Zookeeper cluster manager - Jordan Haltermann / Stream Liu (?)
 
 ## Services
 
