@@ -32,6 +32,12 @@ If there is no Vert.x committer with the necessary skills to maintain a componen
 
 The roadmap for the official stack is determined by the Vert.x committers so a component maintainer should not make any major new features or refactorings that diverge with the current roadmap without first discussing with the other committers.
 
+# Proposing new components for the official stack
+
+If the community believes a new component should be included in the official stack, then this can be proposed to the committer team. A maintainer must also be proposed for the component. The maintainer can be an existing member of the committer team or a new committer can be proposed from the community. Any new committer must pledge to maintain the component as described previously.
+
+It is the responsibility of the maintainer to ensure that code quality and documentation of the component is brought to a sufficiently high level to allow its inclusion in the stack.
+
 # Current Vert.x committers
 
 * Tim Fox
