@@ -1,0 +1,116 @@
+# Official stack
+
+This is the set of components as documented on the vertx.io documentation page:
+
+http://vertx.io/docs/
+
+Most of the components in the official stack will be distributed in one or more of the Vert.x binary distributions.
+
+The Vert.x committer team maintains the official stack and makes sure releases are done on time, bugs are fixed and the quality is maintained at a high level.
+
+# Vert.x committer team
+
+The Vert.x committer team is the set of developers who have made a commitment to maintain one or more components of the official stack.
+
+The Vert.x committer team is formed from developers of the Vert.x community. It is not controlled by any one company or organisation.
+
+New Vert.x committers can be proposed by existing committers and must be voted in by a majority of existing Vert.x committers.
+
+# Official component maintainers
+
+Each component in the Vert.x official stack must be maintained by a Vert.x committer. It is the responsibility of the committer to ensure releases are done on time, bugs are fixed and the quality of the component is maintained at a high level.
+
+The maintainer should review and manage pull requests from the community, and ensure the Eclipse CLA has been signed by any contributor.
+
+The maintainer should be familiar with, and follow the Vert.x development process: https://github.com/vert-x3/wiki/wiki/Development-Process
+
+Components maintainers have push/pull rights to at least the component they are maintainers for.
+
+If a Vert.x committer is not able to commit to maintaining a component they must pass on maintainership to another Vert.x committer.
+
+If there is no Vert.x committer with the necessary skills to maintain a component, then the component should be droppped from the official stack.
+
+The roadmap for the official stack is determined by the Vert.x committers so a component maintainer should not make any major new features or refactorings that diverge with the current roadmap without first discussing with the other committers.
+
+# Current Vert.x committers
+
+* Tim Fox
+* Julien Viet
+* Clement Escoffier
+* Paulo Lopes
+* Fabio Marinelli
+* Alex Lehmann
+* Rajith Attapattu
+
+# Component maintainers
+
+## Base
+
+* Vert.x Core - Tim Fox
+* Vert.x Web
+
+## Data access
+
+* Mongo Client
+* JDBC Client
+* SQL Common
+* Redis Client
+
+## Integration
+
+* SMTP Client - Alex Lehman
+* JCA Adaptor
+* AMQP bridge - Rajith Attapattu
+
+## Auth
+
+* Auth
+
+## Rx / Reactive
+
+* Vert.x Rx - Julien Viet
+* Vert.x Sync - Tim Fox
+* Reactive Streams
+
+## Metrics
+
+* DropWizard Metrics
+
+## Testing
+
+* Vert.x Unit - Julien Viet
+
+## Clustering
+
+* Hazelcast Cluster Manager - Tim Fox
+* JGroups Cluster Manager - Fabio Marinelli
+
+## Services
+
+* Service Factories
+* Service Proxies
+* Maven Service Factory
+* HTTP Service Factory
+
+## Cloud / Docker
+
+* Vert.x OpenShift Cartridge - Clement Escoffier
+* Vert.x Docker Images - Clement Escoffier
+
+## Codegen/docgen
+
+* CodeGen - Julien Viet
+* Docgen - Julien Viet
+* Codetrans - Julien Viet
+
+## Distributions
+
+* Vert.x Stack - Julien Viet
+
+## Web site
+
+* Website - Julien Viet
+
+
+
+
