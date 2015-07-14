@@ -117,6 +117,13 @@ It is the responsibility of the maintainer to ensure that code quality and docum
 
 * Website
 
+## Language implementations
+
+* JavaScript
+* Ruby - Julien Viet
+* Groovy
+* Ceylon - Julien Viet
+
 
 
 
