@@ -53,14 +53,14 @@ It is the responsibility of the maintainer to ensure that code quality and docum
 ## Base
 
 * Vert.x Core - Tim Fox
-* Vert.x Web
+* Vert.x Web - Paulo Lopes
 
 ## Data access
 
 * Mongo Client
 * JDBC Client
 * SQL Common
-* Redis Client
+* Redis Client - Paulo Lopes
 
 ## Integration
 
@@ -115,7 +115,7 @@ It is the responsibility of the maintainer to ensure that code quality and docum
 
 ## Web site
 
-* Website
+* Website - Michel Kraemer 
 
 ## Language implementations
 
