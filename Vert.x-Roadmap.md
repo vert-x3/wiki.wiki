@@ -107,6 +107,23 @@ Other:
 * Feedback from community
 * Performance tuning
 
-## Vert.x 3.1
+## Vert.x 3.1 - Q4 2015
 
-TBD
+* vertx-sync
+* redeploy
+* http2
+* vertx-shell
+* vertx-mysql-postgresql client fixes
+* vertx-amqp
+* dns based discovery (cloud/kubernetes)
+* jgroups cluster manager
+* zookeeper cluster manager
+* simple tcp socket support for eventbusbridge
+* camel integration
+* make event bus *transport* pluggable
+* OAuth support for vertx-web
+* Hawkular metrics support
+* STOMP support
+* improvements to jsonobject/jsonarray date support
+* improvements/refactoring of Starter class
+* ceylon language support 
