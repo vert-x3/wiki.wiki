@@ -122,9 +122,9 @@ Component maintainers are free to delegate work to other members of the Vert.x c
 
 ## Language implementations
 
-* JavaScript
+* JavaScript - Paulo Lopes
 * Ruby - Julien Viet
-* Groovy
+* Groovy - Julien Viet
 * Ceylon - Julien Viet
 
 
