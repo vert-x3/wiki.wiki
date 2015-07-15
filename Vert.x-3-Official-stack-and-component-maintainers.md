@@ -110,6 +110,10 @@ Component maintainers are free to delegate work to other members of the Vert.x c
 
 * Website - Michel Kraemer 
 
+## Examples
+
+* Examples - Clement Escoffier
+
 ## Language implementations
 
 * JavaScript
