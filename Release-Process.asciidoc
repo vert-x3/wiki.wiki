@@ -49,8 +49,6 @@ git commit -m "Releasing ${version}"
 git tag ${version}
 ----
 
-Wait until the vertx-dependencies artifact is available on Maven Central
-
 ## Build all projects
 
 ----
@@ -128,13 +126,17 @@ Docker images need to be build and deployed to DockerHub.
 # NPM and WebJars
 
 **This step requires that artifacts are published on Maven Central**.
-**You need NPM credential and be a collaborator on https://www.npmjs.com/package/vertx3-eventbus-client.**
+**You need NPM credential and be a collaborator on the different project.**
 
-1. Checkout the released tag in vertx-web
-2. Build it with `mvn clean install`
-3. Go to `target/client`
-4. Check that the `package.json` file contains the right metadata and check the `README.md`
-5. Execute `npm publish`
+NPM artifacts:
+* https://www.npmjs.com/package/vertx3-eventbus-client
+* https://www.npmjs.com/package/vertx3-base
+* https://www.npmjs.com/package/vertx3-min
+* https://www.npmjs.com/package/vertx3-full
+
+1. Checkout the released tag in vertx-stack
+2. `cd stack-npm`
+3. Run npm build and deployment using: `mvn clean deploy -Pdeploy-npm`
 
 **To Check**: Do we have to regenerate explicitly the webjar or will it be automatic ?
 
