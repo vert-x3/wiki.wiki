@@ -120,7 +120,7 @@ Other:
 * zookeeper cluster manager - Jordan/Stream (?)
 * simple tcp socket support for eventbusbridge
 * camel integration - Claus Ibsen
-* make event bus *transport* pluggable
+* make event bus *transport* pluggable - Tim
 * OAuth support for vertx-web - Paulo (delegated to Jez?)
 * Hawkular metrics support - Thomas Segismont
 * STOMP support
