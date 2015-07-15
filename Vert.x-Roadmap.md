@@ -110,15 +110,15 @@ Other:
 ## Vert.x 3.1 - Q4 2015
 
 * vertx-sync - Tim
-* redeploy
+* redeploy - Clement
 * http2
 * vertx-shell - Julien (?)
 * vertx-mysql-postgresql client fixes
 * vertx-amqp - Rajith
-* dns based discovery (cloud/kubernetes)
+* dns based discovery (cloud/kubernetes) - Clement
 * jgroups cluster manager - Fabio
 * zookeeper cluster manager - Jordan/Stream (?)
-* simple tcp socket support for eventbusbridge
+* simple tcp socket support for eventbusbridge - Paulo
 * camel integration - Claus Ibsen
 * make event bus *transport* pluggable - Tim
 * OAuth support for vertx-web - Paulo (delegated to Jez?)
