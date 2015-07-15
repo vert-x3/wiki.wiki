@@ -115,7 +115,7 @@ Other:
 * vertx-shell - Julien (?)
 * vertx-mysql-postgresql client fixes
 * vertx-amqp - Rajith
-* dns based discovery (cloud/kubernetes) - Clement
+* dns based discovery (cloud/kubernetes) - James Strachan / Clement
 * jgroups cluster manager - Fabio
 * zookeeper cluster manager - Jordan/Stream (?)
 * simple tcp socket support for eventbusbridge - Paulo
