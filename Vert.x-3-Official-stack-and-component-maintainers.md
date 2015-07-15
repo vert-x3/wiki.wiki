@@ -53,8 +53,8 @@ Component maintainers are free to delegate work to other members of the Vert.x c
 ## Data access
 
 * Mongo Client
-* JDBC Client
-* SQL Common
+* JDBC Client - Paulo Lopes
+* SQL Common - Paulo Lopes
 * Redis Client - Paulo Lopes
 * MySQL/PostgreSQL client - Joern Bernhardt
 
@@ -67,17 +67,17 @@ Component maintainers are free to delegate work to other members of the Vert.x c
 
 ## Auth
 
-* Auth
+* Auth - Paulo Lopes
 
 ## Rx / Reactive
 
 * Vert.x Rx - Julien Viet
 * Vert.x Sync - Tim Fox
-* Reactive Streams
+* Reactive Streams - Tim Fox
 
 ## Metrics
 
-* DropWizard Metrics
+* DropWizard Metrics - Julien Viet
 
 ## Testing
 
@@ -91,10 +91,10 @@ Component maintainers are free to delegate work to other members of the Vert.x c
 
 ## Services
 
-* Service Factories
-* Service Proxies
-* Maven Service Factory
-* HTTP Service Factory
+* Service Factories - Clement Escoffier
+* Service Proxies - Clement Escoffier
+* Maven Service Factory - Clement Escoffier
+* HTTP Service Factory - Clement Escoffier
 
 ## Cloud / Docker
 
@@ -113,7 +113,7 @@ Component maintainers are free to delegate work to other members of the Vert.x c
 
 ## Web site
 
-* Website - Michel Kraemer 
+* Website - Michel Kraemer ?
 
 ## Examples
 
