@@ -101,6 +101,7 @@ Component maintainers are free to delegate work to other members of the Vert.x c
 
 * Vert.x OpenShift Cartridge - Clement Escoffier
 * Vert.x Docker Images - Clement Escoffier
+* Kubernetes/Fabric8 integration - James Strachan
 
 ## Codegen/docgen
 
