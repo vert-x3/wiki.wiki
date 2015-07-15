@@ -38,6 +38,8 @@ If the community believes a new component should be included in the official sta
 
 It is the responsibility of the maintainer to ensure that code quality and documentation of the component is brought to a sufficiently high level to allow its inclusion in the stack.
 
+Component maintainers are free to delegate work to other members of the Vert.x community but the fundamental responsibility is on the maintainer to ensure timeliness and quality of the component.
+
 # Component maintainers
 
 ## Base
