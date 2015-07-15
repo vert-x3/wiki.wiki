@@ -56,6 +56,7 @@ Component maintainers are free to delegate work to other members of the Vert.x c
 * JDBC Client
 * SQL Common
 * Redis Client - Paulo Lopes
+* MySQL/PostgreSQL client - Joern Bernhardt
 
 ## Integration
 
