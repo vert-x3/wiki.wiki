@@ -109,21 +109,21 @@ Other:
 
 ## Vert.x 3.1 - Q4 2015
 
-* vertx-sync
+* vertx-sync - Tim
 * redeploy
 * http2
-* vertx-shell
+* vertx-shell - Julien (?)
 * vertx-mysql-postgresql client fixes
-* vertx-amqp
+* vertx-amqp - Rajith
 * dns based discovery (cloud/kubernetes)
-* jgroups cluster manager
-* zookeeper cluster manager
+* jgroups cluster manager - Fabio
+* zookeeper cluster manager - Jordan/Stream (?)
 * simple tcp socket support for eventbusbridge
-* camel integration
+* camel integration - Claus Ibsen
 * make event bus *transport* pluggable
-* OAuth support for vertx-web
-* Hawkular metrics support
+* OAuth support for vertx-web - Paulo (delegated to Jez?)
+* Hawkular metrics support - Thomas Segismont
 * STOMP support
-* improvements to jsonobject/jsonarray date support
-* improvements/refactoring of Starter class
-* ceylon language support 
+* improvements to jsonobject/jsonarray date support - Paulo
+* improvements/refactoring of Starter class - Clement
+* ceylon language support - Julien
