@@ -63,6 +63,7 @@ Component maintainers are free to delegate work to other members of the Vert.x c
 * SMTP Client - Alex Lehman
 * JCA Adaptor
 * AMQP bridge - Rajith Attapattu
+* Camel bridge - Claus Ibsen
 
 ## Auth
 
