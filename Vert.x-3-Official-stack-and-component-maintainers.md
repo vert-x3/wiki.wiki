@@ -115,7 +115,7 @@ Component maintainers are free to delegate work to other members of the Vert.x c
 
 ## Web site
 
-* Website - Michel Kraemer ?
+* Website - Michel Kramer
 
 ## Examples
 
