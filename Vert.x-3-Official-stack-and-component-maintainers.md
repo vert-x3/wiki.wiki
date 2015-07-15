@@ -78,6 +78,7 @@ Component maintainers are free to delegate work to other members of the Vert.x c
 ## Metrics
 
 * DropWizard Metrics - Julien Viet
+* Hawkular Metrics - Thomas Segismont
 
 ## Testing
 
