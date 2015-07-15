@@ -9,6 +9,7 @@
 - [The Google Groups we use](https://github.com/vert-x3/wiki/wiki/The-google-groups)
 - [Project Naming Conventions](https://github.com/vert-x3/issues-and-wiki/wiki/Naming-conventions-for-official-Vert.x-projects)
 - [Development Process](https://github.com/vert-x3/issues-and-wiki/wiki/Development-Process)
+- [Official component maintainers guide](https://github.com/vert-x3/wiki/wiki/Vert.x-3-Official-stack-and-component-maintainers)
 - [Code style guidelines](https://github.com/vert-x3/issues-and-wiki/wiki/Vert.x-code-style-guidelines)
 - [Continuous Integration](https://github.com/vert-x3/wiki/wiki/Continuous-Integration)
 - [Performance Tuning](https://github.com/vert-x3/wiki/wiki/Performance-Tuning)
