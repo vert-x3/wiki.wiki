@@ -126,9 +126,10 @@ Docker images need to be build and deployed to DockerHub.
 # NPM and WebJars
 
 **This step requires that artifacts are published on Maven Central**.
-**You need NPM credential and be a collaborator on the different project.**
+**You need NPM credential and be a collaborator on the different projects.**
 
 NPM artifacts:
+
 * https://www.npmjs.com/package/vertx3-eventbus-client
 * https://www.npmjs.com/package/vertx3-base
 * https://www.npmjs.com/package/vertx3-min
