@@ -12,6 +12,7 @@
 - [Code style guidelines](https://github.com/vert-x3/issues-and-wiki/wiki/Vert.x-code-style-guidelines)
 - [Continuous Integration](https://github.com/vert-x3/wiki/wiki/Continuous-Integration)
 - [Performance Tuning](https://github.com/vert-x3/wiki/wiki/Performance-Tuning)
+- [Release Process](https://github.com/vert-x3/wiki/wiki/Release-Process)
 - [Vert.x Commits List](https://github.com/vert-x3/wiki/wiki/Vert.x-Commits-List)
 - [Vert.x stack - relationship between projects](https://github.com/vert-x3/issues-and-wiki/wiki/Vert.x-stack-projects)
 - [Project Release Naming Conventions](https://github.com/vert-x3/wiki/wiki/Project-release-naming)
