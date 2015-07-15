@@ -42,9 +42,12 @@ Component maintainers are free to delegate work to other members of the Vert.x c
 
 # Component maintainers
 
-## Base
+## Core
 
 * Vert.x Core - Tim Fox
+
+## Web
+
 * Vert.x Web - Paulo Lopes
 
 ## Data access
