@@ -127,7 +127,7 @@ Component maintainers are free to delegate work to other members of the Vert.x c
 * Ruby - Julien Viet
 * Groovy - Julien Viet
 * Ceylon - Julien Viet
-* Scala - 
+* Scala - Lars Timm, Galder Zamarreno (?)
 * Python - 
 
 
