@@ -88,7 +88,7 @@ Component maintainers are free to delegate work to other members of the Vert.x c
 
 * Hazelcast Cluster Manager - Tim Fox
 * JGroups Cluster Manager - Fabio Marinelli
-* Zookeeper cluster manager - Jordan Haltermann / Stream Liu (?)
+* Zookeeper cluster manager - Jordan Halterman
 
 ## Services
 
@@ -128,7 +128,7 @@ Component maintainers are free to delegate work to other members of the Vert.x c
 * Groovy - Julien Viet
 * Ceylon - Julien Viet
 * Scala - Lars Timm, Galder Zamarreno (?)
-* Python - 
+* Python - Jordan Halterman
 
 
 
