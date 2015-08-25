@@ -107,23 +107,26 @@ Other:
 * Feedback from community
 * Performance tuning
 
-## Vert.x 3.1 - Q4 2015
+## Vert.x 3.1 - 30/09/15
 
 * vertx-sync - Tim
 * redeploy - Clement
-* http2
-* vertx-shell - Julien (?)
 * vertx-mysql-postgresql client fixes
-* vertx-amqp - Rajith
-* dns based discovery (cloud/kubernetes) - James Strachan / Clement
 * jgroups cluster manager - Fabio
 * zookeeper cluster manager - Jordan/Stream (?)
 * simple tcp socket support for eventbusbridge - Paulo
-* camel integration - Claus Ibsen
-* make event bus *transport* pluggable - Tim
-* OAuth support for vertx-web - Paulo (delegated to Jez?)
-* Hawkular metrics support - Thomas Segismont
 * STOMP support
 * improvements to jsonobject/jsonarray date support - Paulo
 * improvements/refactoring of Starter class - Clement
+
+## Vert.x 3.2 - Q4 2015
+
+* http2
+* vertx-shell - Julien (?)
+* vertx-amqp - Rajith
+* dns based discovery (cloud/kubernetes) - James Strachan / Clement
+* camel integration - Claus Ibsen
+* make event bus *transport* pluggable - Tim
+* OAuth support for vertx-web - Paulo (delegated to Jez?)
 * ceylon language support - Julien
+* Hawkular metrics support - Thomas Segismont
