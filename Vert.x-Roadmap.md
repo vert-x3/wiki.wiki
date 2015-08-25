@@ -119,7 +119,7 @@ Other:
 * improvements to jsonobject/jsonarray date support - Paulo
 * improvements/refactoring of Starter class - Clement
 
-## Vert.x 3.2 - Q4 2015
+## Vert.x 3.2 - 30/11/15
 
 * http2
 * vertx-shell - Julien (?)
