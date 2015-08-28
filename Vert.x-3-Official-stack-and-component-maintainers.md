@@ -52,7 +52,7 @@ Component maintainers are free to delegate work to other members of the Vert.x c
 
 ## Data access
 
-* Mongo Client
+* Mongo Client - Martijn Verburg, John Oliver
 * JDBC Client - Paulo Lopes
 * SQL Common - Paulo Lopes
 * Redis Client - Paulo Lopes
