@@ -106,7 +106,13 @@ sh push.sh
 
 # Web Site
 
-TODO
+1. Checkout the `web-site` repository (https://github.com/vert-x3/vertx-web-site).
+2. Edit the main pom.xml file to update the project version, and the `vertx.version` and `vertx.docs.version` variables
+3. Remove hacks if any
+4. Build the web site using: `mvn clean install site`
+5. Test the web site using `gulp watch`
+6. If everything is fine, push your changes and deploy the web site (`mvn clean install site-deploy`)
+
 
 # Docker
 
