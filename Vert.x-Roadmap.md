@@ -113,16 +113,14 @@ Other:
 * redeploy - Clement
 * vertx-mysql-postgresql client fixes
 * jgroups cluster manager - Fabio
-* zookeeper cluster manager - Jordan/Stream (?)
-* simple tcp socket support for eventbusbridge - Paulo
 * STOMP support
 * improvements to jsonobject/jsonarray date support - Paulo
 * improvements/refactoring of Starter class - Clement
+* vertx-shell - Julien (?)
 
 ## Vert.x 3.2 - 30/11/15
 
 * http2
-* vertx-shell - Julien (?)
 * vertx-amqp - Rajith
 * dns based discovery (cloud/kubernetes) - James Strachan / Clement
 * camel integration - Claus Ibsen
@@ -130,3 +128,5 @@ Other:
 * OAuth support for vertx-web - Paulo (delegated to Jez?)
 * ceylon language support - Julien
 * Hawkular metrics support - Thomas Segismont
+* zookeeper cluster manager - Jordan/Stream (?)
+* simple tcp socket support for eventbusbridge - Paulo
