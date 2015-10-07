@@ -124,9 +124,10 @@ Other:
 * vertx-amqp - Rajith
 * dns based discovery (cloud/kubernetes) - James Strachan / Clement
 * camel integration - Claus Ibsen
-* make event bus *transport* pluggable - Tim
-* OAuth support for vertx-web - Paulo (delegated to Jez?)
+* make event bus *transport* pluggable - Tim - initial AMQP impl + classic impl
+* OAuth support for vertx-web - Paulo
 * ceylon language support - Julien
 * Hawkular metrics support - Thomas Segismont
 * zookeeper cluster manager - Jordan/Stream (?)
 * simple tcp socket support for eventbusbridge - Paulo
+* Move out doc generation to separate project - Julien
