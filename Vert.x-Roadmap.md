@@ -112,7 +112,6 @@ Other:
 * vertx-sync - Tim
 * redeploy - Clement
 * vertx-mysql-postgresql client fixes
-* jgroups cluster manager - Fabio
 * STOMP support
 * improvements to jsonobject/jsonarray date support - Paulo
 * improvements/refactoring of Starter class - Clement
@@ -131,3 +130,4 @@ Other:
 * zookeeper cluster manager - Jordan/Stream (?)
 * simple tcp socket support for eventbusbridge - Paulo
 * Move out doc generation to separate project - Julien
+* jgroups cluster manager - Fabio
