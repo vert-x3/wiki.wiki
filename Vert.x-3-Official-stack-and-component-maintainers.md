@@ -64,6 +64,7 @@ Component maintainers are free to delegate work to other members of the Vert.x c
 * JCA Adaptor
 * AMQP bridge - Rajith Attapattu
 * Camel bridge - Claus Ibsen
+* Vert.x-proton - Hiram Chirino
 
 ## Auth
 
