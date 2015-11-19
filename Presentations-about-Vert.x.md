@@ -31,5 +31,5 @@
 * 09/04/15 - Julien Viet - Devoxx France - https://www.parleys.com/tutorial/applications-concurrentes-polyglottes-avec-vert-x
 * 17/04/15 - Julien Viet - Mix-it - http://www.infoq.com/fr/presentations/applications-concurrentes-polyglottes-vertx
 * 26/06/15 - Bartek Zdanowski - JBCN Conf - https://speakerdeck.com/zdanek/vert-dot-x-3-high-performance-polyglot-application-platform
-* - Clement Escoffier/Paulo Lopes - Devoxx BE - https://www.youtube.com/watch?v=qL5BGHPXrac
-* - Clement Escoffier/Paulo Lopes - Devoxx BE - https://www.youtube.com/watch?v=vC1EdeBZl7M
+* 10/11/15 - Clement Escoffier/Paulo Lopes - Devoxx BE - https://www.youtube.com/watch?v=vC1EdeBZl7M
+* 12/11/15 - Clement Escoffier/Paulo Lopes - Devoxx BE - https://www.youtube.com/watch?v=qL5BGHPXrac
