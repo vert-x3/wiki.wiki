@@ -129,3 +129,8 @@ Other:
 * simple tcp socket support for eventbusbridge - Paulo
 * Move out doc generation to separate project - Julien
 * jgroups cluster manager - Fabio
+
+## Vert.x 3.3
+
+* Vert.x AMQP bridge
+* HTTP 2
