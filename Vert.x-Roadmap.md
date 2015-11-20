@@ -119,11 +119,9 @@ Other:
 
 ## Vert.x 3.2 - 30/11/15
 
-* http2
-* vertx-amqp - Rajith
 * dns based discovery (cloud/kubernetes) - James Strachan / Clement
 * camel integration - Claus Ibsen
-* make event bus *transport* pluggable - Tim - initial AMQP impl + classic impl
+* event bus interceptors - allows pluggability of Event bus
 * OAuth support for vertx-web - Paulo
 * ceylon language support - Julien
 * Hawkular metrics support - Thomas Segismont
