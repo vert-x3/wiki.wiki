@@ -1,3 +1,6 @@
+**Important: This page has been replaced by http://vertx.io/materials/**
+
+
 ## Here is a list of presentations about Vert.x
 
 * 01/12/11 - SpringOne keynote 2011 - features Tim Fox - http://www.infoq.com/presentations/SpringOne-2GX-Keynote-Next-Generation-Applications
