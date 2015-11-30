@@ -40,9 +40,11 @@ It is the responsibility of the maintainer to ensure that code quality and docum
 
 Component maintainers are free to delegate work to other members of the Vert.x community but the fundamental responsibility is on the maintainer to ensure timeliness and quality of the component.
 
-# Vert.x platform lead
+# Vert.x project lead
 
 Tim Fox
+
+The project lead has the power to resolve disputes and determine direction if committers cannot come to a concensus on an approach to take.
 
 # Component maintainers
 
