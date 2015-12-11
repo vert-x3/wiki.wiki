@@ -126,6 +126,9 @@ Other:
 * Simple tcp socket support for eventbusbridge - Paulo
 * Move out doc generation to separate project - Julien
 * JGroups cluster manager - Fabio
+* New Stack Manager
+* New resolver for the maven service factory
+
 
 ## Vert.x 3.3
 
