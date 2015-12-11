@@ -119,18 +119,20 @@ Other:
 
 ## Vert.x 3.2 - 30/11/15
 
-* event bus interceptors - allows pluggability of Event bus
+* Event bus interceptors - allows pluggability of Event bus - Tim
 * OAuth support for vertx-web - Paulo
-* ceylon language support - Julien
+* Ceylon language support - Julien
+* Vert.x Shell Http terminal + other improvements - Julien 
 * Hawkular metrics support - Thomas Segismont
-* zookeeper cluster manager - Jordan/Stream (?)
-* simple tcp socket support for eventbusbridge - Paulo
+* Simple tcp socket support for eventbusbridge - Paulo
 * Move out doc generation to separate project - Julien
-* jgroups cluster manager - Fabio
+* JGroups cluster manager - Fabio
 
 ## Vert.x 3.3
 
 * Vert.x AMQP bridge
 * HTTP 2
-* dns based discovery (cloud/kubernetes) - James Strachan / Clement
-* camel integration - Claus Ibsen
+* Async DNS
+* DNS based discovery (cloud/kubernetes) - James Strachan / Clement
+* Camel integration - Claus Ibsen
+* Zookeeper cluster manager - Jordan/Stream (?)
