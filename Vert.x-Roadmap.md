@@ -119,7 +119,6 @@ Other:
 
 ## Vert.x 3.2 - 30/11/15
 
-* Event bus interceptors - allows pluggability of Event bus - Tim
 * OAuth support for vertx-web - Paulo
 * Ceylon language support - Julien
 * Vert.x Shell Http terminal + other improvements - Julien 
@@ -130,6 +129,7 @@ Other:
 
 ## Vert.x 3.3
 
+* Event bus interceptors - allows pluggability of Event bus - Tim
 * Vert.x AMQP bridge
 * HTTP 2
 * Async DNS
