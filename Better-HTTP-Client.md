@@ -17,3 +17,4 @@ This page lists the feature we would like to have in a "higher-level" HTTP clien
 * custom HTTP method
 * Concept of "request" that can be reused (call(request))
 * Pipe ?
+* Shell command "a la" HTTPIE
