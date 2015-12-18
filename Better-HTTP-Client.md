@@ -6,7 +6,7 @@ This page lists the feature we would like to have in a "higher-level" HTTP clien
 * manage retry and retry policy
 * manage redirect (number of redirect, always follow, cycle detection...)
 * cookie store
-* interceptors to intercept request and response
+* interceptors to intercept requests and responses - interceptors can change headers, content, target...
 * authenticator 
 * streaming
 * web sockets
