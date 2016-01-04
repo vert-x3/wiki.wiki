@@ -71,6 +71,7 @@ The project lead has the power to resolve disputes and determine direction if co
 * AMQP bridge - Rajith Attapattu
 * Camel bridge - Claus Ibsen
 * Vert.x-proton - Hiram Chirino
+* Vert.x RabbitMQ Client - Paul Klein
 
 ## Auth
 
