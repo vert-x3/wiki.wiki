@@ -42,7 +42,7 @@ Component maintainers are free to delegate work to other members of the Vert.x c
 
 # Vert.x project lead
 
-Tim Fox
+Julien Viet
 
 The project lead has the power to resolve disputes and determine direction if committers cannot come to a concensus on an approach to take.
 
