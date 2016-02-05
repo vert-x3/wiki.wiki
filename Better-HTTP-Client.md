@@ -19,3 +19,4 @@ This page lists the feature we would like to have in a "higher-level" HTTP clien
 * SSL
 * Pipe ?
 * Shell command "a la" HTTPIE
+* Request should be replayable, i.e one can create a specific request and run it several times. The use case is to be able to create Observable<Response> that will run the request upon subscription of the Observable. The current RxJava programming model with the HttpClient does not provide that. 
