@@ -139,7 +139,6 @@ You need to have valid credentials. Create them using: `npm adduser`. Once added
 **NPM artifacts:**
 
 * https://www.npmjs.com/package/vertx3-eventbus-client
-* https://www.npmjs.com/package/vertx3-base
 * https://www.npmjs.com/package/vertx3-min
 * https://www.npmjs.com/package/vertx3-full
 
