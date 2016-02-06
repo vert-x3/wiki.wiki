@@ -1,12 +1,54 @@
-## Vert.x 3.3
+This document present the Vert.x projects global roadmap for the next releases (and previous).
 
-* Event bus interceptors - allows pluggability of Event bus - Tim
-* Vert.x AMQP bridge
-* HTTP 2
-* Async DNS
-* DNS based discovery (cloud/kubernetes) - James Strachan / Clement
-* Camel integration - Claus Ibsen
-* Zookeeper cluster manager - Jordan/Stream (?)
+# Next Release : Vert.x 3.3.0 - ~ May 2016
+
+### Vert.x AMQP bridge
+
+Provide an event bus bridge to interact with AMQP. Messages from specific event bus addresses would be propagated to AMQP and vice-versa.
+
+*Issue*: https://github.com/vert-x3/issues/issues/94
+
+### HTTP 2 support
+
+Add support for HTTP 2 in vert.x core for HTTP server and client
+
+*Issue*: https://github.com/vert-x3/issues/issues/21
+
+### Asynchronous DNS resolution
+
+Right now, the DNS lookup is blocking. This is problematic when the lookup is made in the event loop and when the DNS resolution takes time. 
+
+*Issue*: https://github.com/vert-x3/issues/issues/95
+
+### Improved cluster member discovery
+
+The cluster member discovery is now limited to multicast or unicast (require a list of known member). In some environment such as Docker or Kubernates, these discovery mechanisms cannot be used. This issue is about extending the member discovery to allow ease the integration with Docker and Kubernates.
+
+*Issue*: https://github.com/vert-x3/issues/issues/13
+
+### Camel integration
+
+Ability to reuse camel endpoints from inside Vertx; by using the Vertx event bus. i.e. so Camel endpoints appears to Vertx users as just another set of event bus endpoints.
+
+*Issue*: https://github.com/vert-x3/issues/issues/15
+
+### Vert.x 2 - 3 event bus bridge
+
+To ease the migration from Vert.x 2 to Vert.x 3, we should provide a bidirectional event bus bridge. 
+
+*Issue*: https://github.com/vert-x3/issues/issues/96
+
+### Security and Performance tests
+
+This issue is about analyzing the potential security flaw from Vert.x and performance bottleneck. This includes, obviously, the implementation of the Techempower benchmarks and Thor (web socket).
+
+*Issue*: https://github.com/vert-x3/issues/issues/97
+
+# Older releases
+
+## Vert.x 3.2.1 - 05/02/2016 
+
+* Bug fix releases
 
 ## Vert.x 3.2 - 30/11/15
 
