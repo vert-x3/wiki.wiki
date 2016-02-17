@@ -6,7 +6,7 @@ Different Metrics SPI implementations ended up in creating similar code for:
 - gathering collected data
 - sending data to a remote system (Hawkular, OpenTSDB, ... etc)
 
-It would be useful to create a new common module (vertx-metrics?) to share the maintenance effort.
+It would be useful to create a new common module (vertx-metrics?) to share the maintenance effort. And of course it would greatly reduce the effort needed to create a new SPI implementation.
 
 This module would also provide common configuration classes (scheduler, sender config, uri matchers for filtering) to make it easier for users to switch the Metrics SPI provider.
 
