@@ -1,0 +1,19 @@
+# Create a new common module
+
+Different Metrics SPI implementations ended up in creating similar code for:
+- uri matchers (used to filter HTTP "useful" endpoints)
+- scheduling metric collection
+- gathering collected data
+- sending data to a remote system (Hawkular, OpenTSDB, ... etc)
+
+It would be useful to create a new common module (vertx-metrics?) to share the maintenance effort.
+
+This module would also provide common configuration classes (scheduler, sender config, uri matchers for filtering) to make it easier for users to switch the Metrics SPI provider.
+
+# Business Metrics support
+
+_vertx-hawkular-metrics_ has the so-called "Metrics event bus bridge" which allows users to send gauge or counter data over the event bus.
+
+This mechanism could be standardized across Metrics SPI implementations. A service proxy can be added for ease of use.
+
+Vert.x stack components could leverage the event bus bridge to publish their own metrics.
