@@ -1,10 +1,11 @@
 # Create a new common module
 
 Different Metrics SPI implementations ended up in creating similar code for:
-- uri matchers (used to filter HTTP "useful" endpoints)
 - scheduling metric collection
+- build metrics from SPI events
 - gathering collected data
 - sending data to a remote system (Hawkular, OpenTSDB, ... etc)
+- uri matchers (used to filter HTTP "useful" endpoints)
 
 It would be useful to create a new common module (vertx-metrics?) to share the maintenance effort. And of course it would greatly reduce the effort needed to create a new SPI implementation.
 
