@@ -19,3 +19,16 @@ We would like to have choices, the end user should be able to use what she think
 # What we're planning to do
 
 Implement a simple HTTP Rest client to communicate with Keycloak using the async http client from Vert.x and model the API using the vertx-auth.common.
+
+The KeyCloak impl should provides a way to perform authenticated requests against a server which is secured by Keycloak.
+
+This client can either authenticate on a user's behalf, or use a  grant obtained through other means, e.g.:
+
+* username
+* password
+
+or:
+
+* existing token
+
+Configuration should be the location of the keycloak.json file and all communication between this impl and Keycloak over the REST API.
