@@ -96,7 +96,8 @@ The project lead has the power to resolve disputes and determine direction if co
 
 * Hazelcast Cluster Manager - Tim Fox
 * JGroups Cluster Manager - Fabio Marinelli
-* Zookeeper cluster manager - Jordan Halterman
+* Zookeeper Cluster Manager - Jordan Halterman
+* Apache Ignite Cluster Manager - Andrey Gura
 
 ## Services
 
@@ -137,7 +138,6 @@ The project lead has the power to resolve disputes and determine direction if co
 * Ceylon - Julien Viet
 * Scala - Lars Timm
 * Python - Jordan Halterman
-
 
 
 
