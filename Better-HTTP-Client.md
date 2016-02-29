@@ -13,7 +13,7 @@ This page lists the feature we would like to have in a "higher-level" HTTP clien
 * encoding of body (forms, file, multiparts, json, buffer...)
 * decoding of response (`response.as(x)` where x is Json, Buffer, String, byte[], a Pojo (jackson), a data object)
 * OAuth signing
-* Proxy
+* Proxy - + support of the system variables
 * custom HTTP method (to support not specified verbs)
 * Concept of "request" that can be reused (call(request))
 * SSL
