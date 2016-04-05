@@ -1,6 +1,6 @@
 This document present the Vert.x projects global roadmap for the next releases (and previous).
 
-# Next Release : Vert.x 3.3.0 - ~ May 2016
+# Next Release : Vert.x 3.3.0 - ~ Early June 2016
 
 ### Vert.x AMQP bridge
 
@@ -10,15 +10,17 @@ Provide an event bus bridge to interact with AMQP. Messages from specific event 
 
 ### HTTP 2 support
 
-Add support for HTTP 2 in vert.x core for HTTP server and client
+Add support for HTTP 2 in Vert.x core for HTTP server and client
 
 *Issue*: https://github.com/vert-x3/issues/issues/21
 
-### Asynchronous DNS resolution
+### OpenSSL support
 
-Right now, the DNS lookup is blocking. This is problematic when the lookup is made in the event loop and when the DNS resolution takes time. 
+Add support for OpenSSL provide for TLS for TCP/HTTP client/server.
 
-*Issue*: https://github.com/vert-x3/issues/issues/95
+### Event Bus TCP communication encryption
+
+Event bus can be configured with TCPSSLOptions to use TLS/SSL
 
 ### Improved cluster member discovery
 
@@ -43,6 +45,17 @@ To ease the migration from Vert.x 2 to Vert.x 3, we should provide a bidirection
 This issue is about analyzing the potential security flaw from Vert.x and performance bottleneck. This includes, obviously, the implementation of the Techempower benchmarks and Thor (web socket).
 
 *Issue*: https://github.com/vert-x3/issues/issues/97
+
+### Metrics
+
+- SPI for collecting database metrics along with the implementation of the SPI by vertx-dropwizard-metrics and usage of the SPI by JDBC Client
+- SPI for collecting Vert.x context task execution events along with implementation of the SPI by vertx-dropwizard-metrics
+
+### Asynchronous DNS resolution
+
+Right now, the DNS lookup is blocking. This is problematic when the lookup is made in the event loop and when the DNS resolution takes time. 
+
+*Issue*: https://github.com/vert-x3/issues/issues/95
 
 # Older releases
 
