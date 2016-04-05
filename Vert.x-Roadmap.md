@@ -18,6 +18,8 @@ Add support for HTTP 2 in Vert.x core for HTTP server and client
 
 Add support for OpenSSL provide for TLS for TCP/HTTP client/server.
 
+*Issue*: https://github.com/eclipse/vert.x/issues/1275
+
 ### Event Bus TCP communication encryption
 
 Event bus can be configured with TCPSSLOptions to use TLS/SSL
