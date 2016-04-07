@@ -2,6 +2,28 @@ This document present the Vert.x projects global roadmap for the next releases (
 
 # Next Release : Vert.x 3.3.0 - ~ Early June 2016
 
+### Vert.x SQL Common (jdbc-client)
+
+Add support for Query timeout
+
+*Issue*: https://github.com/vert-x3/vertx-sql-common/issues/14
+
+Support setTransactionIsolation in SqlConnection
+
+*Issue*: https://github.com/vert-x3/vertx-sql-common/issues/21
+
+Support for batch operation
+
+*Issue*: https://github.com/vert-x3/vertx-sql-common/issues/22
+
+
+### Vert.x JDBC client
+
+Implemented Optimistic Casting for Temporal and UUID types
+
+*Issue*: https://github.com/vert-x3/vertx-jdbc-client/pull/49
+
+
 ### Vert.x AMQP bridge
 
 Provide an event bus bridge to interact with AMQP. Messages from specific event bus addresses would be propagated to AMQP and vice-versa.
