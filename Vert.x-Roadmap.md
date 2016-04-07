@@ -52,6 +52,12 @@ The cluster member discovery is now limited to multicast or unicast (require a l
 
 *Issue*: https://github.com/vert-x3/issues/issues/13
 
+### Vert.x Microservice Toolbox
+
+Provides the basic building block to build microservice applications with Vert.x
+
+*Repository*: https://github.com/vert-x3/vertx-microservice-toolbox
+
 ### Camel integration
 
 Ability to reuse camel endpoints from inside Vertx; by using the Vertx event bus. i.e. so Camel endpoints appears to Vertx users as just another set of event bus endpoints.
