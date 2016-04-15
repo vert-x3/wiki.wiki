@@ -70,8 +70,8 @@ The project lead has the power to resolve disputes and determine direction if co
 * JCA Adaptor - Stefano Maestri
 * AMQP bridge - Rajith Attapattu
 * Camel bridge - Claus Ibsen
-* Vert.x-proton - Hiram Chirino
-* Vert.x RabbitMQ Client - Paul Klein
+* Vert.x-proton - Robbie Gemmell
+* Vert.x RabbitMQ Client - Guillaume Charhon
 
 ## Auth
 
@@ -105,6 +105,7 @@ The project lead has the power to resolve disputes and determine direction if co
 * Service Proxies - Clement Escoffier
 * Maven Service Factory - Clement Escoffier
 * HTTP Service Factory - Clement Escoffier
+* Microservices Toolbox - Clement Escoffier
 
 ## Cloud / Docker
 
