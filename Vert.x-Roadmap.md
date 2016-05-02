@@ -87,6 +87,11 @@ Right now, the DNS lookup is blocking. This is problematic when the lookup is ma
 
 *Issue*: https://github.com/vert-x3/issues/issues/95
 
+### Named worker pools
+
+- the _WorkerExecutor_ provides blocking code execution in separate named and configurable worker pools. Executors are created and destroyed by the developer.
+- verticles can be deployed with a named worker pool, this worker pool will be used for executing blocking actions from the Verticle context or for executing the worker verticle tasks
+
 # Older releases
 
 ## Vert.x 3.2.1 - 05/02/2016 
