@@ -30,9 +30,9 @@ Provide an event bus bridge to interact with AMQP. Messages from specific event 
 
 *Issue*: https://github.com/vert-x3/issues/issues/94
 
-### HTTP 2 support
+### HTTP/2 support
 
-Add support for HTTP 2 in Vert.x core for HTTP server and client
+Add support for HTTP/2 in Vert.x core for HTTP server and client
 
 *Issue*: https://github.com/vert-x3/issues/issues/21
 
