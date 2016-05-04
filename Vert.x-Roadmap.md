@@ -26,7 +26,7 @@ Implemented Optimistic Casting for Temporal and UUID types
 
 ### Vert.x AMQP bridge
 
-Provide an event bus bridge to interact with AMQP. Messages from specific event bus addresses would be propagated to AMQP and vice-versa.
+Allow interaction with AMQP 1.0 peers by providing a bridge layer to offer an event-bus like API for AMQP senders and receivers, built on top of vertx-proton (https://github.com/vert-x3/vertx-proton).
 
 *Issue*: https://github.com/vert-x3/issues/issues/94
 
