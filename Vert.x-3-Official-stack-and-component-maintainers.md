@@ -96,7 +96,7 @@ The project lead has the power to resolve disputes and determine direction if co
 
 * Hazelcast Cluster Manager - Tim Fox
 * JGroups Cluster Manager - Fabio Marinelli
-* Zookeeper Cluster Manager - Jordan Halterman
+* Zookeeper Cluster Manager - Stream Liu
 * Apache Ignite Cluster Manager - Andrey Gura
 
 ## Services
