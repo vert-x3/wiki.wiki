@@ -11,5 +11,5 @@
 * 23/06/15 - Vert.x 3.0.0 released
 * 07/08/15 - Vert.x 3.1.0 released
 * 14/12/15 - Vert.x 3.2.0 released
-* 27/01/16 - Julien Viet voted as project lead
+* 27/01/16 - [Julien Viet](https://github.com/vietj/) voted as project lead
 * 05/02/16 - Vert.x 3.2.1 released
