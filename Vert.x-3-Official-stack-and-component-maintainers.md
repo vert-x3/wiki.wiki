@@ -68,8 +68,8 @@ The project lead has the power to resolve disputes and determine direction if co
 
 * SMTP Client - Alex Lehmann
 * JCA Adaptor - Stefano Maestri
-* AMQP bridge - Rajith Attapattu
 * Camel bridge - Claus Ibsen
+* AMQP bridge - Robbie Gemmell
 * Vert.x-proton - Robbie Gemmell
 * Vert.x RabbitMQ Client - Guillaume Charhon
 
@@ -139,6 +139,5 @@ The project lead has the power to resolve disputes and determine direction if co
 * Ceylon - Julien Viet
 * Scala - Lars Timm
 * Python - Jordan Halterman
-
 
 
