@@ -156,9 +156,9 @@ To deploy the npm to the npmjs registry:
 export VERSION=enter-version
 git clone git@github.com:vert-x3/vertx-bus-bower.git
 cd vertx-bus-bower
-# Edit the pom.xml file to set the project version to $VERSION
+# Edit the pom.xml file to set the project version and 2 variables to $VERSION
 mvn clean package
-git add bower.json vertxbus.js
+git add bower.json vertx-eventbus.js pom.xml
 git commit -m "update version to $VERSION"
 git tag -a $VERSION -m "tag for version $VERSION"
 git push origin --tags master
