@@ -175,4 +175,38 @@ git push origin --tags master
 
 The sync takes some time, so you will will need to check later
 
-# Eclipse release
+# Homebrew
+
+Check https://github.com/Homebrew/brew/blob/master/share/doc/homebrew/Formula-Cookbook.md
+You need to have a fork of https://github.com/Homebrew/homebrew-core.
+
+----
+brew update
+brew upgrade
+cd $(brew --repo homebrew/core)
+git checkout -b vertx-VERSION # vertx-3.3.1
+atom Formula/vert.x.rb
+# Set the location, filename and hash
+# Get these details from https://bintray.com/vertx/downloads/distribution/VERSION
+# Save the file
+brew uninstall vert.x
+brew install --verbose --debug vert.x
+brew test --verbose vert.x
+# Check version manually
+brew audit --strict --online
+----
+
+Then commit the modified file. Be careful, the commit message must follow the Homebrew convention (2 lines...):
+----
+vert.x 3.3.1
+Update the vert.x formula to 3.3.1.
+----
+
+Push the branch to your fork:
+
+----
+git push git@github.com:cescoffier/brew.git vertx-3.3.1
+----
+
+And then open a PR. The PR message must check all the items (check you did them before). Keep the log message.
+The PR is going to be checked automatically, so monitor it.
