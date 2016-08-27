@@ -137,7 +137,7 @@ The project lead has the power to resolve disputes and determine direction if co
 * Ruby - Julien Viet
 * Groovy - Julien Viet
 * Ceylon - Julien Viet
-* Scala - Lars Timm
+* Scala - Jochen Mader
 * Python - Jordan Halterman
 
 
