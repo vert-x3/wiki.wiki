@@ -193,7 +193,7 @@ brew uninstall vert.x
 brew install --verbose --debug vert.x
 brew test --verbose vert.x
 # Check version manually
-brew audit --strict --online
+brew audit --strict --online --verbose vert.x
 ----
 
 Then commit the modified file. Be careful, the commit message must follow the Homebrew convention (2 lines...):
