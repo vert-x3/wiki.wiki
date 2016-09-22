@@ -63,6 +63,7 @@ The project lead has the power to resolve disputes and determine direction if co
 * SQL Common - Paulo Lopes
 * Redis Client - Paulo Lopes
 * MySQL/PostgreSQL client - Joern Bernhardt
+* Consul client - Ruslan Sennov
 
 ## Integration
 
