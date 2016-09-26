@@ -50,7 +50,7 @@ The project lead has the power to resolve disputes and determine direction if co
 
 ## Core
 
-* Vert.x Core - Tim Fox
+* Vert.x Core - Julien Viet
 
 ## Web
 
@@ -108,6 +108,11 @@ The project lead has the power to resolve disputes and determine direction if co
 * HTTP Service Factory - Clement Escoffier
 * Microservices Toolbox - Clement Escoffier
 
+## Microservices
+
+* Service Discovery - Clement Escoffier
+* Circuit Breaker - Clement Escoffier
+
 ## Cloud / Docker
 
 * Vert.x OpenShift Cartridge - Clement Escoffier
@@ -122,7 +127,7 @@ The project lead has the power to resolve disputes and determine direction if co
 
 ## Distributions
 
-* Vert.x Stack - Julien Viet
+* Vert.x Stack - Clement Escoffier
 
 ## Web site
 
