@@ -96,9 +96,13 @@ The project lead has the power to resolve disputes and determine direction if co
 ## Clustering
 
 * Hazelcast Cluster Manager - Tim Fox
-* JGroups Cluster Manager - Fabio Marinelli
 * Zookeeper Cluster Manager - Stream Liu
 * Apache Ignite Cluster Manager - Andrey Gura
+* Infinispan Cluster Manager - Thomas Segismont
+
+# IOT
+
+* MQTT Server - Paolo Patierno
 
 ## Services
 
@@ -146,4 +150,6 @@ The project lead has the power to resolve disputes and determine direction if co
 * Scala - Jochen Mader
 * Python - Jordan Halterman
 
+## Retiring components
 
+* JGroups Cluster Manager - Fabio Marinelli
