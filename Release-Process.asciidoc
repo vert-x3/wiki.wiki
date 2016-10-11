@@ -210,3 +210,17 @@ git push git@github.com:cescoffier/homebrew-core.git vertx-3.3.1
 
 And then open a PR. The PR message must check all the items (check you did them before). Keep the log message.
 The PR is going to be checked automatically, so monitor it.
+
+# Starter projects
+
+Update vert.x version in:
+
+* https://github.com/vert-x3/vertx-cli-starter
+* https://github.com/vert-x3/vertx-maven-starter
+* https://github.com/vert-x3/vertx-gradle-starter
+
+For each project:
+
+* update the version
+* create a tag
+* push the updated `master` and the tag
