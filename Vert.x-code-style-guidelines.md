@@ -4,7 +4,7 @@ Any non Java code should try and remain as to close to them as possible, where a
 
 Our guidelines should be familiar to most developers as they are pretty much the IntelliJ defaults / Oracle codestyle guidelines with some minor changes. So they're pretty much defacto standard Java code style anyway.
 
-We recommend that all repos should have a `.editorConfig` in the root folder with at least the following content:
+We recommend that all repos should have a `.editorconfig` in the root folder with at least the following content:
 
 ```
 root = true
