@@ -4,7 +4,21 @@ Any non Java code should try and remain as to close to them as possible, where a
 
 Our guidelines should be familiar to most developers as they are pretty much the IntelliJ defaults / Oracle codestyle guidelines with some minor changes. So they're pretty much defacto standard Java code style anyway.
 
-There is codestyle xml file for IntelliJ idea here [here](https://github.com/eclipse/vert.x/blob/master/vertx_code_style.xml)
+We recommend that all repos should have a `.editorConfig` in the root folder with at least the following content:
+
+```
+root = true
+
+[*]
+charset = utf-8
+indent_style = space
+indent_size = 2
+trim_trailing_whitespace = true
+end_of_line = lf
+insert_final_newline = true
+```
+
+Having such file will out of the box allow you to follow the basic guidelines regarding line ending, spacing, tabs in IntelliJ and many other IDE's and for IDE's that do not support it out of the box there are [plugins](http://editorconfig.org/#download).
 
 Fundamentally you should be able to infer the guidelines just by looking at the current code in a `master` branch. However for clarity here they are:
 
