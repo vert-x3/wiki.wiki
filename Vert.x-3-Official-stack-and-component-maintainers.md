@@ -148,6 +148,7 @@ The project lead has the power to resolve disputes and determine direction if co
 * Groovy - Julien Viet
 * Ceylon - Julien Viet
 * Scala - Jochen Mader
+* Kotlin - Sergey Mashkov
 * Python - Jordan Halterman
 
 ## Retiring components
