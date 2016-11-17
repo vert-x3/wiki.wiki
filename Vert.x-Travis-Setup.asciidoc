@@ -37,7 +37,7 @@ We can't use the standard build output because our tests are very chatty and Tra
 When the limit is reached the build is aborted.
 The combination of `-q` and `-Dmaven.test.redirectTestOutputToFile` makes the Maven build silent, except that it will eventually log failures, if any.
 
-The `travis_wait prefix` is needed to prevent Travis from aborting the build if it doesn't finish quickly.
+The `travis_wait` prefix is needed to prevent Travis from aborting the build if it doesn't finish quickly.
 Indeed, Travis aborts builds when nothing is added to the log.
 
 See https://docs.travis-ci.com/user/common-build-problems/#Build-times-out-because-no-output-was-received[Build times out because no output was received] for details.
