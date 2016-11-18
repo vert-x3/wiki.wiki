@@ -81,8 +81,8 @@ The project lead has the power to resolve disputes and determine direction if co
 ## Rx / Reactive
 
 * Vert.x Rx - Julien Viet
-* Vert.x Sync - Tim Fox
-* Reactive Streams - Tim Fox
+* Vert.x Sync - Julien Ponge
+* Reactive Streams - Julien Viet
 
 ## Metrics
 
@@ -95,7 +95,7 @@ The project lead has the power to resolve disputes and determine direction if co
 
 ## Clustering
 
-* Hazelcast Cluster Manager - Tim Fox
+* Hazelcast Cluster Manager - Thomas Segismont
 * Zookeeper Cluster Manager - Stream Liu
 * Apache Ignite Cluster Manager - Andrey Gura
 * Infinispan Cluster Manager - Thomas Segismont
