@@ -131,7 +131,7 @@ The project lead has the power to resolve disputes and determine direction if co
 
 ## Distributions
 
-* Vert.x Stack - Clement Escoffier
+* Vert.x Stack - Julien Viet
 
 ## Web site
 
