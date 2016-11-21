@@ -2,6 +2,12 @@
 
 == Common YAML file configuration
 
+=== Build steps in _script_ phase
+
+Starting with the commit verification command, all build steps are executed in the `script` phase.
+This is to make Travis fail the build in case of error while uploading artifacts or triggering dependent builds.
+Travis does not fail the build if a task executed in `after_success` phase fails.
+
 === VM based infrastructure
 
 This is configured with `sudo: required`
@@ -46,8 +52,9 @@ See https://docs.travis-ci.com/user/common-build-problems/#Build-times-out-becau
 If the commit verification phase succeeds, we need to publish the artifacts to Sonatype's Nexus.
 But we don't want this to happen when the version is not a snapshot (release commit in master) or for pull requests builds.
 
-So the following commands are executed in the `after_success` phase:
+So the following file is executed after the commit was verified:
 
+.+++.travis.deploy.artifacts.sh+++
 [source,shell]
 ----
 PROJECT_VERSION=$(mvn org.apache.maven.plugins:maven-help-plugin:evaluate -Dexpression=project.version -B | grep -v '\[')
@@ -110,8 +117,9 @@ downstream:
 
 This is not standard of course. It's just a convenient way to define dependent projects with the rest of the configuration.
 
-Then in the `after_success` phase, we run a Ruby script:
+Then after deploying the artifacts, we run a Ruby script:
 
+.+++.travis.downstream.rb+++
 [source,ruby]
 ----
 require 'yaml'
