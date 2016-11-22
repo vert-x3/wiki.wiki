@@ -189,6 +189,7 @@ The second step is to copy the Travis configuration files from another project i
 
 - `.travis.yml`
 - `.travis.maven.settings.xml`
+- `.travis.deploy.artifacts.sh`
 - `.travis.downstream.rb` (if a successful build should trigger downstream projects builds)
 
 The third step is to adapt the configuration in `.travis.yml`: you might need specific services to run
