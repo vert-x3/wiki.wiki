@@ -4,9 +4,11 @@
 
 === Build steps in _script_ phase
 
-Starting with the commit verification command, all build steps are executed in the `script` phase.
-This is to make Travis fail the build in case of error while uploading artifacts or triggering dependent builds.
-Travis does not fail the build if a task executed in `after_success` phase fails.
+All build steps are executed in the `script` phase, starting with `set -e`.
+This is to make Travis fail the build immediately if a single step fails.
+
+Without `set -e`, Travis will fail the build if one step fails but will execute all steps.
+Also, it does not fail the build if a task executed in `after_success` phase fails.
 
 === VM based infrastructure
 
