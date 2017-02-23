@@ -1,4 +1,6 @@
-# Vert.x confs 2017
+# Vert.x 2017 Events
+
+Confs, jugs, anything related to Vert.x
 
 ## Reactsphere
 
