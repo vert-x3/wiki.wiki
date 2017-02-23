@@ -22,6 +22,10 @@ Confs, jugs, anything related to Vert.x
 * [Better Performances with HTTP/2](http://www.developermarch.com/developersummit/session.html?insert=Thomas)
 * [Reactive Microservices with Eclipse Vert.x](http://www.developermarch.com/developersummit/session.html?insert=burr)
 
+## Codemotion Amsterdam 2017
+
+* [Going fullstack React(ive)](http://amsterdam2017.codemotionworld.com/talk-detail/?detail=5132)
+
 ## Devoxx UK
 
 * http://cfp.devoxx.co.uk/2017/talk/ODY-0821/Transactional_actors_with_Eclipse_Vert.x
@@ -32,5 +36,3 @@ Confs, jugs, anything related to Vert.x
 * https://nofluffjuststuff.com/conference/reston/2017/04/session?id=38720
 * https://nofluffjuststuff.com/conference/dallas/2017/05/session?id=38900
 * https://uberconf.com/conference/denver/2017/07/session?id=38952
-
-# 
