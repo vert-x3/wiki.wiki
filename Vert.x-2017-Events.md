@@ -17,6 +17,10 @@ Confs, jugs, anything related to Vert.x
 * http://cfp.devoxx.fr/2017/talk/UQK-6164/Microservices_reactifs_avec_Eclipse_Vert.x_and_Kubernetes
 * http://cfp.devoxx.fr/2017/talk/XWN-6014/Applications_reactives_avec_Eclipse_Vert.x
 
+## Great Indian Developer Summit
+
+* http://www.developermarch.com/developersummit/session.html?insert=Thomas
+
 ## Devoxx UK
 
 * http://cfp.devoxx.co.uk/2017/talk/ODY-0821/Transactional_actors_with_Eclipse_Vert.x
