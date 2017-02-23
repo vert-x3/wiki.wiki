@@ -12,10 +12,10 @@ Confs, jugs, anything related to Vert.x
 
 ## March 21-23 - Devoxx US (San Jose)
 
-* http://cfp.devoxx.us/2017/talk/QQO-9699/Better_performance_with_HTTP%2F2
-* http://cfp.devoxx.us/2017/talk/SDX-0686/Vert.x:_From_Zero_to_(Micro-)_Hero
-* http://cfp.devoxx.us/2017/talk/SSF-9137/Building_reactive_microservices_with_Vert.x_3.3_and_further
-* http://cfp.devoxx.us/2017/talk/LCC-7891/Live_Reactive_Coding_with_Vert.x
+* [Better performance with HTTP/2](http://cfp.devoxx.us/2017/talk/QQO-9699/Better_performance_with_HTTP%2F2)
+* [Vert.x: From Zero to (Micro-) Hero](http://cfp.devoxx.us/2017/talk/SDX-0686/Vert.x:_From_Zero_to_(Micro-)_Hero)
+* [Building reactive microservices with Vert.x 3.3 and further](http://cfp.devoxx.us/2017/talk/SSF-9137/Building_reactive_microservices_with_Vert.x_3.3_and_further)
+* [Live Reactive Coding with Vert.x](http://cfp.devoxx.us/2017/talk/LCC-7891/Live_Reactive_Coding_with_Vert.x)
 
 ## April 5-7 - Devoxx FR (Paris)
 
