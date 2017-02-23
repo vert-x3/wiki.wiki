@@ -33,8 +33,8 @@ Confs, jugs, anything related to Vert.x
 
 ## May 11-12 - Devoxx UK (London)
 
-* http://cfp.devoxx.co.uk/2017/talk/ODY-0821/Transactional_actors_with_Eclipse_Vert.x
-* http://cfp.devoxx.co.uk/2017/talk/OMW-8636/The_reactive_landscape
+* [Transactional actors with Eclipse Vert.x](http://cfp.devoxx.co.uk/2017/talk/ODY-0821/Transactional_actors_with_Eclipse_Vert.x)
+* [The reactive landscape](http://cfp.devoxx.co.uk/2017/talk/OMW-8636/The_reactive_landscape)
 
 ## May 16-17 - Codemotion Amsterdam 2017
 
