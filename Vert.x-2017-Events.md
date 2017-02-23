@@ -19,7 +19,8 @@ Confs, jugs, anything related to Vert.x
 
 ## Great Indian Developer Summit
 
-* http://www.developermarch.com/developersummit/session.html?insert=Thomas
+* [Better Performances with HTTP/2](http://www.developermarch.com/developersummit/session.html?insert=Thomas)
+* [Reactive Microservices with Eclipse Vert.x](http://www.developermarch.com/developersummit/session.html?insert=burr)
 
 ## Devoxx UK
 
