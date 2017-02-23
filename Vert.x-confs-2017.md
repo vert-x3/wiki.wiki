@@ -6,6 +6,16 @@
 * http://cfp.devoxx.us/2017/talk/SSF-9137/Building_reactive_microservices_with_Vert.x_3.3_and_further
 * http://cfp.devoxx.us/2017/talk/LCC-7891/Live_Reactive_Coding_with_Vert.x
 
+## Devoxx FR
+
+* http://cfp.devoxx.fr/2017/talk/UQK-6164/Microservices_reactifs_avec_Eclipse_Vert.x_and_Kubernetes
+* http://cfp.devoxx.fr/2017/talk/XWN-6014/Applications_reactives_avec_Eclipse_Vert.x
+
+## Devoxx UK
+
+* http://cfp.devoxx.co.uk/2017/talk/ODY-0821/Transactional_actors_with_Eclipse_Vert.x
+* http://cfp.devoxx.co.uk/2017/talk/OMW-8636/The_reactive_landscape
+
 ## NFJS Tour
 * https://nofluffjuststuff.com/conference/minneapolis/2017/03/session?id=38160
 * https://nofluffjuststuff.com/conference/reston/2017/04/session?id=38720
