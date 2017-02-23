@@ -1,5 +1,9 @@
 # Vert.x confs 2017
 
+## Reactsphere
+
+* Modern app programming with RxJava and Vert.x (http://reactsphere.org)
+
 ## Devoxx US
 * http://cfp.devoxx.us/2017/talk/QQO-9699/Better_performance_with_HTTP%2F2
 * http://cfp.devoxx.us/2017/talk/SDX-0686/Vert.x:_From_Zero_to_(Micro-)_Hero
