@@ -19,8 +19,8 @@ Confs, jugs, anything related to Vert.x
 
 ## April 5-7 - Devoxx FR (Paris)
 
-* http://cfp.devoxx.fr/2017/talk/UQK-6164/Microservices_reactifs_avec_Eclipse_Vert.x_and_Kubernetes
-* http://cfp.devoxx.fr/2017/talk/XWN-6014/Applications_reactives_avec_Eclipse_Vert.x
+* [Microservices réactifs avec Eclipse Vert.x and Kubernetes](http://cfp.devoxx.fr/2017/talk/UQK-6164/Microservices_reactifs_avec_Eclipse_Vert.x_and_Kubernetes)
+* [Applications réactives avec Eclipse Vert.x](http://cfp.devoxx.fr/2017/talk/XWN-6014/Applications_reactives_avec_Eclipse_Vert.x)
 
 ## April 21-23 - NFJS Northern Virginia Software Symposium
 
