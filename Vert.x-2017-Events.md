@@ -44,6 +44,11 @@ Confs, jugs, anything related to Vert.x
 
 * [Introduction to Vert.x](https://nofluffjuststuff.com/conference/dallas/2017/05/session?id=38900)
 
+## June 19-21 - JBCN Conf
+
+* [Building microservices with Vert.x](http://www.jbcnconf.com/2017/infoSpeaker.html?ref=schrijver)
+* [Going Reactive with Vert.x](http://www.jbcnconf.com/2017/infoSpeaker.html?ref=burrsutter)
+
 ## July 18-21 - NFJS Uberconf Denver
 
 * [Programming with Vert.x](https://uberconf.com/conference/denver/2017/07/session?id=38952)
