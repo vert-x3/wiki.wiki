@@ -2,6 +2,16 @@
 
 Confs, jugs, anything related to Vert.x
 
+## January 27-29 - DevConf.cz (Brno)
+
+* Modern app programming with RxJava and Vert.x
+* Reactive distributed app with Vert.x
+* The reactive landscape
+
+## February 8 - SnowCamp (Grenoble)
+
+* Reactive distributed app with Vert.x
+
 ## March 2-3 - Reactsphere (Krakow)
 
 * Modern app programming with RxJava and Vert.x (http://reactsphere.org)
@@ -26,7 +36,7 @@ Confs, jugs, anything related to Vert.x
 
 * [Programming with Vert.x](https://nofluffjuststuff.com/conference/reston/2017/04/session?id=38720)
 
-## April 25-28 - Great Indian Developer Summit
+## April 25-28 - Great Indian Developer Summit (Bangalore)
 
 * [Better Performances with HTTP/2](http://www.developermarch.com/developersummit/session.html?insert=Thomas)
 * [Reactive Microservices with Eclipse Vert.x](http://www.developermarch.com/developersummit/session.html?insert=burr)
