@@ -58,6 +58,7 @@ Confs, jugs, anything related to Vert.x
 
 * [Building microservices with Vert.x](http://www.jbcnconf.com/2017/infoSpeaker.html?ref=schrijver)
 * [Going Reactive with Vert.x](http://www.jbcnconf.com/2017/infoSpeaker.html?ref=burrsutter)
+* [The reactive landscape](http://www.jbcnconf.com/2017/infoSpeaker.html?ref=cescoffier&utm_content=buffercde4a&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer)
 
 ## July 18-21 - NFJS Uberconf Denver
 
