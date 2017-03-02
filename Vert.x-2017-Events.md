@@ -2,6 +2,8 @@
 
 Confs, jugs, anything related to Vert.x
 
+Feel free to make modify this page to add events you are aware about or open an issue.
+
 ## January 27-29 - DevConf.cz (Brno)
 
 * Modern app programming with RxJava and Vert.x
