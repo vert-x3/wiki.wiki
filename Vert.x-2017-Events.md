@@ -20,6 +20,10 @@ Confs, jugs, anything related to Vert.x
 
 * [Programming with Vert.x](https://nofluffjuststuff.com/conference/minneapolis/2017/03/session?id=38160)
 
+## March 16 - Meet{cast} & Codemotion meetup
+
+* [Reactive Internet of Things : the Vert.x way](https://www.meetup.com/Meet-cast/events/238084770/)
+
 ## March 21-23 - Devoxx US (San Jose)
 
 * [Better performance with HTTP/2](http://cfp.devoxx.us/2017/talk/QQO-9699/Better_performance_with_HTTP%2F2)
