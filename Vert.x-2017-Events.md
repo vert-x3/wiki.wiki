@@ -53,6 +53,11 @@ Feel free to make modify this page to add events you are aware about or open an 
 * [Transactional actors with Eclipse Vert.x](http://cfp.devoxx.co.uk/2017/talk/ODY-0821/Transactional_actors_with_Eclipse_Vert.x)
 * [The reactive landscape](http://cfp.devoxx.co.uk/2017/talk/OMW-8636/The_reactive_landscape)
 
+## May 11-12 - RivieraDEV (Sophia-Antipolis, FR)
+
+* [Modernisez vos applications avec RxJava et Eclipse Vert.x](http://rivieradev.fr/session/128)
+* [Vert.x: un écosystème pour construire des applications réactives de toutes tailles](http://rivieradev.fr/session/122)
+
 ## May 16-17 - Codemotion Amsterdam 2017
 
 * [Going fullstack React(ive)](http://amsterdam2017.codemotionworld.com/talk-detail/?detail=5132)
