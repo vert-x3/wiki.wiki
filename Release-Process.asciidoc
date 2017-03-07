@@ -257,14 +257,15 @@ Update vert.x version in:
 3. From root launch: `./vertx.sh resolve`
 4. `rm vertx/.stack-manager-cache.json`
 5. `git add -A`
-6. `git commit -m "update vert.x version to $VERSION"
-7. `git push origin master`
+6. `git commit -m "update vert.x version to $VERSION"`
+7. `git tag $VERSION`
+8. `git push origin master --tag`
 
 * https://github.com/vert-x3/vertx-maven-starter
 * https://github.com/vert-x3/vertx-gradle-starter
 
-For each project:
-
-* update the version
-* create a tag
-* push the updated `master` and the tag
+1. In both project, update the vert.x version
+2. `git add -A`
+3. `git commit -m "update vert.x version to $VERSION"`
+4. `git tag $VERSION`
+5. `git push origin master --tag`
