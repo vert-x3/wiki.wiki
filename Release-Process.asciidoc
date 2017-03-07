@@ -125,7 +125,22 @@ Docker images need to be build and deployed to DockerHub.
 3. Go to the docker sub-project
 5. Launch `mvn clean install docker:push`
 6. This is going to take a while
-7. Check that everything is fine on https://registry.hub.docker.com/repos/vertx/
+7. Check that everything is fine on https://hub.docker.com/u/vertx/
+
+Run:
+```
+export VERTX_VERSION=3.4.0
+docker rmi -f vertx/vertx3-exec-alpine vertx/vertx3-exec-alpine:$VERTX_VERSION vertx/vertx3-exec vertx/vertx3-exec:$VERTX_VERSION vertx/vertx3 vertx/vertx3:$VERTX_VERSION vertx/vertx3-alpine vertx/vertx3-alpine:$VERTX_VERSION
+
+docker run -it vertx/vertx3 vertx version
+# Check version
+docker run -it vertx/vertx3-alpine vertx version
+# Check version
+docker run vertx/vertx3-exec-alpine version
+# Check version
+docker run vertx/vertx3-exec version
+# Check version
+```
 
 # NPM and WebJars
 
