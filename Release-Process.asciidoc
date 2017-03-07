@@ -123,8 +123,7 @@ Docker images need to be build and deployed to DockerHub.
 1. Checkout the tag corresponding to the released _$version_ 
 2. Built it (`mvn clean install`)
 3. Go to the docker sub-project
-4. Edit the `pom.xml` file to enable the `imageTags`
-5. Launch `mvn clean install -DpushImage`
+5. Launch `mvn clean install docker:push`
 6. This is going to take a while
 7. Check that everything is fine on https://registry.hub.docker.com/repos/vertx/
 
