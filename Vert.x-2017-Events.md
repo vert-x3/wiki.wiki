@@ -57,6 +57,7 @@ Feel free to make modify this page to add events you are aware about or open an 
 
 * [Modernisez vos applications avec RxJava et Eclipse Vert.x](http://rivieradev.fr/session/128)
 * [Vert.x: un écosystème pour construire des applications réactives de toutes tailles](http://rivieradev.fr/session/122)
+* [Microservices hautes performances avec HTTP/2 et gRPC](http://rivieradev.fr/session/144)
 
 ## May 16-17 - Codemotion Amsterdam 2017
 
