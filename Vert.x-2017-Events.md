@@ -31,7 +31,6 @@ Feel free to make modify this page to add events you are aware about or open an 
 * [Better performance with HTTP/2](http://cfp.devoxx.us/2017/talk/QQO-9699/Better_performance_with_HTTP%2F2)
 * [Vert.x: From Zero to (Micro-) Hero](http://cfp.devoxx.us/2017/talk/SDX-0686/Vert.x:_From_Zero_to_(Micro-)_Hero)
 * [Building reactive microservices with Vert.x 3.3 and further](http://cfp.devoxx.us/2017/talk/SSF-9137/Building_reactive_microservices_with_Vert.x_3.3_and_further)
-* [Live Reactive Coding with Vert.x](http://cfp.devoxx.us/2017/talk/LCC-7891/Live_Reactive_Coding_with_Vert.x)
 * [Event-driven microservices with Vert.x and Kubernetes](http://cfp.devoxx.us/2017/talk/QXP-4706/Event-driven_microservices_with_Vert.x_and_Kubernetes)
 
 ## April 5-7 - Devoxx FR (Paris)
