@@ -16,7 +16,7 @@ Feel free to make modify this page to add events you are aware about or open an 
 
 ## March 2-3 - Reactsphere (Krakow)
 
-* Modern app programming with RxJava and Vert.x (http://reactsphere.org)
+* Modern app programming with RxJava and Vert.x (http://reactsphere.org) ([video](https://youtu.be/XMJYNhuSKbY))
 
 ## March 3-5 - NFJS Tour Twin Cities Software Symposium 
 
