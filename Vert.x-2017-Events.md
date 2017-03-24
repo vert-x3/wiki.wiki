@@ -35,7 +35,7 @@ Feel free to make modify this page to add events you are aware about or open an 
 
 ## CloudNativeCon + KubeCon Europe 2017 (March 29 - March 30)
 
-[Ops for Developers - Monitor Your Java Application with Prometheus](https://www.cncf.io/event/cloudnativecon-europe-2017/ )
+[Ops for Developers - Monitor Your Java Application with Prometheus](https://cloudnativeeu2017.sched.com/event/9Tca/ops-for-developers-monitor-your-java-application-with-prometheus-i-alexander-schwartz-msg-systems-ag)
 
 ## April 5-7 - Devoxx FR (Paris)
 
