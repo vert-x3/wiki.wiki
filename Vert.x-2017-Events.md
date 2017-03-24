@@ -33,6 +33,10 @@ Feel free to make modify this page to add events you are aware about or open an 
 * [Building reactive microservices with Vert.x 3.3 and further](http://cfp.devoxx.us/2017/talk/SSF-9137/Building_reactive_microservices_with_Vert.x_3.3_and_further)
 * [Event-driven microservices with Vert.x and Kubernetes](http://cfp.devoxx.us/2017/talk/QXP-4706/Event-driven_microservices_with_Vert.x_and_Kubernetes)
 
+## CloudNativeCon + KubeCon Europe 2017 (March 29 - March 30)
+
+[Ops for Developers - Monitor Your Java Application with Prometheus](https://www.cncf.io/event/cloudnativecon-europe-2017/ )
+
 ## April 5-7 - Devoxx FR (Paris)
 
 * [Microservices réactifs avec Eclipse Vert.x and Kubernetes](http://cfp.devoxx.fr/2017/talk/UQK-6164/Microservices_reactifs_avec_Eclipse_Vert.x_and_Kubernetes)
