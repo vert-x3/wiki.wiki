@@ -4,10 +4,6 @@ We would love to see services/components providing functionality in the followin
 
 Cassandra
 
-## Messaging
-
-Kafka
-
 ## IoT
 
 * MQTT
