@@ -46,6 +46,10 @@ Feel free to make modify this page to add events you are aware about or open an 
 
 * [Programming with Vert.x](https://nofluffjuststuff.com/conference/reston/2017/04/session?id=38720)
 
+## April 22 - Expert Talk India
+
+* [Reactive Microservices with Vert.x](https://www.meetup.com/fr-FR/expert-talks-India/events/239008536/?eventId=239008536&a=socialmedia&chapter_analytics_code=UA-43644048-1)
+
 ## April 25-28 - Great Indian Developer Summit (Bangalore)
 
 * [Better Performances with HTTP/2](http://www.developermarch.com/developersummit/session.html?insert=Thomas)
