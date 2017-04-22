@@ -111,6 +111,8 @@ The project lead has the power to resolve disputes and determine direction if co
 * Maven Service Factory - Clement Escoffier
 * HTTP Service Factory - Clement Escoffier
 * Microservices Toolbox - Clement Escoffier
+* gRPC - Julien Viet
+* gRPC Java Compiler - Paulo Lopes
 
 ## Microservices
 
