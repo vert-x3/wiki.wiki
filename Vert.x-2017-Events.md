@@ -59,6 +59,10 @@ Feel free to make modify this page to add events you are aware about or open an 
 * [Better Performances with HTTP/2](http://www.developermarch.com/developersummit/session.html?insert=Thomas)
 * [Reactive Microservices with Eclipse Vert.x](http://www.developermarch.com/developersummit/session.html?insert=burr)
 
+## 4 May : JUG Milano
+
+* [Vert.x + Kotlin - fuga dal callback-hell](http://www.jugmilano.it/meeting-91.html)
+
 ## May 11-12 - Devoxx UK (London)
 
 * [Transactional actors with Eclipse Vert.x](http://cfp.devoxx.co.uk/2017/talk/ODY-0821/Transactional_actors_with_Eclipse_Vert.x)
