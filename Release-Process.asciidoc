@@ -269,3 +269,23 @@ Update vert.x version in:
 3. `git commit -m "update vert.x version to $VERSION"`
 4. `git tag $VERSION`
 5. `git push origin master --tag`
+
+# Eclipse Che stack
+
+* Fork https://github.com/eclipse/che-dockerfiles
+* Edit `recipes/centos_vertx/Dockerfile` to update the version
+* Edit `recipes/centos_vertx/install-vertx-dependencies.sh` to add new components that need to be part of the stack
+* Commit in a new branch named `update-vertx-VERSION`, push to your fork and create a pull request
+
+```
+export VERSION=...
+git checkout -b update-vertx-$VERSION
+cd recipes/centos_vertx
+# Edit files
+docker build .
+git commit -s -am "update vert.x version to $VERSION"
+git push origin update-vertx-$VERSION
+hub pull-request
+# open given link, check the PR, you are done !
+```
+
