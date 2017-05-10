@@ -78,6 +78,10 @@ Feel free to make modify this page to add events you are aware about or open an 
 
 * [Going fullstack React(ive)](http://amsterdam2017.codemotionworld.com/talk-detail/?detail=5132)
 
+## May 17-19 - Geecon
+
+* [When Vert.x & RxJava meet - Knot.x: highly-efficient and scalable integration platform for modern websites](https://2017.geecon.org/schedule-day3/)
+
 ## May 19-21 - NFJS One Star Software Symposium: Dallas
 
 * [Introduction to Vert.x](https://nofluffjuststuff.com/conference/dallas/2017/05/session?id=38900)
