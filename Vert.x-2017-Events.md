@@ -95,3 +95,7 @@ Feel free to make modify this page to add events you are aware about or open an 
 ## July 18-21 - NFJS Uberconf Denver
 
 * [Programming with Vert.x](https://uberconf.com/conference/denver/2017/07/session?id=38952)
+
+## August 18-19 - Research Triangle Software Symposium (Raleigh/Duram) 
+
+* [Introduction to Vert.x](https://www.nofluffjuststuff.com/conference/raleigh_durham/2017/08/session?id=39339)
