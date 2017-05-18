@@ -84,7 +84,7 @@ Feel free to make modify this page to add events you are aware about or open an 
 
 ## May 19-21 - NFJS One Star Software Symposium: Dallas
 
-* [Introduction to Vert.x](https://nofluffjuststuff.com/conference/dallas/2017/05/session?id=38900)
+* [Introduction to Vert.x](https://nofluffjuststuff.com/conference/dallas/2017/05/schedule)
 
 ## June 19-21 - JBCN Conf
 
