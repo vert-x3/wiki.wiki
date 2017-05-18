@@ -96,6 +96,10 @@ Feel free to make modify this page to add events you are aware about or open an 
 
 * [Programming with Vert.x](https://uberconf.com/conference/denver/2017/07/session?id=38952)
 
+## June 21-23 - Devoxx Poland
+
+* [Knot.x - Reactive web integration platform](http://cfp.devoxx.pl/2017/talk/QHK-6217/Knot.x_-_Reactive_web_integration_platform)
+
 ## August 18-19 - Research Triangle Software Symposium (Raleigh/Duram) 
 
 * [Introduction to Vert.x](https://www.nofluffjuststuff.com/conference/raleigh_durham/2017/08/session?id=39339)
