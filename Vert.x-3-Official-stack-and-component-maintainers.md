@@ -103,6 +103,7 @@ The project lead has the power to resolve disputes and determine direction if co
 # IOT
 
 * Vert.x MQTT Server - Paolo Patierno
+* Vert.x MQTT Client - Paolo Patierno
 
 ## Services
 
@@ -148,7 +149,7 @@ The project lead has the power to resolve disputes and determine direction if co
 * JavaScript - Paulo Lopes
 * Ruby - Julien Viet
 * Groovy - Julien Viet
-* Ceylon - Julien Viet
+* Ceylon - Stephane Epardaud
 * Scala - Jochen Mader
 * Kotlin - Sergey Mashkov
 * Python - Jordan Halterman
