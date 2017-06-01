@@ -103,3 +103,7 @@ Feel free to make modify this page to add events you are aware about or open an 
 ## August 18-19 - Research Triangle Software Symposium (Raleigh/Duram) 
 
 * [Introduction to Vert.x](https://www.nofluffjuststuff.com/conference/raleigh_durham/2017/08/session?id=39339)
+
+## 9-12 October - JAX London
+
+* [The Ultimate Asynchronous Stack](https://jaxlondon.com/software-architecture-design/the-ultimate-asynchronous-stack/)
