@@ -2,7 +2,7 @@ This document present the Vert.x projects global roadmap for the next releases (
 
 ## Vert.x 3.5
 
-Definision in progress
+Definition in progress
 
 - vertx-core: PKCS1 support for PEM format
 - vertx-core: HTTP performance improvements
