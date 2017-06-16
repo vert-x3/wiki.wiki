@@ -4,20 +4,21 @@ This document present the Vert.x projects global roadmap for the next releases (
 
 Definision in progress
 
-- Vert.x core HTTP performance improvements
-- RxJava 2 support
-- Metrics consolidation (Thomas)
-- Upgrade to latest Hazelcast version (3.8)
-- Internal promise investigation	 (assess)
-- Make the async DNS resolver external
-- Improve the subscription cache in Hazelcast and Infinispan (avoid the cache to never get initialized)
-- Investigate if we can get rid of duplicate subscription storage in clustered mode
-- Cleanup RxJava deprecated *Observable methods
-- Epoll / KQueue support with domain socket support
-- (web) chainable auth handlers (multiple issues already in progress)
-- (oauth2) add support for OIDC endpoints vert-x3/vertx-auth#128
-- (web) implement proper OPTIONS responses as per HTTP spec vert-x3/vertx-web#594
-- PKCS1 support for PEM format
+- vertx-core: PKCS1 support for PEM format
+- vertx-core: HTTP performance improvements
+- vertx-core: internal promise investigation (assess)
+- vertx-core: make the async DNS resolver external and not the default
+- vertx-core: Epoll / KQueue support with domain socket support
+- vertx-rx: RxJava 2 support
+- metrics: metrics consolidation 
+- vertx-hazelcast: upgrade to latest Hazelcast version (3.8)
+- clustering: improve the subscription cache in Hazelcast and Infinispan (avoid the cache to never get initialized)
+- clustering: investigate if we can get rid of duplicate subscription storage in clustered mode
+- vertx-rx: cleanup RxJava deprecated *Observable methods
+- vertx-web: chainable auth handlers (multiple issues already in progress)
+- vertx-web: implement proper OPTIONS responses as per HTTP spec vert-x3/vertx-web#594
+- vertx-auth: oauth2, add support for OIDC endpoints vert-x3/vertx-auth#128
+- vertx-config: Add support for HashiCorp's Vault
 
 ## Vert.x 3.4.0
 
