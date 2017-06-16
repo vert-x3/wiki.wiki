@@ -1,6 +1,40 @@
 This document present the Vert.x projects global roadmap for the next releases (and previous).
 
-# Next Release : Vert.x 3.3.0 - ~ Early June 2016
+## Vert.x 3.5
+
+Definision in progress
+
+- Vert.x core HTTP performance improvements
+- RxJava 2 support
+- Metrics consolidation (Thomas)
+- Upgrade to latest Hazelcast version (3.8)
+- Internal promise investigation	 (assess)
+- Make the async DNS resolver external
+- Improve the subscription cache in Hazelcast and Infinispan (avoid the cache to never get initialized)
+- Investigate if we can get rid of duplicate subscription storage in clustered mode
+- Cleanup RxJava deprecated *Observable methods
+- Epoll / KQueue support with domain socket support
+- (web) chainable auth handlers (multiple issues already in progress)
+- (oauth2) add support for OIDC endpoints vert-x3/vertx-auth#128
+- (web) implement proper OPTIONS responses as per HTTP spec vert-x3/vertx-web#594
+- PKCS1 support for PEM format
+
+## Vert.x 3.4.0
+
+See release notes.
+
+- https://github.com/vert-x3/wiki/wiki/3.4.0---Release-Notes
+- https://github.com/vert-x3/wiki/wiki/3.4.1---Release-Notes
+- https://github.com/vert-x3/wiki/wiki/3.4.2---Release-Notes
+
+## Vert.x 3.3.0 
+
+See release notes.
+
+- https://github.com/vert-x3/wiki/wiki/3.3.0---Release-Notes
+- https://github.com/vert-x3/wiki/wiki/3.3.1---Release-Notes
+- https://github.com/vert-x3/wiki/wiki/3.3.2---Release-Notes
+- https://github.com/vert-x3/wiki/wiki/3.3.3---Release-Notes
 
 ### Vert.x SQL Common (jdbc-client)
 
