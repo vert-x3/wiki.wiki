@@ -65,8 +65,8 @@ Feel free to make modify this page to add events you are aware about or open an 
 
 ## May 11-12 - Devoxx UK (London)
 
-* [Transactional actors with Eclipse Vert.x](http://cfp.devoxx.co.uk/2017/talk/ODY-0821/Transactional_actors_with_Eclipse_Vert.x)
-* [The reactive landscape](http://cfp.devoxx.co.uk/2017/talk/OMW-8636/The_reactive_landscape)
+* [Transactional actors with Eclipse Vert.x](http://cfp.devoxx.co.uk/2017/talk/ODY-0821/Transactional_actors_with_Eclipse_Vert.x) ([video](https://www.youtube.com/watch?v=Ikwj7gxemLQ))
+* [The reactive landscape](http://cfp.devoxx.co.uk/2017/talk/OMW-8636/The_reactive_landscape) ([video](https://www.youtube.com/watch?v=JMYomqM92MM))
 
 ## May 11-12 - RivieraDEV (Sophia-Antipolis, FR)
 
