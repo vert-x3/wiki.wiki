@@ -39,8 +39,8 @@ Feel free to make modify this page to add events you are aware about or open an 
 
 ## April 5-7 - Devoxx FR (Paris)
 
-* [Microservices réactifs avec Eclipse Vert.x and Kubernetes](http://cfp.devoxx.fr/2017/talk/UQK-6164/Microservices_reactifs_avec_Eclipse_Vert.x_and_Kubernetes) - [Video](https://www.youtube.com/watch?v=ApGNp4uHKdY&t=76s)
-* [Applications réactives avec Eclipse Vert.x](http://cfp.devoxx.fr/2017/talk/XWN-6014/Applications_reactives_avec_Eclipse_Vert.x) - [Video](https://www.youtube.com/watch?v=ZkWsilpiSqw&t=692s)
+* [Microservices réactifs avec Eclipse Vert.x and Kubernetes](http://cfp.devoxx.fr/2017/talk/UQK-6164/Microservices_reactifs_avec_Eclipse_Vert.x_and_Kubernetes) - [video](https://www.youtube.com/watch?v=ApGNp4uHKdY&t=76s)
+* [Applications réactives avec Eclipse Vert.x](http://cfp.devoxx.fr/2017/talk/XWN-6014/Applications_reactives_avec_Eclipse_Vert.x) - [video](https://www.youtube.com/watch?v=ZkWsilpiSqw&t=692s) / [slides](https://speakerdeck.com/jponge/applications-reactives-avec-eclipse-vert-dot-x)
 
 ## April 21-23 - NFJS Northern Virginia Software Symposium
 
