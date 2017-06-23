@@ -61,7 +61,11 @@ Feel free to make modify this page to add events you are aware about or open an 
 
 ## 4 May : JUG Milano
 
-* [Vert.x + Kotlin - fuga dal callback-hell](http://www.jugmilano.it/meeting-91.html)
+* [Vert.x + Kotlin - fuga dal callback-hell](http://www.jugmilano.it/meeting-91.html) ([video](https://www.youtube.com/watch?v=coQucUwJMJU&t=2773s))
+
+## May 08-10 - Red Hat Summit 2017
+
+* Reactive systems with Eclipse Vert.x and Red Hat OpenShift ([video](https://www.youtube.com/watch?v=mcbdnMDERX0&t=14s))
 
 ## May 11-12 - Devoxx UK (London)
 
