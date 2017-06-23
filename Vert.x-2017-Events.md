@@ -4,6 +4,8 @@ Confs, jugs, anything related to Vert.x
 
 Feel free to make modify this page to add events you are aware about or open an issue.
 
+Past events have link to video / slides when available.
+
 ## October 26-27  - Blend Web Mix
 
 * [Les Cylons passent dans le cloud avec Vert.x](http://www.blendwebmix.com/speakers/philippe-charriere/)
