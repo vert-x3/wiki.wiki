@@ -28,9 +28,9 @@ Feel free to make modify this page to add events you are aware about or open an 
 
 ## March 21-23 - Devoxx US (San Jose)
 
-* [Better performance with HTTP/2](http://cfp.devoxx.us/2017/talk/QQO-9699/Better_performance_with_HTTP%2F2) - [Video](https://www.youtube.com/watch?v=2pkjavkBsjE&t=2489s)
+* [Better performance with HTTP/2](http://cfp.devoxx.us/2017/talk/QQO-9699/Better_performance_with_HTTP%2F2) ([Video](https://www.youtube.com/watch?v=2pkjavkBsjE&t=2489s))
 * [Vert.x: From Zero to (Micro-) Hero](http://cfp.devoxx.us/2017/talk/SDX-0686/Vert.x:_From_Zero_to_(Micro-)_Hero)
-* [Building reactive microservices with Vert.x 3.3 and further](http://cfp.devoxx.us/2017/talk/SSF-9137/Building_reactive_microservices_with_Vert.x_3.3_and_further) - [video](https://www.youtube.com/watch?v=ho9QSSPVJVU&t=34s)
+* [Building reactive microservices with Vert.x 3.3 and further](http://cfp.devoxx.us/2017/talk/SSF-9137/Building_reactive_microservices_with_Vert.x_3.3_and_further) ([video](https://www.youtube.com/watch?v=ho9QSSPVJVU&t=34s))
 * [Event-driven microservices with Vert.x and Kubernetes](http://cfp.devoxx.us/2017/talk/QXP-4706/Event-driven_microservices_with_Vert.x_and_Kubernetes)
 
 ## CloudNativeCon + KubeCon Europe 2017 (March 29 - March 30)
@@ -39,8 +39,8 @@ Feel free to make modify this page to add events you are aware about or open an 
 
 ## April 5-7 - Devoxx FR (Paris)
 
-* [Microservices réactifs avec Eclipse Vert.x and Kubernetes](http://cfp.devoxx.fr/2017/talk/UQK-6164/Microservices_reactifs_avec_Eclipse_Vert.x_and_Kubernetes) - [video](https://www.youtube.com/watch?v=ApGNp4uHKdY&t=76s)
-* [Applications réactives avec Eclipse Vert.x](http://cfp.devoxx.fr/2017/talk/XWN-6014/Applications_reactives_avec_Eclipse_Vert.x) - [video](https://www.youtube.com/watch?v=ZkWsilpiSqw&t=692s) / [slides](https://speakerdeck.com/jponge/applications-reactives-avec-eclipse-vert-dot-x)
+* [Microservices réactifs avec Eclipse Vert.x and Kubernetes](http://cfp.devoxx.fr/2017/talk/UQK-6164/Microservices_reactifs_avec_Eclipse_Vert.x_and_Kubernetes) - ([video](https://www.youtube.com/watch?v=ApGNp4uHKdY&t=76s))
+* [Applications réactives avec Eclipse Vert.x](http://cfp.devoxx.fr/2017/talk/XWN-6014/Applications_reactives_avec_Eclipse_Vert.x) ([video](https://www.youtube.com/watch?v=ZkWsilpiSqw&t=692s) / [slides](https://speakerdeck.com/jponge/applications-reactives-avec-eclipse-vert-dot-x))
 
 ## April 21-23 - NFJS Northern Virginia Software Symposium
 
