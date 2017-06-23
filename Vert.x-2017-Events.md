@@ -54,12 +54,16 @@ Feel free to make modify this page to add events you are aware about or open an 
 
 * [Reactive Microservices with Vert.x](https://www.meetup.com/fr-FR/expert-talks-India/events/239008536/?eventId=239008536&a=socialmedia&chapter_analytics_code=UA-43644048-1)
 
+## April 24-26 - Reactive Microservices with Vert.x and OpenShift
+
+* [Reactive Microservices with Vert.x and OpenShift](http://qconsp.com/presentation/reactive-microservices-vertx-and-openshift)
+
 ## April 25-28 - Great Indian Developer Summit (Bangalore)
 
 * [Better Performances with HTTP/2](http://www.developermarch.com/developersummit/session.html?insert=Thomas)
 * [Reactive Microservices with Eclipse Vert.x](http://www.developermarch.com/developersummit/session.html?insert=burr)
 
-## 4 May : JUG Milano
+## 4 May - JUG Milano
 
 * [Vert.x + Kotlin - fuga dal callback-hell](http://www.jugmilano.it/meeting-91.html) ([video](https://www.youtube.com/watch?v=coQucUwJMJU&t=2773s))
 
@@ -96,6 +100,10 @@ Feel free to make modify this page to add events you are aware about or open an 
 * [Going Reactive with Vert.x](http://www.jbcnconf.com/2017/infoSpeaker.html?ref=burrsutter)
 * [The reactive landscape](http://www.jbcnconf.com/2017/infoSpeaker.html?ref=cescoffier&utm_content=buffercde4a&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer)
 
+## June 29 - QCon NYC
+
+* [Polyglot, Reactive, Microservices with Vert.x](https://qconnewyork.com/ny2017/workshops/polyglot-reactive-microservices-vertx)
+
 ## July 18-21 - NFJS Uberconf Denver
 
 * [Programming with Vert.x](https://uberconf.com/conference/denver/2017/07/session?id=38952)
@@ -108,10 +116,10 @@ Feel free to make modify this page to add events you are aware about or open an 
 
 * [Introduction to Vert.x](https://www.nofluffjuststuff.com/conference/raleigh_durham/2017/08/session?id=39339)
 
-## 9-12 October - JAX London
+## October 9-12 - JAX London
 
 * [The Ultimate Asynchronous Stack](https://jaxlondon.com/software-architecture-design/the-ultimate-asynchronous-stack/)
 
-## 26-27 October - Blend Web Mix
+## October 26-27  - Blend Web Mix
 
 * [Les Cylons passent dans le cloud avec Vert.x](http://www.blendwebmix.com/speakers/philippe-charriere/)
