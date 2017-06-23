@@ -111,3 +111,7 @@ Feel free to make modify this page to add events you are aware about or open an 
 ## 9-12 October - JAX London
 
 * [The Ultimate Asynchronous Stack](https://jaxlondon.com/software-architecture-design/the-ultimate-asynchronous-stack/)
+
+## 26-27 October - Blend Web Mix
+
+* [Les Cylons passent dans le cloud avec Vert.x](http://www.blendwebmix.com/speakers/philippe-charriere/)
