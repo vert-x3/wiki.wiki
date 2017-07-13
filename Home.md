@@ -14,6 +14,7 @@
 - [Continuous Integration](https://github.com/vert-x3/wiki/wiki/Continuous-Integration)
 - [Performance Tuning](https://github.com/vert-x3/wiki/wiki/Performance-Tuning)
 - [Release Process](https://github.com/vert-x3/wiki/wiki/Release-Process)
+- [Trusted builds](https://github.com/vert-x3/wiki/wiki/How-to:-Trusted-builds)
 - [Vert.x Commits List](https://github.com/vert-x3/wiki/wiki/Vert.x-Commits-List)
 - [Vert.x stack - relationship between projects](https://github.com/vert-x3/issues-and-wiki/wiki/Vert.x-stack-projects)
 - [Project Release Naming Conventions](https://github.com/vert-x3/wiki/wiki/Project-release-naming)
