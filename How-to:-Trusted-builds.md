@@ -4,11 +4,13 @@ A `Trusted build` is a build where all dependency cryptographic signatures have 
 
 When building an application (with maven for example) a local cache of libraries is created in the build host. Having this cache speeds up the build and development process but opens an [attack vector](http://www.ontoillogical.com/blog/2014/07/28/how-to-take-over-any-java-developer/) for malicious 3rd party entities.
 
-Even though it is now common to use SSL to prevent MIDM attacks SSL can be broken and modified jars can be used instead. In order to secure this one must verify the signature of the artifact generated at build time by the trusted project owner.
+Even though it is now common to use SSL to prevent [MITM](https://en.wikipedia.org/wiki/Man-in-the-middle_attack) attacks [SSL can be broken](https://crypto.stanford.edu/ssl-mitm/) and modified jars can be used instead. In order to secure this one must verify the signature of the artifact generated at build time by the trusted project owner.
 
 ## How?
 
-Verify the build signatures is a simple step, if you're using `Maven` as your build system you need to add another plugin to your `pom.xml`, an example follows:
+Verify the build signatures can be a simple step if you are using a build tool such as [Apache Maven](https://maven.apache.org/), however the verification can be also performed manually using just [GnuPG](https://gnupg.org/).
+
+A manual verification with GnuPG is well described [here](http://branchandbound.net/blog/security/2012/08/verify-dependencies-using-pgp/). If you prefer to automate or integrate it with `Maven` as your build system, all you need is to add another plugin to your `pom.xml`, an example follows:
 
 ```xml
 <project>
@@ -46,7 +48,7 @@ Verify the build signatures is a simple step, if you're using `Maven` as your bu
 </project>
 ```
 
-This config will always verify your builds.
+This configuration will always verify your builds.
 
 If for some reason you prefer not to check on every build you can remove the plugin section and just execute the following command:
 
