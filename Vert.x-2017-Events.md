@@ -14,6 +14,10 @@ Past events have link to video / slides when available.
 
 * [The Ultimate Asynchronous Stack](https://jaxlondon.com/software-architecture-design/the-ultimate-asynchronous-stack/)
 
+## JugSummerCamp 15 - La Rochelle, France
+
+* Eclipse Vert.x for Dj fun and for profit!
+
 ## August 18-19 - Research Triangle Software Symposium (Raleigh/Duram) 
 
 * [Introduction to Vert.x](https://www.nofluffjuststuff.com/conference/raleigh_durham/2017/08/session?id=39339)
