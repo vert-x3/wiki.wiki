@@ -6,6 +6,10 @@ Feel free to make modify this page to add events you are aware about or open an 
 
 Past events have link to video / slides when available.
 
+## September 28-20 - Pixels.camp
+
+- No CPU cycle goes wasted with Paulo Lopes 
+
 ## November 6-10 - Devoxx BE
 
 - TBA ISPN Lab with Thomas Segismont
