@@ -36,7 +36,7 @@ Past events have link to video / slides when available.
 
 ## September 15 - JugSummerCamp (La Rochelle, France)
 
-* Eclipse Vert.x for Dj fun and for profit!
+* [Eclipse Vert.x for Dj fun and for profit!](http://www.jugsummercamp.org/edition/8/presentation/1178)
 
 ## August 18-19 - Research Triangle Software Symposium (Raleigh/Duram) 
 
