@@ -26,6 +26,10 @@ Past events have link to video / slides when available.
 
 * [The Ultimate Asynchronous Stack](https://jaxlondon.com/software-architecture-design/the-ultimate-asynchronous-stack/)
 
+# September 29 - Expert Talk Pune (India)
+
+* [Reactive microservices with Vert.x](https://www.meetup.com/fr-FR/expert-talks-Pune/events/242979868/?eventId=242979868)
+
 # September 29 - JUG Saxony
 
 - [Pimping up Industry Devices with Rasperry Pi, Vert.x und Java8" mit Anatole Tresch](https://jug-saxony-day.org/programm/#/SPEC3)
