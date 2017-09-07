@@ -6,9 +6,14 @@ Feel free to make modify this page to add events you are aware about or open an 
 
 Past events have link to video / slides when available.
 
+## November 24-25 - Codemotion.es
+
+- [Better performances on the server side with HTTP/2](https://2017.codemotion.es/en/agenda.html#5649626120060928/5166851730440192) with Thomas Segismont
+- [Streaming Data Workshop](https://2017.codemotion.es/en/agenda.html#5693168230072320/5176901953912832) with  Galder Zamarreño, Katia Aresti and Thomas Segismont
+
 ## November 6-10 - Devoxx BE
 
-- TBA ISPN Lab with Thomas Segismont
+- [Streaming Data Workshop](https://cfp.devoxx.be/2017/talk/PUM-8097/Streaming_Data_Workshop) with  Galder Zamarreño, Katia Aresti and Thomas Segismont
 
 ## November 4-5 - JavaDay
 
@@ -25,6 +30,10 @@ Past events have link to video / slides when available.
 ## October 9-12 - JAX London
 
 * [The Ultimate Asynchronous Stack](https://jaxlondon.com/software-architecture-design/the-ultimate-asynchronous-stack/)
+
+## October 1-5 - JavaOne
+
+* [Unleash Your Talents: Server-Side Kotlin for Mobile Developers](https://events.rainfocus.com/catalog/oracle/oow17/catalogjavaone17?search=CON3251) with Thomas Segismont
 
 ## September 29 - Expert Talk Pune (India)
 
