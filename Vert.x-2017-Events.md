@@ -35,6 +35,10 @@ Past events have link to video / slides when available.
 
 * [The Ultimate Asynchronous Stack](https://jaxlondon.com/software-architecture-design/the-ultimate-asynchronous-stack/)
 
+## October 6 - Vert.x NL Meetup
+
+* [The Introduction to Vert.x](https://www.meetup.com/nl-NL/Vert-x-NL/events/242375572/)
+
 ## October 1-5 - JavaOne
 
 * [Unleash Your Talents: Server-Side Kotlin for Mobile Developers](https://events.rainfocus.com/catalog/oracle/oow17/catalogjavaone17?search=CON3251) with Thomas Segismont
