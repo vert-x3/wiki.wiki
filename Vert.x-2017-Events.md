@@ -23,6 +23,10 @@ Past events have link to video / slides when available.
 
 * [Inter-reactive Kotlin applications](https://kotlinconf.com/sessions/)
 
+## November 2 - J-Fall
+
+* [From monolith to scalable microservices with Vert.x in less than 3 hours](http://jfall.nl/sessions/monolith-scalable-microservices-vert-x-less-3-hours/)
+
 ## October 26-27 - Blend Web Mix
 
 * [Les Cylons passent dans le cloud avec Vert.x](http://www.blendwebmix.com/speakers/philippe-charriere/)
