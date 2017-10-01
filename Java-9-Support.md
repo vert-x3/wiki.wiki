@@ -1,3 +1,22 @@
+This page tracks down the Java 9 support for Vert.x.
+
+## Vert.x 3.5.x
+
+### Expectations
+
+Major components of the Vert.x stack runs with a Java 9 JVM but without explicit Jigsaw support:
+
+- users can build and run applications using Vert.x with Java 9 but without an explicit Jigsaw support
+- users can use compile time code generation for service proxies with the Java 9
+- major components of stack are supported with Java 9, i.e the testsuite is executed with Java 9
+- major components of stack can have their projects built with Java 9 
+- the polyglot support is not expected because the languages runtimes may or not work with Java 9
+- the stack is released with Java 8
+
+### Support matrix
+
+todo.
+
 ## Checks
 
 * all our SPI are not necessary compatible with Java 9 (when the implementation is delivered in another jar file, in the same jar file no problem)
