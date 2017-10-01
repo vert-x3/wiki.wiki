@@ -12,8 +12,13 @@ Major components of the Vert.x stack runs with a Java 9 JVM but without explicit
 - major components of stack can have their projects built with Java 9 
 - the polyglot support is not expected because the languages runtimes may or not work with Java 9
 - the stack is released with Java 8
+- HTTP/2 applications can run out of the box and benefit from Java 9 ALPN support without requiring OpenSSL or the Jetty ALPN fix
 
 ### Support matrix
+
+### Open questions
+
+- jlink support ?
 
 todo.
 
