@@ -29,6 +29,8 @@ Major components of the Vert.x stack runs with a Java 9 JVM but without explicit
 |vertx-grpc|:partly_sunny:|client does not send ALPN with JDK SSL
 |vertx-mail-client|:sunny:|
 |vertx-lang-js|:zap:|
+|vertx-lang-groovy|:zap:|
+|vertx-lang-ruby|:sunny:|a gem deployment test does not pass
 |===
 
 ## Known issues (and possible fixes)
