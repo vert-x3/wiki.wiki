@@ -16,7 +16,10 @@ Major components of the Vert.x stack runs with a Java 9 JVM but without explicit
 
 ## Support matrix
 
-todo.
+|===
+|vertx-codegen|ok
+|vertx-core|ok
+|===
 
 ## Issues found and solutions
 
