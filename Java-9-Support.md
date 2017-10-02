@@ -1,8 +1,8 @@
 This page tracks down the Java 9 support for Vert.x.
 
-## Vert.x 3.5.x
+# Vert.x 3.5.x
 
-### Expectations
+## Expectations
 
 Major components of the Vert.x stack runs with a Java 9 JVM but without explicit Jigsaw support:
 
@@ -14,19 +14,19 @@ Major components of the Vert.x stack runs with a Java 9 JVM but without explicit
 - the stack is released with Java 8
 - HTTP/2 applications can run out of the box and benefit from Java 9 ALPN support without requiring OpenSSL or the Jetty ALPN fix
 
-### Support matrix
+## Support matrix
 
 todo.
 
-### Issues found and solutions
+## Issues found and solutions
 
-#### vertx-grpc does not work with SSL
+### vertx-grpc does not work with SSL
 
 See https://github.com/grpc/grpc-java/issues/3532
 
 NOTE: it *should* work for OpenSSL (not tested).
 
-#### `slf4j-log4j12` NPE in `Log4jMDCAdapter`
+### `slf4j-log4j12` NPE in `Log4jMDCAdapter`
 
 Found in `vertx-mail-client` when running the tests with Java 9
 
@@ -42,13 +42,13 @@ Exception in thread "pool-1-thread-1" java.lang.NullPointerException
 
 Solution: updgrade slf4j version from `1.7.21` to `1.7.25`
 
-### Open questions
+## Open questions
 
 - jlink support ?
 
 todo.
 
-## Checks
+# Checks
 
 * all our SPI are not necessary compatible with Java 9 (when the implementation is delivered in another jar file, in the same jar file no problem)
 * Paul Bakker wrote this: https://github.com/vert-x3/issues/issues/116#issuecomment-227565026, we have split-packages, and not only there.
