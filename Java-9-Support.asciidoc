@@ -33,11 +33,11 @@ Major components of the Vert.x stack runs with a Java 9 JVM but without explicit
 
 ## Known issues (and possible fixes)
 
-### vertx-grpc does not work with SSL
+### vertx-grpc client does not work with SSL
 
 See https://github.com/grpc/grpc-java/issues/3532
 
-NOTE: it *should* work for OpenSSL (not tested).
+NOTE: it *should* work for OpenSSL (not tested) and it should work for server.
 
 ### SLF4J / Log4J12 adapter NPE
 
