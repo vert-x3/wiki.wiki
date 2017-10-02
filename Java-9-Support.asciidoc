@@ -31,7 +31,7 @@ Major components of the Vert.x stack runs with a Java 9 JVM but without explicit
 |vertx-lang-js|:zap:|
 |===
 
-## Issues found and solutions
+## Known issues (and possible fixes)
 
 ### vertx-grpc does not work with SSL
 
