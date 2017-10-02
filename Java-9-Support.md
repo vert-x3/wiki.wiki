@@ -16,6 +16,26 @@ Major components of the Vert.x stack runs with a Java 9 JVM but without explicit
 
 ### Support matrix
 
+todo.
+
+### Issues found and solutions
+
+#### `slf4j-log4j12` NPE in `Log4jMDCAdapter`
+
+Found in `vertx-mail-client` when running the tests with Java 9
+
+```
+Exception in thread "pool-1-thread-1" java.lang.NullPointerException
+	at org.slf4j.impl.Log4jMDCAdapter.setContextMap(Log4jMDCAdapter.java:81)
+	at org.slf4j.MDC.setContextMap(MDC.java:264)
+	at org.subethamail.smtp.server.Session.run(Session.java:125)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+	at java.base/java.lang.Thread.run(Thread.java:844)
+```
+
+Solution: updgrade slf4j version from `1.7.21` to `1.7.25`
+
 ### Open questions
 
 - jlink support ?
@@ -30,4 +50,3 @@ todo.
 * How Nashorn and JRuby are going to work, as they can’t import everything (and they don’t know what need to be loaded). I guess it will be the same issue for Groovy.
 * Netty usage of Unsafe (as well as HZ) may be an issue (even if I think Unsafe has been allowed)
 * All accesses to Java internal classes (DNS, SSL…) are prohibited
-
