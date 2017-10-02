@@ -20,6 +20,12 @@ todo.
 
 ### Issues found and solutions
 
+#### vertx-grpc does not work with SSL
+
+See https://github.com/grpc/grpc-java/issues/3532
+
+NOTE: it *should* work for OpenSSL (not tested).
+
 #### `slf4j-log4j12` NPE in `Log4jMDCAdapter`
 
 Found in `vertx-mail-client` when running the tests with Java 9
