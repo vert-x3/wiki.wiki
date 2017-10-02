@@ -32,7 +32,7 @@ Major components of the Vert.x stack runs with a Java 9 JVM but without explicit
 |vertx-mail-client|:sunny:|
 |vertx-dropwizard-metrics|:sunny:|
 |vertx-consult-client|:sunny:|
-|vertx-lang-kotlin|: partly_sunny:|vertx-lang-kotlin-compiler fails
+|vertx-lang-kotlin|:partly_sunny:|vertx-lang-kotlin-compiler fails
 |vertx-lang-js|:zap:|
 |vertx-lang-groovy|:zap:|
 |vertx-lang-ceylon|:zap:|
@@ -62,6 +62,10 @@ Exception in thread "pool-1-thread-1" java.lang.NullPointerException
 ```
 
 fix: updgrade slf4j version from `1.7.21` to `1.7.25`
+
+### Kotlin compiling verticle factory fails
+
+Not yet investigated 
 
 ## Open questions
 
