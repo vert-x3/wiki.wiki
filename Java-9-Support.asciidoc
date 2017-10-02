@@ -24,6 +24,7 @@ Major components of the Vert.x stack runs with a Java 9 JVM but without explicit
 |vertx-mongo-client|:sunny:|
 |vertx-redis|:sunny:|
 |vertx-auth|:sunny:|
+|vertx-rx|:sunny:|
 |vertx-web|:sunny:|rocker template engine maven plugin fails
 |vertx-service-proxy|:sunny:|
 |vertx-grpc|:partly_sunny:|client does not send ALPN with JDK SSL
