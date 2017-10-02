@@ -26,7 +26,7 @@ See https://github.com/grpc/grpc-java/issues/3532
 
 NOTE: it *should* work for OpenSSL (not tested).
 
-### `slf4j-log4j12` NPE in `Log4jMDCAdapter`
+### SLF4J / Log4J12 adapter NPE
 
 Found in `vertx-mail-client` when running the tests with Java 9
 
@@ -40,7 +40,7 @@ Exception in thread "pool-1-thread-1" java.lang.NullPointerException
 	at java.base/java.lang.Thread.run(Thread.java:844)
 ```
 
-Solution: updgrade slf4j version from `1.7.21` to `1.7.25`
+fix: updgrade slf4j version from `1.7.21` to `1.7.25`
 
 ## Open questions
 
