@@ -17,8 +17,10 @@ Major components of the Vert.x stack runs with a Java 9 JVM but without explicit
 ## Support matrix
 
 |===
-|vertx-codegen|[x]
-|vertx-core|ok
+|vertx-codegen|:sunny:|
+|vertx-core|:sunny:|
+|vertx-grpc|:partly_sunny:|client does not send ALPN with JDK SSL
+|vertx-lang-js|:zap:|
 |===
 
 ## Issues found and solutions
