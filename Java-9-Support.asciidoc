@@ -26,6 +26,7 @@ Major components of the Vert.x stack runs with a Java 9 JVM but without explicit
 |vertx-auth|:sunny:|
 |vertx-rx|:sunny:|
 |vertx-mqtt|:sunny:|
+|vertx-circuit-breaker|:sunny:|
 |vertx-hazelcast|:sunny:|
 |vertx-infinispan|:sunny:|
 |vertx-mysql-postgresql-service|:sunny:|
