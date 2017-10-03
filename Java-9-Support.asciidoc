@@ -25,6 +25,7 @@ Major components of the Vert.x stack runs with a Java 9 JVM but without explicit
 |vertx-redis|:sunny:|
 |vertx-auth|:sunny:|
 |vertx-rx|:sunny:|
+|vertx-mqtt|:sunny:|
 |vertx-hazelcast|:sunny:|
 |vertx-web|:sunny:|rocker template engine maven plugin fails
 |vertx-service-proxy|:sunny:|
