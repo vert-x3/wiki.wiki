@@ -37,6 +37,7 @@ Major components of the Vert.x stack runs with a Java 9 JVM but without explicit
 |vertx-stomp|:sunny:|
 |vertx-proton|:sunny:|
 |vertx-amqp-bridge|:sunny:|
+|vertx-reactive-streams|:sunny:|
 |vertx-dropwizard-metrics|:sunny:|
 |vertx-consul-client|:sunny:|
 |vertx-rabbitmq-client|:sunny:|
