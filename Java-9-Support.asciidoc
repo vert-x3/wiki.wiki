@@ -32,6 +32,7 @@ Major components of the Vert.x stack runs with a Java 9 JVM but without explicit
 |vertx-service-proxy|:sunny:|
 |vertx-grpc|:partly_sunny:|client does not send ALPN with JDK SSL
 |vertx-mail-client|:sunny:|
+|vertx-shell|:sunny:|
 |vertx-dropwizard-metrics|:sunny:|
 |vertx-consult-client|:sunny:|
 |vertx-lang-kotlin|:partly_sunny:|vertx-lang-kotlin-compiler fails
