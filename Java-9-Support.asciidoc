@@ -35,7 +35,8 @@ Major components of the Vert.x stack runs with a Java 9 JVM but without explicit
 |vertx-shell|:sunny:|
 |vertx-stomp|:sunny:|
 |vertx-dropwizard-metrics|:sunny:|
-|vertx-consult-client|:sunny:|
+|vertx-consul-client|:sunny:|
+|vertx-kafka-client|:zap:|the current Kafka version does not run with Java 9 (0.11.0.1), next one should + need to add `--add-modules java.xml.bind` to surefire `argLine`
 |vertx-lang-kotlin|:partly_sunny:|vertx-lang-kotlin-compiler fails
 |vertx-lang-js|:zap:|
 |vertx-lang-groovy|:zap:|
