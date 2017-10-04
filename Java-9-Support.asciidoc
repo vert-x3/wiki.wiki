@@ -44,7 +44,7 @@ Major components of the Vert.x stack runs with a Java 9 JVM but without explicit
 |vertx-reactive-streams|:sunny:|
 |vertx-dropwizard-metrics|:sunny:|
 |vertx-consul-client|:sunny:|
-|vertx-service-discovery|:zap:|restassured uses `javax.xml.bind.JAXBException`
+|vertx-service-discovery|:zap:|`restassured` uses `javax.xml.bind.JAXBException`
 |vertx-rabbitmq-client|:sunny:|
 |vertx-kafka-client|:zap:|the current Kafka version does not run with Java 9 (0.11.0.1), next one should + need to add `--add-modules java.xml.bind` to surefire `argLine`
 |vertx-lang-kotlin|:partly_sunny:|vertx-lang-kotlin-compiler fails
