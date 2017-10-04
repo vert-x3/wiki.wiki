@@ -51,6 +51,7 @@ Major components of the Vert.x stack runs with a Java 9 JVM but without explicit
 |vertx-lang-groovy|:zap:|
 |vertx-lang-ceylon|:zap:|some issues need workaround, but one blocks: https://github.com/ceylon/ceylon/issues/7272
 |vertx-lang-ruby|:sunny:|a gem deployment test does not pass
+|vertx-camel-bridge|:zap:|usage of `javax.xml.bind.annotation.XmlRootElement` in Camel
 |===
 
 ## Known issues (and possible fixes)
