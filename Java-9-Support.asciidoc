@@ -39,6 +39,7 @@ Major components of the Vert.x stack runs with a Java 9 JVM but without explicit
 |vertx-tcp-eventbus-bridge|:sunny:|
 |vertx-stomp|:sunny:|
 |vertx-proton|:sunny:|
+|vertx-bridge-common|:sunny:|
 |vertx-amqp-bridge|:sunny:|
 |vertx-unit|:sunny:|`LangTest` are disabled
 |vertx-reactive-streams|:sunny:|
