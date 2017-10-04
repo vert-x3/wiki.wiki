@@ -27,6 +27,7 @@ Major components of the Vert.x stack runs with a Java 9 JVM but without explicit
 |vertx-rx|:sunny:|
 |vertx-mqtt|:sunny:|
 |vertx-circuit-breaker|:sunny:|
+|vertx-config|:sunny:|upgrade to Powermock 2.0.0-beta.5 for Java 9 / exclude `com.sun:tools` dependency of `kubernetes-server-mock`
 |vertx-hazelcast|:sunny:|
 |vertx-infinispan|:sunny:|
 |vertx-mysql-postgresql-service|:sunny:|
