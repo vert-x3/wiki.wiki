@@ -59,6 +59,7 @@ Major components of the Vert.x stack runs with a Java 9 JVM but without explicit
 |vertx-lang-ruby|:sunny:|a gem deployment test does not pass
 |vertx-camel-bridge|:zap:|usage of `javax.xml.bind.annotation.XmlRootElement` in Camel
 |vertx-jca|:sunny:|
+|vertx-sync|:zap:|
 |===
 
 ## Known issues (and possible fixes)
