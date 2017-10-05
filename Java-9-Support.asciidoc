@@ -93,6 +93,7 @@ Not yet investigated
 ## Open questions
 
 - jlink support ?
+- manifest module name (see http://blog.joda.org/2017/05/java-se-9-jpms-automatic-modules.html) ?
 
 todo.
 
