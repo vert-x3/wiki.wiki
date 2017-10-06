@@ -58,7 +58,7 @@ Major components of the Vert.x stack runs with a Java 9 JVM but without explicit
 |vertx-http-service-factory|:zap:|classloader isolation problems
 |vertx-lang-ceylon|:zap:|some issues need workaround, but one blocks: https://github.com/ceylon/ceylon/issues/7272
 |vertx-lang-ruby|:sunny:|
-|vertx-camel-bridge|:zap:|usage of `javax.xml.bind.annotation.XmlRootElement` in Camel
+|vertx-camel-bridge|:zap:|usage of `javax.xml.bind.annotation.XmlRootElement` in Camel, version 2.20.0 should be ok
 |vertx-jca|:sunny:|
 |vertx-sync|:zap:|
 |===
