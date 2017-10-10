@@ -31,6 +31,10 @@ Past events have link to video / slides when available.
 
 * [Les Cylons passent dans le cloud avec Vert.x](http://www.blendwebmix.com/speakers/philippe-charriere/)
 
+## October 13 - Pacific Northwest Software Symposium (Seattle)
+
+* [Introduction to Vert.x by Daniel Hinojosa](https://www.nofluffjuststuff.com/conference/seattle/2017/10/session?id=39830)
+
 ## October 9-12 - JAX London
 
 * [The Ultimate Asynchronous Stack](https://jaxlondon.com/software-architecture-design/the-ultimate-asynchronous-stack/)
