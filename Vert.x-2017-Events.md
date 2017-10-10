@@ -11,6 +11,10 @@ Past events have link to video / slides when available.
 - [Better performances on the server side with HTTP/2](https://2017.codemotion.es/en/agenda.html#5649626120060928/5166851730440192) with Thomas Segismont
 - [Streaming Data Workshop](https://2017.codemotion.es/en/agenda.html#5693168230072320/5176901953912832) with  Galder Zamarreño, Katia Aresti and Thomas Segismont
 
+## November 23 - MadridJUG
+
+* Modern app programming with RxJava and Eclipse Vert.x with Thomas Segismont
+
 ## November 6-10 - Devoxx BE
 
 - [Streaming Data Workshop](https://cfp.devoxx.be/2017/talk/PUM-8097/Streaming_Data_Workshop) with  Galder Zamarreño, Katia Aresti and Thomas Segismont
@@ -164,6 +168,7 @@ Past events have link to video / slides when available.
 ## March 2-3 - Reactsphere (Krakow)
 
 * Modern app programming with RxJava and Vert.x (http://reactsphere.org) ([video](https://youtu.be/XMJYNhuSKbY) / [slides](https://fr.slideshare.net/ThomasSegismont/modern-app-programming-with-rxjava-and-eclipse-vertx))
+
 ## February 8 - SnowCamp (Grenoble)
 
 * Reactive distributed app with Vert.x
