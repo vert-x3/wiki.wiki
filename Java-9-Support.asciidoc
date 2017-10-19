@@ -14,6 +14,12 @@ Major components of the Vert.x stack runs with a Java 9 JVM but without explicit
 - the stack is released with Java 8
 - HTTP/2 applications can run out of the box and benefit from Java 9 ALPN support without requiring OpenSSL or the Jetty ALPN fix
 
+## Vert.x 3.5.0
+
+Provides support for most of the Java stack, Kotlin, Ruby and JavaScript, refer to the support matrix below.
+
+Major components works as Java 9 anonymous modules.
+
 ## Support matrix
 
 |===
