@@ -11,6 +11,8 @@ Here is the process:
 * All development work [1] is carried out in a repository under the [Vert-x3 organisation](https://github.com/vert-x3/). If you are starting a completely new project ask an administrator to create an empty repository for you.
 * For any changes > 10 lines or so, do not work directly on a `master` branch. `master` branches should never be a work-in-progress, they should be always maintained in a state that we are happy for users to run in production.
 * For small changes < 10 lines or so (e.g. correcting typos, small changes to configuration and such-like) you can make those changes directly on a `master` branch.
+* Issue related to a component must have its milestone set, e.g, a bug fix on `vertx-core` has for milestone `3.5.1`...
+* Issue irrelevant to the changelog of the component shall have an `invalid` label and no milestone set, e.g questions
 * When doing an initial work on a new project, it's a convention to do that initial work on a branch named `initial-work`.
 * If you've done any work, push your work branch at least once a day. It doesn't matter if it's not finished. It doesn't matter if it doesn't compile. Pushing your work serves two main purposes:
     * It provides visibility to the other developers, and to the wider community about the approach you are taking. Other developers can make comments on commits and discuss progress. It avoids situations where a developer has spent 2 months working on something behind closed doors before presenting it, only to find out it's taken a completely wrong approach. If you don't push the assumption will be no coding is going on.
