@@ -19,5 +19,6 @@
 - [Vert.x stack - relationship between projects](https://github.com/vert-x3/issues-and-wiki/wiki/Vert.x-stack-projects)
 - [Project Release Naming Conventions](https://github.com/vert-x3/wiki/wiki/Project-release-naming)
 - [How documentation is produced](Documentation)
+- [2017 Events](Vert.x-2017-Events)
 - [IntelliJ IDEA licenses for developers](https://github.com/vert-x3/wiki/wiki/Free-IntelliJ-licenses)
 - [List of presentations about Vert.x](https://github.com/vert-x3/wiki/wiki/Presentations-about-Vert.x)
