@@ -6,6 +6,10 @@ Feel free to make modify this page to add events you are aware about or open an 
 
 Past events have link to video / slides when available.
 
+## November 28 - Eclipse Day Lyon
+
+* Eclipse Vert.x with Julien Ponge
+
 ## November 24-25 - Codemotion.es
 
 - [Better performances on the server side with HTTP/2](https://2017.codemotion.es/en/agenda.html#5649626120060928/5166851730440192) with Thomas Segismont
@@ -14,6 +18,10 @@ Past events have link to video / slides when available.
 ## November 23 - MadridJUG
 
 * Modern app programming with RxJava and Eclipse Vert.x with Thomas Segismont
+
+## November 9 - Kotlin Lyon User Group
+
+* Vert.x with Julien Ponge
 
 ## November 6-10 - Devoxx BE
 
@@ -65,7 +73,7 @@ Past events have link to video / slides when available.
 
 ## September 15 - JugSummerCamp (La Rochelle, France)
 
-* [Eclipse Vert.x for Dj fun and for profit!](http://www.jugsummercamp.org/edition/8/presentation/1178)
+* [Eclipse Vert.x for Dj fun and for profit!](http://www.jugsummercamp.org/edition/8/presentation/1178) with Julien Ponge
 
 ## August 18-19 - Research Triangle Software Symposium (Raleigh/Duram) 
 
