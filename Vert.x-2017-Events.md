@@ -6,6 +6,11 @@ Feel free to make modify this page to add events you are aware about or open an 
 
 Past events have link to video / slides when available.
 
+## December 12 - Paris JUG
+
+* [Applications réactives avec Vert.x](https://www.parisjug.org/xwiki/wiki/oldversion/view/Meeting/20171212)
+* [Retour d'expérience sur Vert.x](https://www.parisjug.org/xwiki/wiki/oldversion/view/Meeting/20171212)
+
 ## November 28 - Eclipse Day Lyon
 
 * Eclipse Vert.x with Julien Ponge
