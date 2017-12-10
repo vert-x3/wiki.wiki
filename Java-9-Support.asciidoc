@@ -101,3 +101,4 @@ Not yet investigated
 
 - jlink support ?
 - manifest module name (see http://blog.joda.org/2017/05/java-se-9-jpms-automatic-modules.html) ?
+- JPMS module names page https://github.com/jodastephen/jpms-module-names
