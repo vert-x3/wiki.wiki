@@ -103,8 +103,7 @@ The project lead has the power to resolve disputes and determine direction if co
 
 # IOT
 
-* Vert.x MQTT Server - Paolo Patierno
-* Vert.x MQTT Client - Paolo Patierno
+* Vert.x MQTT - Paolo Patierno
 
 ## Services
 
