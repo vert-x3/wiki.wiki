@@ -124,7 +124,6 @@ The project lead has the power to resolve disputes and determine direction if co
 
 * Vert.x OpenShift Cartridge - Clement Escoffier
 * Vert.x Docker Images - Clement Escoffier
-* Kubernetes/Fabric8 integration - James Strachan
 
 ## Codegen/docgen
 
@@ -154,6 +153,16 @@ The project lead has the power to resolve disputes and determine direction if co
 * Kotlin - Sergey Mashkov
 * Python - Jordan Halterman
 
-## Retiring components
+## Retired components
 
-* JGroups Cluster Manager - Fabio Marinelli
+* JGroups Cluster Manager
+
+## Retired contributors
+
+* Tim Fox (Founder & Emeritus)
+* Norman Maurer (Emeritus)
+* Pid ster
+* Nick Scavelli
+* James Strachan
+* Fabio Marinelli
+* Rajith Attapattu 
