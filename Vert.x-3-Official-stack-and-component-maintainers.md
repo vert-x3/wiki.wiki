@@ -92,6 +92,7 @@ The project lead has the power to resolve disputes and determine direction if co
 ## Testing
 
 * Vert.x Unit - Julien Viet
+* Vert.x Junit 5 - Julien Ponge
 
 ## Clustering
 
