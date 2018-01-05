@@ -49,6 +49,7 @@ Major components works as Java 9 anonymous modules.
 |vertx-bridge-common|:sunny:|
 |vertx-amqp-bridge|:sunny:|
 |vertx-unit|:sunny:|`LangTest` are disabled
+|vertx-junit5|:sunny:|
 |vertx-reactive-streams|:sunny:|
 |vertx-dropwizard-metrics|:sunny:|
 |vertx-consul-client|:sunny:|
