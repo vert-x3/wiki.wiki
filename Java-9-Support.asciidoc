@@ -1,5 +1,13 @@
 This page tracks down the Java 9 support for Vert.x.
 
+# Vert.x 3.6.x
+
+## Expectations
+
+- fix vertx-web-common split package support
+- decouple the languages integration from the actual components
+- JPMS automatic modules for mainstream modules
+
 # Vert.x 3.5.x
 
 ## Expectations
