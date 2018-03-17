@@ -5,6 +5,7 @@ This page tracks down the Java 9 support for Vert.x.
 ## Expectations
 
 - fix vertx-web-common split package support
+- use MR jars for shading Java 8 compiler internals
 - decouple the languages integration from the actual components
 - JPMS automatic modules for mainstream modules
 
