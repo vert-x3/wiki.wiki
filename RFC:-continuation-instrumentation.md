@@ -27,6 +27,7 @@ Current status:
   * Other vertx-core API (event bus, shared data, verticle deployment, etc...)
   * Check how it works with API build on top of vertx-ore (vertx-web, vertx-web-client ,etc...)
   * Kotlin coroutines support
+  * RxJava support
   * ???
 
 ## SPI
@@ -116,7 +117,7 @@ For a more complete example, see https://github.com/eclipse/vert.x/blob/continua
 
 Each Vert.x component will need to be checked with integration tests.
 
-Some components will out of the box benefit from vertx-core instrumentation, e.g vertx-jdbc-client relies on `executeBlocking`, `vertx-mqtt` relies on `NetClient`/`NetServer`, so there should not be much to do.
+Some components will out of the box benefit from vertx-core instrumentation, e.g vertx-jdbc-client relies on `executeBlocking`, vertx-mqtt relies on `NetClient`/`NetServer`, so there should not be much to do.
 
 Some components will require instrumentation, e.g vertx-mongo-client, etc...
 
