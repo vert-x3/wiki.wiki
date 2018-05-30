@@ -146,7 +146,7 @@ someMethod(result -> dispatcher.handle(result));
 For Vert.x 4, we could use the `CompletableFuture` API:
 
 ```
-// A completable future that when called dispatch the event on the current Vert.x context
+// A completable future that when completed dispatches the event on the current Vert.x context
 // wrapping the actual handler
 CompletableFuture<T> future = vertx.completableFuture(callback);
 someMethod(result -> {
