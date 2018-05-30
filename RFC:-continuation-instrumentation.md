@@ -3,9 +3,8 @@
 A set of hooks in Vert.x for instrumenting continuations, part of Vert.x value add.
 
 * Goals
-  * supportable
-  * no overhead when disabled
   * allow transparent propagation of thread local semantics (continuation/flow local) when using Vert.x APIs
+  * no overhead when disabled
   * minimal work for integrating third party libraries
 * Non goals
   * perform actual propagation (at least in vertx-core)
@@ -24,6 +23,7 @@ Current status:
   * `io.vertx.core.Context`
   * Timers
 * Todo
+  * worker verticle support (with `HttpServer`, `NetServer`, etc...)
   * Other vertx-core API (event bus, shared data, verticle deployment, etc...)
   * Check how it works with API build on top of vertx-ore (vertx-web, vertx-web-client ,etc...)
   * Kotlin coroutines support
