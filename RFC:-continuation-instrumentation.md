@@ -23,11 +23,11 @@ Current status:
   * `io.vertx.core.Context`
   * Timers
 * Todo
-  * worker verticle support (with `HttpServer`, `NetServer`, etc...)
-  * other vertx-core API (event bus, shared data, verticle deployment, etc...)
-  * check how it works with API build on top of vertx-ore (vertx-web, vertx-web-client ,etc...)
-  * Kotlin coroutines support
-  * RxJava support
+  * [ ] worker verticle support (with `HttpServer`, `NetServer`, etc...)
+  * [ ] other vertx-core API (event bus, shared data, verticle deployment, etc...)
+  * [ ] check how it works with API build on top of vertx-ore (vertx-web, vertx-web-client ,etc...)
+  * [ ] Kotlin coroutines support
+  * [ ] RxJava support
   * ???
 
 ## SPI
@@ -162,5 +162,4 @@ someMethod(result -> {
   completion.complete(result);
 });
 ```
-
 
