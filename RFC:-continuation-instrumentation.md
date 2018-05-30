@@ -24,8 +24,8 @@ Current status:
   * Timers
 * Todo
   * worker verticle support (with `HttpServer`, `NetServer`, etc...)
-  * Other vertx-core API (event bus, shared data, verticle deployment, etc...)
-  * Check how it works with API build on top of vertx-ore (vertx-web, vertx-web-client ,etc...)
+  * other vertx-core API (event bus, shared data, verticle deployment, etc...)
+  * check how it works with API build on top of vertx-ore (vertx-web, vertx-web-client ,etc...)
   * Kotlin coroutines support
   * RxJava support
   * ???
