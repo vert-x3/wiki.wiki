@@ -112,6 +112,14 @@ class myTracingInterceptor {
 
 For a more complete example, see https://github.com/eclipse/vert.x/blob/continuation-instrumentation/src/test/java/io/vertx/test/core/instrumentation/TestInstrumentation.java
 
+### Vert.x API
+
+Each Vert.x component will need to be checked with integration tests.
+
+Some components will out of the box benefit from vertx-core instrumentation, e.g vertx-jdbc-client relies on `executeBlocking`, `vertx-mqtt` relies on `NetClient`/`NetServer`, so there should not be much to do.
+
+Some components will require instrumentation, e.g vertx-mongo-client, etc...
+
 ### User API
 
 When user needs to integrate with third party asynchronous libraries, they often use `runOnContext` to go back on the Vert.x event loop.
