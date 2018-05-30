@@ -24,7 +24,7 @@ Current status:
   * `io.vertx.core.Context`
   * Timers
 * Todo
-  * Other vertx-core API (shared data, verticle deployment, etc...)
+  * Other vertx-core API (event bus, shared data, verticle deployment, etc...)
   * Check how it works with API build on top of vertx-ore (vertx-web, vertx-web-client ,etc...)
   * Kotlin coroutines support
   * ???
