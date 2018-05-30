@@ -9,6 +9,7 @@ A set of hooks in Vert.x for instrumenting continuations, part of Vert.x value a
   * minimal work for integrating third party libraries
 * Non goals
   * perform actual propagation (at least in vertx-core)
+  * demarcate continuation / flows, i.e when to start/stop instrumenting, this is left to the actual metrics SPI
 
 Tech preview in Vert.x 3.6, supported in 4.0.
 
@@ -20,8 +21,13 @@ Current status:
 * API covered and tested
   * `io.vertx.core.net`
   * `io.vertx.core.http`
-  * `io.vertx.core.Vertx`
   * `io.vertx.core.Context`
+  * Timers
+* Todo
+  * Other vertx-core API (shared data, verticle deployment, etc...)
+  * Check how it works with API build on top of vertx-ore (vertx-web, vertx-web-client ,etc...)
+  * Kotlin coroutines support
+  * ???
 
 ## SPI
 
