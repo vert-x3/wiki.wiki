@@ -21,10 +21,12 @@ Current status:
   * `io.vertx.core.net`
   * `io.vertx.core.http`
   * `io.vertx.core.Context`
+  * `io.vertx.core.shareddata`
+  * `io.vertx.core.eventbus`
   * Timers
 * Todo
   * [ ] worker verticle support (with `HttpServer`, `NetServer`, etc...)
-  * [ ] other vertx-core API (event bus, shared data, verticle deployment, etc...)
+  * [ ] other vertx-core API (verticle deployment, etc...)
   * [ ] check how it works with API build on top of vertx-ore (vertx-web, vertx-web-client ,etc...)
   * [ ] Kotlin coroutines support
   * [ ] RxJava support
