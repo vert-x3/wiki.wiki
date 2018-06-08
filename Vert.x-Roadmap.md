@@ -6,6 +6,7 @@ See release notes.
 
 - https://github.com/vert-x3/wiki/wiki/3.5.0-Release-Notes
 - https://github.com/vert-x3/wiki/wiki/3.5.1-Release-Notes
+- https://github.com/vert-x3/wiki/wiki/3.5.2-Release-Notes
 
 ## Vert.x 3.4.0
 
