@@ -98,3 +98,11 @@ public interface BufferedQueue<T> extends ReadStream<T> {
   BufferedQueue<T> writableHandler(Handler<Void> handler);
 }
 ```
+
+## Unscheduled features
+
+These features could either be in 3.6 or 4 depending on community contributions.
+
+### Streaming over EventBus
+
+todo
