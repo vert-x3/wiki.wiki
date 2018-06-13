@@ -56,6 +56,33 @@ Vert.x shall provide instrumentation of its asynchronous flows to enable these u
 
 See this [RFC](https://github.com/vert-x3/wiki/wiki/RFC:-continuation-instrumentation) for the details.
 
+#### Stream improvements
+
+Vert.x streams are complicated to implement (threading, reentrancy, data races) and actual adapters using request flow control (RxJava,Reactive-Streams) have to maintain an extra queue for buffering unrequested items until they are requested.
+
+The `ReadStream` interface should be augmented with a `fetch` operation that allows to provide request based control. The stream interface continues to operate with `pause`/`resume` control that is easier to use (and also more realistic with actual transports such as TCP, as request based flow control has to prefetch for efficiency in practice).
+
+The intention is to move from two states (`paused` / `flowing`) to (`fetching[n]` / `flowing`) and the interface would gain the `fetch` method:
+
+```
+public interface ReadStream<T> {
+
+  // Set the stream into flowing mode
+  @Fluent
+  ReadStream<T> resume();
+
+  // Set the stream into fetch mode with no fetched items
+  @Fluent
+  ReadStream<T> pause();
+
+  // Set the stream into fetch mode with the specified amount of fetched items
+  // or increase the current amount of fetched items if the stream was previously fetching
+  @Fluent
+  ReadStream<T> fetch(long amount);
+
+}
+```
+
 ## Vert.x 3.5
 
 See release notes.
