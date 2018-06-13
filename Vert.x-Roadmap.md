@@ -1,5 +1,7 @@
 This document present the Vert.x projects global roadmap for the next releases (and previous).
 
+* [4.0](#Vert.x-4.0)
+
 ## Vert.x 4.0
 
 - Vert.x 4 modernizes a few important aspects of Vert.x 3 and breaking changes can be expected
