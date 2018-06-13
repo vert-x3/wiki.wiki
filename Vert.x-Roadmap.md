@@ -103,6 +103,10 @@ public interface BufferedQueue<T> extends ReadStream<T> {
 }
 ```
 
+#### Stack languages decoupling
+
+todo.
+
 ## Other features
 
 These features could either be in 3.6 or 4 depending on community contributions, they are currently not scheduled for a specific version.
