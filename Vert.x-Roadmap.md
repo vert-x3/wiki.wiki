@@ -1,7 +1,7 @@
 This document present the Vert.x projects global roadmap for the next releases (and previous).
 
 * [4.0](#Vert.x-4.0)
-* [4.6](#Vert.x-3.6)
+* [3.6](#Vert.x-3.6)
 
 ## Vert.x 4.0
 
