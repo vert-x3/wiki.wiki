@@ -109,3 +109,42 @@ These features could either be in 3.6 or 4 depending on community contributions,
 
 ### Streaming over EventBus
 
+The `EventBus` is not adapted for flow control or sending large payloads which are typical properties provided by streams. Instead of implementing these features in the event bus, we want instead to provide stream over the event bus, where the bus is used to lookup and negotiate streams between two parties. In addition it can be beneficial to Vert.x service proxies to provide streaming support in a similar fashion gRPC does.
+
+Streaming the combination of a protocol for negotiating streams over the event bus and a transport. The base transport can be the event bus.
+
+Opening a stream for read:
+
+* The client binds a unique consumer at `$addr`
+* The client sends a request/response message to the service addres
+   * with header `stream=open`
+   * With header `addr=$addr`
+* The service receives and
+   * acks the message
+   * emits messages to `$addr` until done
+
+Opening a stream for write:
+
+* The client sends a request/response message to the service
+  * with header `stream=open`
+* The service upon request
+  * binds a consumer at `$addr`
+  * acks the request with `$addr`
+* The client
+  * receives the response
+  * emits message to $addr until done
+
+Service proxy generation:
+
+Support streams in Proxygen in a similar fashion @ProxyClose does, extending the service proxy protocol:
+
+```
+JsonObject json = msg.body();
+   switch (msg.headers().get("action")) {
+      case “stream”:
+        String addr = msg.headers().get(“addr”);
+        … 
+   }
+```
+
+
