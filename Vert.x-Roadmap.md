@@ -109,4 +109,3 @@ These features could either be in 3.6 or 4 depending on community contributions,
 
 ### Streaming over EventBus
 
-todo
