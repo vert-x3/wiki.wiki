@@ -58,11 +58,13 @@ See this [RFC](https://github.com/vert-x3/wiki/wiki/RFC:-continuation-instrument
 
 #### Stream improvements
 
-Vert.x streams are complicated to implement (threading, reentrancy, data races) and actual adapters using request flow control (RxJava,Reactive-Streams) have to maintain an extra queue for buffering unrequested items until they are requested.
+A Vert.x stream isn't trivial to implement and actual adapters using request flow control (RxJava,Reactive-Streams) have to maintain an extra queue for buffering unrequested items until they are requested.
 
 The `ReadStream` interface should be augmented with a `fetch` operation that allows to provide request based control. The stream interface continues to operate with `pause`/`resume` control that is easier to use (and also more realistic with actual transports such as TCP, as request based flow control has to prefetch for efficiency in practice).
 
-The intention is to move from two states (`paused` / `flowing`) to (`fetching[n]` / `flowing`) and the interface would gain the `fetch` method:
+The state changes from two states (`paused` / `flowing`) to (`fetching[n]` / `flowing`), `fetching[0]` is equivalent to `pause`.
+
+A `fetch` method is added to `ReadStream`:
 
 ```
 public interface ReadStream<T> {
@@ -80,6 +82,20 @@ public interface ReadStream<T> {
   @Fluent
   ReadStream<T> fetch(long amount);
 
+}
+```
+
+ReadStream is difficult to implement and it is often implemented multiples times. We want to provide a base implementation (`BufferedQueue`) that acts as a queue relieving the implementor to handle threading, reentrancy and data races. Currently this queue is maintained in several places implicitly (like `HttpServerRequest` or `AsyncFile`) and sometimes not:
+
+```
+public interface BufferedQueue<T> extends ReadStream<T> {
+
+  // Push an item in the queue
+  // returns whether more items can be pushed
+  boolean push(T item);
+
+  // Signal when the queue becomes writable again
+  BufferedQueue<T> writableHandler(Handler<Void> handler);
 }
 ```
 
