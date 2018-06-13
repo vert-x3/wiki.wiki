@@ -103,7 +103,15 @@ public interface BufferedQueue<T> extends ReadStream<T> {
 }
 ```
 
-#### Stack languages decoupling
+#### Stack language generation
+
+Until 3.6, each language provided a generation annotation processing plugin consumed by the components of the Vert.x stack to produce the polyglot bits in the component itself (so the component jar contained them). This worked well until 3.6 but created some friction between languages and also with JPMS.
+
+Starting 3.6 we reverse this scheme and languages instead integrates with polyglot components instead. It will give the opportunity also for a language to improve the integration, e.g add custom extension methods in Kotlin. It also makes easier to support new languages (e.g es4x).
+
+This feature has already been implemented in 3.6.
+
+#### Codegen method enhancements.
 
 todo.
 
