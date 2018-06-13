@@ -2,7 +2,7 @@ This document present the Vert.x projects global roadmap for the next releases (
 
 * [4.0](#vertx-40)
 * [3.6](#vertx-36)
-* [unscheduled](#unscheduled-features)
+* [Other](#other-features)
 
 ## Vert.x 4.0
 
@@ -103,9 +103,9 @@ public interface BufferedQueue<T> extends ReadStream<T> {
 }
 ```
 
-## Unscheduled features
+## Other features
 
-These features could either be in 3.6 or 4 depending on community contributions.
+These features could either be in 3.6 or 4 depending on community contributions, they are currently not scheduled for a specific version.
 
 ### Streaming over EventBus
 
