@@ -46,15 +46,15 @@ Vert.x 3.6.x will be the last minor version of the 3.x release, it will remain L
 
 #### Asynchronous flow instrumentation
 
-It is sometimes necessary for third-party libraries to follow the flow of an asynchronous program. Traditionally such libraries rely on the current thread to achieve it. Vert.x shall provide instrumentation of its asynchronous flows to achieve the same in a transparent and reliable fashion.
-
-Libraries falling this this category are:
+It is sometimes necessary for third-party libraries to follow the flow of an asynchronous program. Traditionally such libraries rely on the current thread to achieve it. Libraries falling this this category are most notably:
 
 - distributed tracing integration
 - thread local storage
 - [MDC logging](https://logback.qos.ch/manual/mdc.html)
 
+Vert.x shall provide instrumentation of its asynchronous flows to enable these use cases.
 
+See this [RFC](https://github.com/vert-x3/wiki/wiki/RFC:-continuation-instrumentation) for the details.
 
 ## Vert.x 3.5
 
