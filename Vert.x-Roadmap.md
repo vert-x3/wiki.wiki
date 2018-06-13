@@ -16,9 +16,7 @@ This document present the Vert.x projects global roadmap for the next releases.
 - split package removal
 - focus on backend clients usability and offering
 
-### Main features
-
-#### CompletionStage support
+### CompletionStage support
 
 The asynchronous programming model will evolve to support `CompletionStage` in addition of the callback approach. It is a fundamental change for users and thus the callback model will remain (in addition a portion of our users are fine with callbacks according to a survey).
 
@@ -46,9 +44,7 @@ Polyglot is affected since the new programming model needs to be translated into
 
 Vert.x 3.6.x will be the last minor version of the 3.x release, it will remain LTS (until 12/2020) for bug fix releases and library version updates.
 
-### Features
-
-#### Asynchronous flow instrumentation
+### Asynchronous flow instrumentation
 
 It is sometimes necessary for third-party libraries to follow the flow of an asynchronous program. Traditionally such libraries rely on the current thread to achieve it. Libraries falling this this category are most notably:
 
@@ -60,7 +56,7 @@ Vert.x shall provide instrumentation of its asynchronous flows to enable these u
 
 See this [RFC](https://github.com/vert-x3/wiki/wiki/RFC:-continuation-instrumentation) for the details.
 
-#### Stream improvements
+### Stream improvements
 
 A Vert.x stream isn't trivial to implement and actual adapters using request flow control (RxJava,Reactive-Streams) have to maintain an extra queue for buffering unrequested items until they are requested.
 
@@ -103,7 +99,7 @@ public interface BufferedQueue<T> extends ReadStream<T> {
 }
 ```
 
-#### Stack language generation
+### Stack language generation
 
 Until 3.6, each language provided a generation annotation processing plugin consumed by the components of the Vert.x stack to produce the polyglot bits in the component itself (so the component jar contained them). This worked well until 3.6 but created some friction between languages and also with JPMS.
 
@@ -111,7 +107,7 @@ Starting 3.6 we reverse this scheme and languages instead integrates with polygl
 
 This feature has already been implemented in 3.6.
 
-#### Codegen enhanced methods
+### Codegen enhanced methods
 
 Currently codegen rejects methods having non codegen types (e.g `Thread getThread()`) and such method must be annotated with `@GenIgnore`.
 
@@ -120,6 +116,10 @@ We want to weave this restriction, such methods can be used with languages that 
 Such method gets extra flag in `MethodInfo` indicating wether it exposes such types or not, allowing the code generator to filter the methods and only retain the one used.
 
 RxJava generatars will support these methods.
+
+### Multi-release jar for vertx-codegen
+
+Currently we need to use com.sun for Java 8 in this jar and Jdeps complains about it. MR jar shall allow to hide for Java 9. See https://github.com/vert-x3/vertx-codegen/pull/168
 
 ## Other features
 
@@ -165,4 +165,7 @@ JsonObject json = msg.body();
    }
 ```
 
+### Codegen extended function support
+
+Codegen supports `java.util.Function` as argument or return type. It can be extended to support any functional interface declaring one parameter and returning non void type: `Function`, `IntToLongFunction`, etc...
 
