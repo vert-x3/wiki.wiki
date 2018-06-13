@@ -14,7 +14,21 @@ This document present the Vert.x projects global roadmap for the next releases (
 
 ### Features
 
-todo
+#### CompletionStage support
+
+The asynchronous programming model will evolve to support `CompletionStage` in addition of the callback approach. It is a fundamental change for users and thus the callback model will remain (in addition a portion of our users are fine with callbacks according to a survey).
+
+Asynchronous methods are overloaded with a `CompletionStage` variant:
+
+```
+Future<T> asyncMethod(String s);
+void asyncMethod(String s, Handler<AsyncResult<T>>);
+```
+
+Most Vert.x asynchronous methods can be migrated to this. There are a few edge cases to care about:
+
+- `EventBus#send(String, Object)` and `EventBus#send(String, Object, Handler<AsyncResult<Message>>)` don't have the same semantic
+- `HttpClient` methods are `Handler` based and not `Handler<AsyncResult>` based
 
 ## Vert.x 3.6
 
