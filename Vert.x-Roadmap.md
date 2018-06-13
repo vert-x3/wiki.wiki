@@ -111,9 +111,15 @@ Starting 3.6 we reverse this scheme and languages instead integrates with polygl
 
 This feature has already been implemented in 3.6.
 
-#### Codegen method enhancements.
+#### Codegen enhanced methods
 
-todo.
+Currently codegen rejects methods having non codegen types (e.g `Thread getThread()`) and such method must be annotated with `@GenIgnore`.
+
+We want to weave this restriction, such methods can be used with languages that using the Vert.x API (Kotlin and Groovy) or capable of exposing Java types with no translation (RxJava1, RxJava2, ES4X, Scala?).
+
+Such method gets extra flag in `MethodInfo` indicating wether it exposes such types or not, allowing the code generator to filter the methods and only retain the one used.
+
+RxJava generatars will support these methods.
 
 ## Other features
 
