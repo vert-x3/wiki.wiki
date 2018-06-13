@@ -30,6 +30,14 @@ Most Vert.x asynchronous methods can be migrated to this. There are a few edge c
 - `EventBus#send(String, Object)` and `EventBus#send(String, Object, Handler<AsyncResult<Message>>)` don't have the same semantic
 - `HttpClient` methods are `Handler` based and not `Handler<AsyncResult>` based
 
+Composing a resolved future should trampoline on the event loop instead of doing a direct execution, in order to provide a non racy model that people can reason about.
+
+Polyglot is affected since the new programming model needs to be translated into other languages.
+
+- Java API languages shall be fine out of the box
+- Ruby, JS should have their model upgraded to a promise or keep the original wrapping ?
+- Code translation needs to be adapted as well
+
 ## Vert.x 3.6
 
 Vert.x 3.6.x will be the last minor version of the 3.x release, it will remain LTS (until 12/2020) for bug fix releases and library version updates.
