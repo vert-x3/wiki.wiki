@@ -1,5 +1,29 @@
 This document present the Vert.x projects global roadmap for the next releases (and previous).
 
+## Vert.x 4.0
+
+- Vert.x 4 modernizes a few important aspects of Vert.x 3 and breaking changes can be expected
+- Breaking changes should be kept minimal and used when it is necessary
+- 3.6 users will have an easy and documented migration path
+
+### 4.0 main themes
+
+- dual asynchronous programming model `CompletionStage` / callback
+- split package removal
+- focus on backend clients usability and offering
+
+### Features
+
+todo
+
+## Vert.x 3.6
+
+Vert.x 3.6.x will be the last minor version of the 3.x release, it will remain LTS (until 12/2020) for bug fix releases and library version updates.
+
+### Features
+
+todo
+
 ## Vert.x 3.5
 
 See release notes.
