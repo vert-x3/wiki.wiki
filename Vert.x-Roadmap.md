@@ -12,7 +12,7 @@ This document present the Vert.x projects global roadmap for the next releases (
 - split package removal
 - focus on backend clients usability and offering
 
-### Features
+### Main features
 
 #### CompletionStage support
 
