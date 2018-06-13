@@ -107,6 +107,19 @@ Starting 3.6 we reverse this scheme and languages instead integrates with polygl
 
 This feature has already been implemented in 3.6.
 
+### MVEL pruning
+
+MVEL has compatibilities issues with Java 10 (blocker)
+
+- codegen without dependencies
+- replaced by pure Java code
+
+At least MVEL removal in common generators (data object helper), since the stack structure has been modified the languages don't impact the components.
+
+Other generators should be rewritten in a best effort fahsion, we aim at least RxJava and Kotlin ([contributed](https://github.com/vert-x3/vertx-lang-kotlin/pull/58)), or they will be rewritten in 4.0 (mandatory).
+
+There is a global task for this [effort](https://github.com/vert-x3/issues/issues/367).
+
 ### Codegen enhanced methods
 
 Currently codegen rejects methods having non codegen types (e.g `Thread getThread()`) and such method must be annotated with `@GenIgnore`.
@@ -168,4 +181,3 @@ JsonObject json = msg.body();
 ### Codegen extended function support
 
 Codegen supports `java.util.Function` as argument or return type. It can be extended to support any functional interface declaring one parameter and returning non void type: `Function`, `IntToLongFunction`, etc...
-
