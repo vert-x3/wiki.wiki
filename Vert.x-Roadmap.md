@@ -132,7 +132,7 @@ RxJava generatars will support these methods.
 
 ### Multi-release jar for vertx-codegen
 
-Currently we need to use com.sun for Java 8 in this jar and Jdeps complains about it. MR jar shall allow to hide for Java 9. See https://github.com/vert-x3/vertx-codegen/pull/168
+Currently we need to use com.sun for Java 8 in this jar and Jdeps complains about it. MR jar shall allow to hide for Java 9. Implemented by https://github.com/vert-x3/vertx-codegen/issues/161
 
 ## Other features
 
