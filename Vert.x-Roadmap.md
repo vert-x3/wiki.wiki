@@ -162,6 +162,20 @@ val response = awaitResult { request.send(it) }
 
 This is a community [contribution](https://github.com/vert-x3/vertx-lang-kotlin/pull/53).
 
+### RxJava
+
+#### toObserver() method generation
+
+Generate WriteStream#toObserver() with back-pressure
+
+#### Enhanced method support
+
+Support codegen enhanced methods, i.e expose methods having non code-generated types, with simple delegation. This will improve the usability of the API and require less helpers (such as verticle deploy helpers).
+
+#### Integrate with ReadStream enhancement
+
+Use the new stream fetch mode to avoid intermediary queue between in the stream to `Observable`/`Flowable` adapters. 
+
 ## Other features
 
 These features could either be in 3.6 or 4 depending on community contributions, they are currently not scheduled for a specific version.
