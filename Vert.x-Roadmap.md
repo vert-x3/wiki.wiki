@@ -22,7 +22,7 @@ The asynchronous programming model will evolve to support `CompletionStage` in a
 
 Asynchronous methods are overloaded with a `CompletionStage` variant:
 
-```
+```java
 Future<T> asyncMethod(String s);
 void asyncMethod(String s, Handler<AsyncResult<T>>);
 ```
@@ -66,7 +66,7 @@ The state changes from two states (`paused` / `flowing`) to (`fetching[n]` / `fl
 
 A `fetch` method is added to `ReadStream`:
 
-```
+```java
 public interface ReadStream<T> {
 
   // Set the stream into flowing mode
@@ -87,7 +87,7 @@ public interface ReadStream<T> {
 
 ReadStream is difficult to implement and it is often implemented multiples times. We want to provide a base implementation (`BufferedQueue`) that acts as a queue relieving the implementor to handle threading, reentrancy and data races. Currently this queue is maintained in several places implicitly (like `HttpServerRequest` or `AsyncFile`) and sometimes not:
 
-```
+```java
 public interface BufferedQueue<T> extends ReadStream<T> {
 
   // Push an item in the queue
@@ -150,7 +150,7 @@ val response = request.send();
 val response = awaitResult { request.send(it) }
 ```
 
-This is a [contribution](https://github.com/vert-x3/vertx-lang-kotlin/pull/53).
+This is a community [contribution](https://github.com/vert-x3/vertx-lang-kotlin/pull/53).
 
 ## Other features
 
@@ -187,7 +187,7 @@ Service proxy generation:
 
 Support streams in Proxygen in a similar fashion @ProxyClose does, extending the service proxy protocol:
 
-```
+```java
 JsonObject json = msg.body();
    switch (msg.headers().get("action")) {
       case “stream”:
