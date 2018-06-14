@@ -134,6 +134,24 @@ RxJava generatars will support these methods.
 
 Currently we need to use com.sun for Java 8 in this jar and Jdeps complains about it. MR jar shall allow to hide for Java 9. Implemented by https://github.com/vert-x3/vertx-codegen/issues/161
 
+### Kotlin coroutine generation
+
+Provide code generation of Kotlin extension methods that augment the Vert.x APIs with suspending methods:
+
+```kotlin
+suspend fun <T : Any> HttpRequest<T>.send(): HttpResponse<T> {
+  return awaitResult { this.send(it) }
+}
+
+// write this
+val response = request.send();
+
+// instead of
+val response = awaitResult { request.send(it) }
+```
+
+This is a [contribution](https://github.com/vert-x3/vertx-lang-kotlin/pull/53).
+
 ## Other features
 
 These features could either be in 3.6 or 4 depending on community contributions, they are currently not scheduled for a specific version.
