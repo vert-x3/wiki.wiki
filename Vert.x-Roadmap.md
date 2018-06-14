@@ -40,6 +40,16 @@ Polyglot is affected since the new programming model needs to be translated into
 - Ruby, JS should have their model upgraded to a promise or keep the original wrapping ?
 - Code translation needs to be adapted as well
 
+### new JS stack
+
+* NPM first
+  * Modules hosted on npm instead of maven central
+  * TypeScript definition files bundled (hinting + intellisense)
+  * Just Works(™) with modern IDEs 
+* Benefits
+  * Normal workflow for JS developers
+  * Less maintenance (just 1 maven artifact)
+
 ## Vert.x 3.6
 
 Vert.x 3.6.x will be the last minor version of the 3.x release, it will remain LTS (until 12/2020) for bug fix releases and library version updates.
@@ -155,6 +165,16 @@ This is a community [contribution](https://github.com/vert-x3/vertx-lang-kotlin/
 ## Other features
 
 These features could either be in 3.6 or 4 depending on community contributions, they are currently not scheduled for a specific version.
+
+### Scala next
+
+Wrap the Vert.x API using Scala Value Classes
+
+- generate asynchronous methods returning Scala's Future
+- `@Nullable` parameters wrapped with Scala's Option
+- Collection and primitive types left as is
+
+The code generator will get simpler and this approach will expose all Vert.x types and have a smaller allocation rate.
 
 ### Streaming over EventBus
 
