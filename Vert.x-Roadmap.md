@@ -220,7 +220,9 @@ A new module in the vertx-infinispan project that provides a lightweight / simpl
 
 *Best effort* delivery for 3.6.0
 
+### Mail client
 
+Support for Oauth2 authentication.
 
 
 
