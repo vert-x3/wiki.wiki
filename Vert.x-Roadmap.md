@@ -50,8 +50,6 @@ Polyglot is affected since the new programming model needs to be translated into
   * Normal workflow for JS developers
   * Less maintenance (just 1 maven artifact)
 
-### 
-
 ## Vert.x 3.6
 
 Vert.x 3.6.x will be the last minor version of the 3.x release, it will remain LTS (until 12/2020) for bug fix releases and library version updates.
@@ -177,6 +175,10 @@ Support codegen enhanced methods, i.e expose methods having non code-generated t
 #### Integrate with ReadStream enhancement
 
 Use the new stream fetch mode to avoid intermediary queue between in the stream to `Observable`/`Flowable` adapters. 
+
+### Cassandra Client
+
+In [development](https://github.com/Sammers21/vertx-cassandra-client) as a Google Summer of Code contribution, based on top of the DataStax Java Driver.
 
 ## Other features
 
