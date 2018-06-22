@@ -70,6 +70,14 @@ redis.open(SocketAddress.inetSocketAddress(6379, "localhost"), open -> {
 
 The detyped API will also provide better `Buffer` support to minimize conversions.
 
+
+
+
+
+
+
+
+
 ## Vert.x 3.6
 
 Vert.x 3.6.x will be the last minor version of the 3.x release, it will remain LTS (until 12/2020) for bug fix releases and library version updates.
@@ -200,7 +208,17 @@ Use the new stream fetch mode to avoid intermediary queue between in the stream 
 
 [Work In Progress](https://github.com/Sammers21/vertx-cassandra-client) as a Google Summer of Code contribution, based on top of the DataStax Java Driver.
 
+### Infinispan Client
 
+A new module in the vertx-infinispan project that provides a lightweight / simple client for Infinispan based on the HotRod Java client
+
+- Polyglot client (including RxJava)
+- Manages the HotRod thread / Vert.x context switch
+- Compatibility with SharedData API
+- Client listeners
+- Continuous queries
+
+*Best effort* delivery for 3.6.0
 
 
 
