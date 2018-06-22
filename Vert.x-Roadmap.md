@@ -178,7 +178,7 @@ Use the new stream fetch mode to avoid intermediary queue between in the stream 
 
 ### Cassandra Client
 
-In [development](https://github.com/Sammers21/vertx-cassandra-client) as a Google Summer of Code contribution, based on top of the DataStax Java Driver.
+[Work In Progress](https://github.com/Sammers21/vertx-cassandra-client) as a Google Summer of Code contribution, based on top of the DataStax Java Driver.
 
 ## Other features
 
