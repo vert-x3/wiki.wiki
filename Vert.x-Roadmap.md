@@ -50,6 +50,26 @@ Polyglot is affected since the new programming model needs to be translated into
   * Normal workflow for JS developers
   * Less maintenance (just 1 maven artifact)
 
+### Detyped redis Client 
+
+The 3.x client provides a type API modelled after Redis commands, this makes a strong coupling between the client API and the Redis version.
+
+An detyped version of the client will provide a more generic framework for interacting with Redis and the client version will be independant of the
+Redis server version.
+
+```java
+Redis redis = Redis.create(vertx);
+redis.open(SocketAddress.inetSocketAddress(6379, "localhost"), open -> {
+  if (open.succeeded()) {
+    redis.send("set", Args.args().add("key").add("value"), ar -> {
+      ...
+    });
+  }
+});
+```
+
+The detyped API will also provide better `Buffer` support to minimize conversions.
+
 ## Vert.x 3.6
 
 Vert.x 3.6.x will be the last minor version of the 3.x release, it will remain LTS (until 12/2020) for bug fix releases and library version updates.
@@ -180,6 +200,14 @@ Use the new stream fetch mode to avoid intermediary queue between in the stream 
 
 [Work In Progress](https://github.com/Sammers21/vertx-cassandra-client) as a Google Summer of Code contribution, based on top of the DataStax Java Driver.
 
+
+
+
+
+
+
+
+
 ## Other features
 
 These features could either be in 3.6 or 4.x depending on community contributions, they are currently not scheduled for a specific version.
@@ -191,6 +219,11 @@ These features could either be in 3.6 or 4.x depending on community contribution
    * ADBA sql2 support (depending on ADBA status and JDK)
 * MySQL protocol support for Reactive PG Client
 * vertx-jdbc-client and vertx-mysql-postgres-client dropped after 4.x
+
+### Extra redis features
+
+- Extendable to allow cluster and HA
+- Rewrite 3.x API on top of the new API for less maintenance (users can continue to use the typed API when needed)
 
 ### Scala next
 
