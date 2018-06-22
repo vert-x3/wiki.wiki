@@ -50,6 +50,8 @@ Polyglot is affected since the new programming model needs to be translated into
   * Normal workflow for JS developers
   * Less maintenance (just 1 maven artifact)
 
+### 
+
 ## Vert.x 3.6
 
 Vert.x 3.6.x will be the last minor version of the 3.x release, it will remain LTS (until 12/2020) for bug fix releases and library version updates.
@@ -178,7 +180,15 @@ Use the new stream fetch mode to avoid intermediary queue between in the stream 
 
 ## Other features
 
-These features could either be in 3.6 or 4 depending on community contributions, they are currently not scheduled for a specific version.
+These features could either be in 3.6 or 4.x depending on community contributions, they are currently not scheduled for a specific version.
+
+### SQL API evolution
+
+* Generic reactive SQL API
+   * JDBC backend
+   * ADBA sql2 support (depending on ADBA status and JDK)
+* MySQL protocol support for Reactive PG Client
+* vertx-jdbc-client and vertx-mysql-postgres-client dropped after 4.x
 
 ### Scala next
 
