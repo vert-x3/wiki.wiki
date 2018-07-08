@@ -70,10 +70,32 @@ redis.open(SocketAddress.inetSocketAddress(6379, "localhost"), open -> {
 
 The detyped API will also provide better `Buffer` support to minimize conversions.
 
+### Vert.x Web
 
+#### Split package resolution
 
+The package `io.vertx.ext.web.templ` is split between `vertx-web` and every engine implementation.
 
+- In 3.6 each engine is deprecated and the interface is copied to its own package. 
+- in 4.0 the deprecated interface is removed
 
+#### Modularity (not JPMS)
+
+todo
+
+#### Redis backed session
+
+todo
+
+### Networking
+
+### Removals
+
+List of project dropped after 3.x
+
+- mongo embedded : provides a way to start / stop mongo embedded as a vertx service, it is not really needed and worth to support
+- client services : in practice client services (Mongo, Consul and Mail) are not much used and instead people use clients
+- JCA
 
 
 
@@ -232,6 +254,15 @@ Support for Oauth2 authentication.
 
 These features could either be in 3.6 or 4.x depending on community contributions, they are currently not scheduled for a specific version.
 
+### Web client
+
+- authentication (basic, JWT, Oauth)
+- session / cookies
+- response expectations (status code, content-type)
+- URL templates
+- caching
+- websockets
+
 ### SQL API evolution
 
 * Generic reactive SQL API
@@ -298,3 +329,13 @@ JsonObject json = msg.body();
 ### Codegen extended function support
 
 Codegen supports `java.util.Function` as argument or return type. It can be extended to support any functional interface declaring one parameter and returning non void type: `Function`, `IntToLongFunction`, etc...
+
+### gRPC
+
+* reimplement gRPC transport with Vert.x HTTP/2 support
+    * gRPC is coupled to a specific version of Netty
+    * removes the tight coupling to a Netty version
+    * flow control is complicated to implement with gRPC
+* support [reactive-grpc](https://github.com/vert-x3/vertx-grpc/issues/15) compiler extension
+    * provides a code generator for RxJava2 API
+    * possibly replacing the actual vertx specific code generator (less support)
