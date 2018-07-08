@@ -190,6 +190,9 @@ Such method gets extra flag in `MethodInfo` indicating wether it exposes such ty
 
 RxJava generatars will support these methods.
 
+See this [RFC](https://github.com/vert-x3/wiki/wiki/RFC:-enhanced-codegen-type-support) for the details.
+
+
 ### Multi-release jar for vertx-codegen
 
 Currently we need to use com.sun for Java 8 in this jar and Jdeps complains about it. MR jar shall allow to hide for Java 9. Implemented by https://github.com/vert-x3/vertx-codegen/issues/161
