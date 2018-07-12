@@ -201,14 +201,15 @@ git push origin --tags master
 
 **WebJar**
 
-1. Go to http://www.webjars.org/npm
-2. Click on _Add a new NPM webjar_
-3. Enter `vertx3-eventbus-client` in the NPM name text area
+1. Go to https://www.webjars.org/
+2. Click on _Add a webjar_
+3. In the dialog, select `NPM` as WebJar Type
+4. Enter `vertx3-eventbus-client` in the NPM name text area
 4. Select the new version
 5. Click on _Deploy_
-6. Check log
+6. Wait and check log
 
-The sync takes some time, so you will will need to check later
+The sync takes some time, so you will need to check later. The log should end with "Syncing to Maven Central (this could take a while)" - or something similar.
 
 # Homebrew
 
