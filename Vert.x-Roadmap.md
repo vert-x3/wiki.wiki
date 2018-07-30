@@ -93,12 +93,18 @@ todo
 
 List of project dropped after 3.x
 
-- mongo embedded : provides a way to start / stop mongo embedded as a vertx service, it is not really needed and worth to support
-- client services : in practice client services (Mongo, Consul and Mail) are not much used and instead people use clients
-- JCA
-
-
-
+- vertx-rx-js
+- vertx-rx-groovy
+- vertx-mysql-postgres-client
+- vertx-jca
+- vertx-embedded-mongo-db: provides a way to start / stop mongo embedded as a vertx service, it is not really needed and worth to support
+- vertx-client-services: in practice client services (Mongo, Consul and Mail) are not much used and instead people use clients
+- vertx-lang-ceylon
+- vertx-amqp-bridge (TBD)
+- vertx-camel-bridge (TBD)
+- vertx-maven-service-factory (TBD)
+- vertx-service-factory (TBD)
+- vertx-http-service-factory (TBD)
 
 ## Vert.x 3.6
 
