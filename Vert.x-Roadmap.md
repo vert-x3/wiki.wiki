@@ -186,18 +186,23 @@ Other generators should be rewritten in a best effort fahsion, we aim at least R
 
 There is a global task for this [effort](https://github.com/vert-x3/issues/issues/367).
 
-### Codegen enhanced methods
+### Codegen Java type support
 
-Currently codegen rejects methods having non codegen types (e.g `Thread getThread()`) and such method must be annotated with `@GenIgnore`.
+Currently codegen rejects methods declaring non any java types (e.g `Thread getThread()`) and such method must be annotated with `@GenIgnore`.
 
-We want to weave this restriction, such methods can be used with languages that using the Vert.x API (Kotlin and Groovy) or capable of exposing Java types with no translation (RxJava1, RxJava2, ES4X, Scala?).
+We want to weave this restriction, such methods can be used already with languages using the Vert.x API directly (Kotlin and Groovy) or capable of exposing Java types with no translation (RxJava1, RxJava2, ES4X, Scala?).
 
-Such method gets extra flag in `MethodInfo` indicating wether it exposes such types or not, allowing the code generator to filter the methods and only retain the one used.
+Such method gets extra flag in `MethodInfo#isContainingJavaType()` indicating wether it declares such types or not, allowing the code generator to filter the methods and only retain the one used.
 
-RxJava generatars will support these methods.
+Such method are explicitly tagged to be accepted by the processor, so we can easily distinguish in the source which method are available
+for which generator:
+
+```
+@SuppressWarnings("codegen-allow-any-java-type")
+void deployVerticle(Verticle verticle);
+```
 
 See this [RFC](https://github.com/vert-x3/wiki/wiki/RFC:-enhanced-codegen-type-support) for the details.
-
 
 ### Multi-release jar for vertx-codegen
 
