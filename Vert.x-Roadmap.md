@@ -186,7 +186,7 @@ Other generators should be rewritten in a best effort fahsion, we aim at least R
 
 There is a global task for this [effort](https://github.com/vert-x3/issues/issues/367).
 
-### Codegen Java type support
+### Codegen any Java type support
 
 Currently codegen rejects methods declaring non any java types (e.g `Thread getThread()`) and such method must be annotated with `@GenIgnore`.
 
@@ -232,9 +232,9 @@ This is a community [contribution](https://github.com/vert-x3/vertx-lang-kotlin/
 
 Generate WriteStream#toObserver() with back-pressure
 
-#### Enhanced method support
+#### Codegen any Java type support
 
-Support codegen enhanced methods, i.e expose methods having non code-generated types, with simple delegation. This will improve the usability of the API and require less helpers (such as verticle deploy helpers).
+Support codegen any java type methods, i.e expose methods having non code-generated types, with simple delegation. This will improve the usability of the API and require less helpers (such as verticle deploy helpers).
 
 #### Integrate with ReadStream enhancement
 
