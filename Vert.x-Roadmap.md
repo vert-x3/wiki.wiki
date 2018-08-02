@@ -202,7 +202,7 @@ for which generator:
 void deployVerticle(Verticle verticle);
 ```
 
-See this [RFC](https://github.com/vert-x3/wiki/wiki/RFC:-enhanced-codegen-type-support) for the details.
+See this [RFC](https://github.com/vert-x3/wiki/wiki/RFC-codegen-any-Java-type-support) for the details.
 
 ### Multi-release jar for vertx-codegen
 
