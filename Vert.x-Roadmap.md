@@ -151,17 +151,25 @@ public interface ReadStream<T> {
 }
 ```
 
-ReadStream is difficult to implement and it is often implemented multiples times. We want to provide a base implementation (`BufferedQueue`) that acts as a queue relieving the implementor to handle threading, reentrancy and data races. Currently this queue is maintained in several places implicitly (like `HttpServerRequest` or `AsyncFile`) and sometimes not:
+ReadStream is difficult to implement and it is often implemented multiples times. We want to provide a queue interface that relieves the implementor to handle buffering, threading, reentrancy and data races. Currently this queue is maintained in several places implicitly (like `HttpServerRequest` or `AsyncFile`) and sometimes not:
 
 ```java
-public interface BufferedQueue<T> extends ReadStream<T> {
+public interface Queue<T> {
 
   // Push an item in the queue
   // returns whether more items can be pushed
-  boolean push(T item);
+  boolean add(T item);
 
   // Signal when the queue becomes writable again
-  BufferedQueue<T> writableHandler(Handler<Void> handler);
+  Queue<T> writableHandler(Handler<Void> handler);
+
+  // Set the handler consuming the elements
+  Queue<T> handler(Handler<T> elementHandler);
+
+  // Queue flow control
+  Queue<T> pause();
+  Queue<T> resume();
+  Queue<T> take(long amount);
 }
 ```
 
