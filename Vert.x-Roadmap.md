@@ -157,8 +157,8 @@ ReadStream is difficult to implement and it is often implemented multiples times
 ```java
 public interface Queue<T> {
 
-  // Push an item in the queue
-  // returns whether more items can be pushed
+  // Add an item to the queue
+  // returns whether more items can be added
   boolean add(T item);
 
   // Signal when the queue becomes writable again
