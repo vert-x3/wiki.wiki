@@ -148,6 +148,7 @@ public interface ReadStream<T> {
   @Fluent
   ReadStream<T> fetch(long amount);
 
+  ...
 }
 ```
 
