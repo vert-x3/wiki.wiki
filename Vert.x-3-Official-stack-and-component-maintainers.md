@@ -62,7 +62,7 @@ The project lead has the power to resolve disputes and determine direction if co
 * JDBC Client - Paulo Lopes
 * SQL Common - Paulo Lopes
 * Redis Client - Paulo Lopes
-* MySQL/PostgreSQL client - Joern Bernhardt
+* MySQL/PostgreSQL client - Jochen Mader
 * Consul client - Ruslan Sennov
 
 ## Integration
@@ -165,4 +165,5 @@ The project lead has the power to resolve disputes and determine direction if co
 * Nick Scavelli
 * James Strachan
 * Fabio Marinelli
-* Rajith Attapattu 
+* Rajith Attapattu
+* Joern Bernhardt
