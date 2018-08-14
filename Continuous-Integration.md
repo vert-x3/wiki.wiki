@@ -18,3 +18,11 @@ We have continuous integration builds for all the Vert.x components on [CloudBee
 - differentiators
   - build limits and concurrency
   - compute power
+
+## Candidates
+
+- Travis
+- Appveyor
+- Codeship
+- Circle CI
+- Semaphore
