@@ -14,3 +14,4 @@ We have continuous integration builds for all the Vert.x components on [CloudBee
   - other OS
 - differentiators
   - build limits and concurrency
+  - computate power
