@@ -8,6 +8,8 @@ We have continuous integration builds for all the Vert.x components on [CloudBee
   - SNAPSHOT deployment
   - multiple JDK
   - public log
+  - status badges
+  - dashboard page or ability to easily create one
 - nice to have
   - job orchestration
   - local building locally for troubleshooting purpose
