@@ -3,8 +3,7 @@ We have continuous integration builds for all the Vert.x components on [CloudBee
 ## CI Requirements
 
 - must have
-  - OSS offering
-  - Docker
+  - Docker services
   - notion of organization and roles
   - SNAPSHOT deployment
   - multiple JDK
@@ -12,5 +11,6 @@ We have continuous integration builds for all the Vert.x components on [CloudBee
 - nice to have
   - job orchestration
   - local building locally for troubleshooting purpose
+  - other OS
 - differentiators
   - build limits and concurrency
