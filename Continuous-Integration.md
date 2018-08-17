@@ -11,6 +11,7 @@ We have continuous integration builds for all the Vert.x components on [CloudBee
   - status badges
   - dashboard page or ability to easily create one
   - notifications
+  - asymmetric secret encryption for env variables and/or files
 - nice to have
   - job orchestration
   - local building locally for troubleshooting purpose
