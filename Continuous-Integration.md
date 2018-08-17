@@ -4,8 +4,6 @@ We have continuous integration builds for all the Vert.x components on [CloudBee
 
 - must have
   - Docker services
-  - notion of organization and roles
-  - SNAPSHOT deployment
   - multiple JDK
   - public build log
   - status badges
@@ -13,6 +11,7 @@ We have continuous integration builds for all the Vert.x components on [CloudBee
   - notifications
   - asymmetric secret encryption for env variables and/or files
 - nice to have
+  - notion of organization and roles
   - job orchestration
   - local building locally for troubleshooting purpose
   - other OS
