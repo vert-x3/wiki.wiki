@@ -96,6 +96,23 @@ Then Maven can connect to Sonatype with the following server settings:
   </servers>
 ----
 
+== Troubleshooting
+
+=== TCP capture
+
+It can be useful to capture the network traffic to understand a particular failure that would not occur locally.
+
+You can use `tcpdump` to create a capture
+
+```
+script:
+- sudo apt-get install tcpdump
+- sudo tcpdump -i lo -s 65535 -w capture.pcap port 8080 &
+...
+```
+
+This will create a `capture.cap` file, to get this file it needs to be uploaded somewhere using Travis.
+
 == Periodic builds for Vert.x core
 
 _Not configured at the time of writing_
