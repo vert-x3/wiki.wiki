@@ -102,7 +102,7 @@ Then Maven can connect to Sonatype with the following server settings:
 
 It can be useful to capture the network traffic to understand a particular failure that would not occur locally.
 
-You can use `tcpdump` to create a capture
+You can use `tcpdump` to create a capture, this example captures the network frames on the localhost interface on port 8080 in the wireshark format.
 
 ```
 script:
