@@ -40,6 +40,18 @@ Polyglot is affected since the new programming model needs to be translated into
 - Ruby, JS should have their model upgraded to a promise or keep the original wrapping ?
 - Code translation needs to be adapted as well
 
+### Asynchronous flow instrumentation
+
+It is sometimes necessary for third-party libraries to follow the flow of an asynchronous program. Traditionally such libraries rely on the current thread to achieve it. Libraries falling this this category are most notably:
+
+- distributed tracing integration
+- thread local storage
+- [MDC logging](https://logback.qos.ch/manual/mdc.html)
+
+Vert.x shall provide instrumentation of its asynchronous flows to enable these use cases.
+
+See this [RFC](https://github.com/vert-x3/wiki/wiki/RFC:-continuation-instrumentation) for the details.
+
 ### new JS stack
 
 * NPM first
@@ -87,6 +99,12 @@ todo
 
 todo
 
+### RxJava
+
+#### toObserver() method generation
+
+Generate WriteStream#toObserver() with back-pressure
+
 ### Networking
 
 ### Removals
@@ -109,18 +127,6 @@ List of project dropped after 3.x
 ## Vert.x 3.6
 
 Vert.x 3.6.x will be the last minor version of the 3.x release, it will remain LTS (until 12/2020) for bug fix releases and library version updates.
-
-### Asynchronous flow instrumentation
-
-It is sometimes necessary for third-party libraries to follow the flow of an asynchronous program. Traditionally such libraries rely on the current thread to achieve it. Libraries falling this this category are most notably:
-
-- distributed tracing integration
-- thread local storage
-- [MDC logging](https://logback.qos.ch/manual/mdc.html)
-
-Vert.x shall provide instrumentation of its asynchronous flows to enable these use cases.
-
-See this [RFC](https://github.com/vert-x3/wiki/wiki/RFC:-continuation-instrumentation) for the details.
 
 ### Stream improvements
 
@@ -237,10 +243,6 @@ This is a community [contribution](https://github.com/vert-x3/vertx-lang-kotlin/
 
 ### RxJava
 
-#### toObserver() method generation
-
-Generate WriteStream#toObserver() with back-pressure
-
 #### Codegen any Java type support
 
 Support codegen any java type methods, i.e expose methods having non code-generated types, with simple delegation. This will improve the usability of the API and require less helpers (such as verticle deploy helpers).
@@ -253,6 +255,12 @@ Use the new stream fetch mode to avoid intermediary queue between in the stream 
 
 [Work In Progress](https://github.com/Sammers21/vertx-cassandra-client) as a Google Summer of Code contribution, based on top of the DataStax Java Driver.
 
+### Mail client
+
+Support for Oauth2 authentication.
+
+## 3.6.x
+
 ### Infinispan Client
 
 A new module in the vertx-infinispan project that provides a lightweight / simple client for Infinispan based on the HotRod Java client
@@ -264,14 +272,6 @@ A new module in the vertx-infinispan project that provides a lightweight / simpl
 - Continuous queries
 
 *Best effort* delivery for 3.6.0
-
-### Mail client
-
-Support for Oauth2 authentication.
-
-
-
-
 
 ## Other features
 
