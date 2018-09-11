@@ -10,7 +10,7 @@ A set of hooks in Vert.x for instrumenting continuations, part of Vert.x value a
   * perform actual propagation (at least in vertx-core)
   * demarcate continuation / flows, i.e when to start/stop instrumenting, this is left to the actual metrics SPI
 
-Tech preview in Vert.x 3.6, supported in 4.0.
+Tech preview iin 4.0.
 
 Current status:
 
