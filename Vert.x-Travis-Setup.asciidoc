@@ -89,7 +89,6 @@ script:
 
 This will create a `capture.cap` file, to get this file it needs to be uploaded somewhere using Travis.
 
-[[using_docker]
 == Builds using Docker
 
 To use Docker in the build, the service needs to be enabled in the YAML file:
@@ -129,7 +128,6 @@ The second step is to copy the Travis configuration files from another project i
 - `.travis.deploy.artifacts.sh`
 
 The third step is to adapt the configuration in `.travis.yml`: you might need specific services to run
-(see <<using_docker, Builds using Docker>> section) or to configure downstream projects triggers
-(see <<dependent_builds, Dependent builds>> section).
+(see _Builds using Docker_ section).
 
 The last step is to commit and push your changes.
