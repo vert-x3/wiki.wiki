@@ -2,21 +2,6 @@
 
 == Common YAML file configuration
 
-=== Build steps in _script_ phase
-
-All build steps are executed in the `script` phase, starting with `set -e`.
-This is to make Travis fail the build immediately if a single step fails.
-
-Without `set -e`, Travis will fail the build if one step fails but will execute all steps.
-Also, it does not fail the build if a task executed in `after_success` phase fails.
-
-=== VM based infrastructure
-
-This is configured with `sudo: required`
-
-While it's a bit longer to get a build started than with the container based infrastructure,
-VMs give you the freedom of installing anything you want with native packages and are required to use Docker.
-
 === Specific branches builds
 
 Travis builds all branches by default, we want to restrict the CI to only build the _master_ branch and
@@ -71,23 +56,6 @@ Then Maven can connect to Sonatype with the following server settings:
     </server>
   </servers>
 ----
-
-== Troubleshooting
-
-=== TCP capture
-
-It can be useful to capture the network traffic to understand a particular failure that would not occur locally.
-
-You can use `tcpdump` to create a capture, this example captures the network frames on the localhost interface on port 8080 in the wireshark format.
-
-```
-script:
-- sudo apt-get install tcpdump
-- sudo tcpdump -i lo -s 65535 -w capture.pcap port 8080 &
-...
-```
-
-This will create a `capture.cap` file, to get this file it needs to be uploaded somewhere using Travis.
 
 == Builds using Docker
 
@@ -228,3 +196,20 @@ then
   mvn deploy -DskipTests -B;
 fi
 ```
+
+== Troubleshooting
+
+=== TCP capture
+
+It can be useful to capture the network traffic to understand a particular failure that would not occur locally.
+
+You can use `tcpdump` to create a capture, this example captures the network frames on the localhost interface on port 8080 in the wireshark format.
+
+```
+script:
+- sudo apt-get install tcpdump
+- sudo tcpdump -i lo -s 65535 -w capture.pcap port 8080 &
+...
+```
+
+This will create a `capture.cap` file, to get this file it needs to be uploaded somewhere using Travis.
