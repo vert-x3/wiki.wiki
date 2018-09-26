@@ -19,40 +19,24 @@ VMs give you the freedom of installing anything you want with native packages an
 
 === Specific branches builds
 
-Travis builds all branches by default. Since the branches for our pull requests are often created in the upstream repo,
-it's better to configure travis to build master branch only.
+Travis builds all branches by default, we want to restrict the CI to only build the _master_ branch and
+the maintenance branches following the convention _x.y_ where _x_ is a major version and _y_ a minor version, e.g 3.6 .
 
 [source,yaml]
 ----
 branches:
   only:
   - master
+  - /^\d+\.\d+$/
 ----
 
-Of course each project can adapt this section if necessary.
+Those are the only branches the CI should build.
 
-=== Maven command for testing
+=== Deploying snapshots
 
-To make sure the commit is valid, Travis will execute the following command in the script phase:
-
-[source,shell]
-----
-travis_wait 30 mvn -q -Dmaven.test.redirectTestOutputToFile verify -B
-----
-
-We can't use the standard build output because our tests are very chatty and Travis limits the build output to 4MB.
-When the limit is reached the build is aborted.
-The combination of `-q` and `-Dmaven.test.redirectTestOutputToFile` makes the Maven build silent, except that it will eventually log failures, if any.
-
-The `travis_wait` prefix is needed to prevent Travis from aborting the build if it doesn't finish quickly.
-Indeed, Travis aborts builds when nothing is added to the log.
-
-See https://docs.travis-ci.com/user/common-build-problems/#Build-times-out-because-no-output-was-received[Build times out because no output was received] for details.
-
-=== Deploying SNAPSHOTs
-
-If the commit verification phase succeeds, we need to publish the artifacts to Sonatype's Nexus.
-But we don't want this to happen when the version is not a snapshot (release commit in master) or for pull requests builds.
+If the commit verification phase succeeds, we need to publish the artifacts to https://oss.sonatype.org/content/repositories/snapshots/[Sonatype's Nexus snapshot repository].
+But we don't want this to happen when the version is not a snapshot (release commit in _master_ or in _x.y_ branch ) or
+for pull requests builds.
 
 So the following file is executed after the commit was verified:
 
@@ -60,24 +44,16 @@ So the following file is executed after the commit was verified:
 [source,shell]
 ----
 PROJECT_VERSION=$(mvn org.apache.maven.plugins:maven-help-plugin:evaluate -Dexpression=project.version -B | grep -v '\[')
-if [[ "$PROJECT_VERSION" =~ .*SNAPSHOT ]] && [[ "${TRAVIS_BRANCH}" = "master" ]] && [[ "${TRAVIS_PULL_REQUEST}" = "false" ]];
+if [[ "$PROJECT_VERSION" =~ .*SNAPSHOT ]] && [[ "${TRAVIS_BRANCH}" =~ ^master$|^[0-9]+\.[0-9]+$ ]] && [[ "${TRAVIS_PULL_REQUEST}" = "false" ]];
 then
   mvn deploy -DskipTests -B;
 fi
 ----
 
-The credentials for authentication at Sonatype were encrypted with the Travis command line.
-To generate new values, execute this in the project directory:
+The credentials for authentication at Sonatype are set as https://docs.travis-ci.com/user/environment-variables/#defining-variables-in-repository-settings[environment variables]
+in the Travis settings interface.
 
-[source,shell]
-----
-travis encrypt --add -r vert-x3/vertx-sql-common "SONATYPE_NEXUS_USERNAME='my_user'"
-travis encrypt --add -r vert-x3/vertx-sql-common "SONATYPE_NEXUS_PASSWORD='my_password'"
-----
-
-Of course you need to adapt the project name and user/password. Then commit the changes to the YAML file.
-
-When the master branch build is executed, Travis will decrypt values and set them in environment.
+When a build is executed, Travis will decrypt values and set them in environment
 Then Maven can connect to Sonatype with the following server settings:
 
 [source,xml]
@@ -113,73 +89,6 @@ script:
 
 This will create a `capture.cap` file, to get this file it needs to be uploaded somewhere using Travis.
 
-== Periodic builds for Vert.x core
-
-_Not configured at the time of writing_
-
-Cron support must be unlocked by Travis support team (support@travis-ci.com)
-
-Vert.x core is built every day whether or not a commit is added to master.
-
-[[dependent_builds]]
-== Dependent builds
-
-Travis doesn't have support for dependent builds (at least in the free version). But it allows to restart a build.
-
-Let's take the `vertx-sql-common project` as an example. We add this to the YAML file:
-
-[source,yaml]
-----
-downstream:
-- vert-x3/vertx-mysql-postgresql-client
-----
-
-This is not standard of course. It's just a convenient way to define dependent projects with the rest of the configuration.
-
-Then after deploying the artifacts, we run a Ruby script:
-
-.+++.travis.downstream.rb+++
-[source,ruby]
-----
-require 'yaml'
-require 'travis'
-
-Travis.access_token = ENV['TRAVIS_API_TOKEN']
-
-is_snapshot = ENV['PROJECT_VERSION'] =~ /.*SNAPSHOT/
-is_master = ENV['TRAVIS_BRANCH'] == 'master'
-not_pull_request = ENV['TRAVIS_PULL_REQUEST'] == 'false'
-
-if is_snapshot and is_master and not_pull_request
-  config = YAML.load_file('.travis.yml')
-
-  config["downstream"].each { |downstream|
-    repository = Travis::Repository.find(downstream)
-    repository.branch('master').restart
-  }
-end
-----
-
-It uses the Travis Ruby gem to easily restart the latest master build. A Travis API token is needed. You can generate one with:
-
-[source,shell]
-----
-travis login
-travis token
-----
-
-Then you encrypt it just as we did with Sonatype credentials.
-
-The Travis gem is not present by default, it needs to be added in the `before_install` phase:
-
-[source,shell]
-----
-gem install travis
-----
-
-There's one caveat though: if the build is still running it will be aborted and restarted immediately.
-This is not important if we're in the middle of the test phase, but could be a problem if we're currently deploying snapshots to Sonatype.
-
 [[using_docker]
 == Builds using Docker
 
@@ -203,16 +112,21 @@ before_install:
 == How to add a new project?
 
 The Vert.x project lead is the only one in the GitHub org with repo admin rights.
-So the first step is asking the lead to enable the project on Travis.
+So the first step is asking the lead to enable the project:
 
-`vert-x3` projects are listed here: https://travis-ci.org/profile/vert-x3
+- enable the repository on Travis
+- set the Sonatype credentials as environment variables for the build
+
+Projects are listed here:
+
+- https://travis-ci.org/profile/eclipse-vertx
+- https://travis-ci.org/profile/vert-x3
 
 The second step is to copy the Travis configuration files from another project in the project repo:
 
 - `.travis.yml`
 - `.travis.maven.settings.xml`
 - `.travis.deploy.artifacts.sh`
-- `.travis.downstream.rb` (if a successful build should trigger downstream projects builds)
 
 The third step is to adapt the configuration in `.travis.yml`: you might need specific services to run
 (see <<using_docker, Builds using Docker>> section) or to configure downstream projects triggers
