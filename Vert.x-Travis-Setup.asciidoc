@@ -121,7 +121,7 @@ Projects are listed here:
 - https://travis-ci.org/profile/eclipse-vertx
 - https://travis-ci.org/profile/vert-x3
 
-The second step is to copy the Travis configuration files from another project in the project repo:
+The second step is to copy the Travis configuration files from below in the project repo:
 
 - `.travis.yml`
 - `.travis.maven.settings.xml`
