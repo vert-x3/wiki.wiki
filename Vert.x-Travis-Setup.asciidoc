@@ -99,7 +99,7 @@ The last step is to commit and push your changes.
 
 .+++.travis.yml+++
 [source,yml]
-```
+----
 language: java
 before_install:
 - cp .travis.maven.settings.xml $HOME/.m2/settings.xml
@@ -127,11 +127,11 @@ notifications:
       - vertx3-ci@googlegroups.com
     on_success: always
     on_failure: always
-```
+----
 
 .+++.travis.maven.settings.xml+++
 [source,xml]
-```
+----
 <settings xmlns="http://maven.apache.org/SETTINGS/1.0.0"
           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
           xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.0.0
@@ -148,17 +148,17 @@ notifications:
   </servers>
 
 </settings>
-```
+----
 
 .+++.travis.deploy.artifacts.sh+++
 [source,shell]
-```
+----
 PROJECT_VERSION=$(mvn org.apache.maven.plugins:maven-help-plugin:evaluate -Dexpression=project.version -B | grep -v '\[')
 if [[ "$PROJECT_VERSION" =~ .*SNAPSHOT ]] && [[ "${TRAVIS_BRANCH}" =~ ^master$|^[0-9]+\.[0-9]+$ ]] && [[ "${TRAVIS_PULL_REQUEST}" = "false" ]];
 then
   mvn deploy -s .travis.maven.settings.xml -DskipTests -B;
 fi
-```
+----
 
 == Troubleshooting
 
@@ -168,6 +168,7 @@ It can be useful to capture the network traffic to understand a particular failu
 
 You can use `tcpdump` to create a capture, this example captures the network frames on the localhost interface on port 8080 in the wireshark format.
 
+[source,yml]
 ```
 script:
 - sudo apt-get install tcpdump
