@@ -97,7 +97,8 @@ The last step is to commit and push your changes.
 
 == Template descriptors
 
-=== .travis.yml descriptor
+.+++.travis.yml+++
+[source,yml]
 ```
 language: java
 before_install:
@@ -128,8 +129,8 @@ notifications:
     on_failure: always
 ```
 
-=== .travis.maven.settings.xml config
-
+.+++.travis.maven.settings.xml+++
+[source,xml]
 ```
 <settings xmlns="http://maven.apache.org/SETTINGS/1.0.0"
           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -148,8 +149,6 @@ notifications:
 
 </settings>
 ```
-
-=== .travis.deploy.artifacts.sh script
 
 .+++.travis.deploy.artifacts.sh+++
 [source,shell]
