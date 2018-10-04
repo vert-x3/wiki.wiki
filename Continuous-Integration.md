@@ -1,28 +1,6 @@
-We have continuous integration builds for all the Vert.x components on [CloudBees](https://vertx.ci.cloudbees.com/view/vert.x-3/) 
+We have continuous integration builds for all the Vert.x components on Travis CI
 
-## CI Requirements
-
-- must have
-  - Docker services
-  - multiple JDK
-  - public build log
-  - status badges
-  - dashboard page or ability to easily create one
-  - notifications
-  - asymmetric secret encryption for env variables and/or files
-- nice to have
-  - notion of organization and roles
-  - job orchestration
-  - local building locally for troubleshooting purpose
-  - other OS
-- differentiators
-  - build limits and concurrency
-  - compute power
-
-## Candidates
-
-- Travis
-- Appveyor
-- Codeship
-- Circle CI
-- Semaphore
+- https://travis-ci.org/eclipse-vertx
+- https://travis-ci.org/vert-x3
+- [Stack status dashboard](https://github.com/vert-x3/wiki/wiki/Travis-Status)
+- [Travis for Vert.x](https://github.com/vert-x3/wiki/wiki/Vert.x-Travis-Setup)
