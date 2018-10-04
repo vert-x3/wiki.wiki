@@ -106,7 +106,7 @@
 |vertx-lang-scala
 | *todo*
 |vertx-hazelcast
-| *todo*
+| image:https://travis-ci.org/vert-x3/vertx-hazelcast.svg?branch=master["Build Status",link="https://travis-ci.org/vert-x3/vertx-hazelcast"]
 |vertx-infinispan
 | *todo*
 |vertx-zookeeper
