@@ -43,7 +43,7 @@ jobs:
       name: "OracleJDK 8"
       jdk: oraclejdk8
       script: mvn -q clean verify -B
-    - if: type != pull_request
+    - if: type != pull_request <1>
       name: "OpenJDK 11"
       jdk: openjdk11
       script: mvn -q clean verify -B
@@ -54,11 +54,12 @@ jobs:
 notifications:
   email:
     recipients:
-      - secure: <ENCRYPTED EMAIL RECIPIENT> <1>
+      - secure: <ENCRYPTED EMAIL RECIPIENT> <2>
     on_success: always
     on_failure: always
 ----
-<1> notifications use an encrypted variable, so forks won't notify the list, see <<notifications,notifications>> section
+<1> we don't build pull requests with OpenJDK11 to minimise the Travis load
+<2> notifications use an encrypted variable, so forks won't notify the list, see <<notifications,notifications>> section
 
 .+++.travis.maven.settings.xml+++
 [source,xml]
@@ -91,9 +92,7 @@ then
 fi
 ----
 
-== Common YAML file configuration
-
-=== Specific branches builds
+== Specific branches builds
 
 Travis builds all branches by default, we want to restrict the CI to only build the _master_ branch and
 the maintenance branches following the convention _x.y_ where _x_ is a major version and _y_ a minor version, e.g 3.6 .
@@ -108,13 +107,16 @@ branches:
 
 Those are the only branches the CI should build.
 
-=== Deploying snapshots
+== Deploying snapshots
 
 If the commit verification phase succeeds, we need to publish the artifacts to https://oss.sonatype.org/content/repositories/snapshots/[Sonatype's Nexus snapshot repository].
-But we don't want this to happen when the version is not a snapshot (release commit in _master_ or in _x.y_ branch ) or
-for pull requests builds.
+But we don't want this to happen when the version
 
-So the following file is executed after the commit was verified:
+- is not a snapshot (release commit in _master_ or in _x.y_ branch )
+- for pull requests builds
+- for repository forks, to allow forks run their own build using Travis and not fail
+
+The following file is executed after the commit was verified:
 
 .+++.travis.deploy.artifacts.sh+++
 [source,shell]
