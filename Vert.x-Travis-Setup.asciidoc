@@ -1,5 +1,96 @@
 = Vert.x Travis CI setup
 
+== How to add a new project?
+
+The Vert.x project lead is the only one in the GitHub org with repo admin rights.
+So the first step is asking the lead to enable the project:
+
+- enable the repository on Travis
+- set the Sonatype credentials as environment variables for the build
+
+Projects are listed here:
+
+- https://travis-ci.org/profile/eclipse-vertx
+- https://travis-ci.org/profile/vert-x3
+
+The second step is to copy the Travis <<descriptors,descriptors>> in the project repo:
+
+- `.travis.yml`
+- `.travis.maven.settings.xml`
+- `.travis.deploy.artifacts.sh`
+
+The third step is to adapt the configuration in `.travis.yml`: you might need specific services to run
+(see _Builds using Docker_ section).
+
+The last step is to commit and push your changes.
+
+[[descriptors]]
+== Template descriptors
+
+.+++.travis.yml+++
+[source,yml]
+----
+language: java
+before_install:
+- cp .travis.maven.settings.xml $HOME/.m2/settings.xml
+branches:
+  only:
+  - master
+  - /^\d+\.\d+$/
+jobs:
+  include:
+    - stage: test
+      name: "OracleJDK 8"
+      jdk: oraclejdk8
+      script: mvn -q clean verify -B
+    - if: type != pull_request
+      name: "OpenJDK 11"
+      jdk: openjdk11
+      script: mvn -q clean verify -B
+    - stage: deploy
+      name: "Deploy to Sonatype's snapshots repository"
+      if: type != pull_request AND env(SONATYPE_NEXUS_USERNAME) IS present
+      script: bash .travis.deploy.artifacts.sh
+notifications:
+  email:
+    recipients:
+      - secure: <ENCRYPTED EMAIL RECIPIENT> <1>
+    on_success: always
+    on_failure: always
+----
+<1> notifications use an encrypted variable, so forks won't notify the list, see <<notifications,notifications>> section
+
+.+++.travis.maven.settings.xml+++
+[source,xml]
+----
+<settings xmlns="http://maven.apache.org/SETTINGS/1.0.0"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.0.0
+                      http://maven.apache.org/xsd/settings-1.0.0.xsd">
+
+  <interactiveMode>false</interactiveMode>
+
+  <servers>
+    <server>
+      <id>sonatype-nexus-snapshots</id>
+      <username>${env.SONATYPE_NEXUS_USERNAME}</username>
+      <password>${env.SONATYPE_NEXUS_PASSWORD}</password>
+    </server>
+  </servers>
+
+</settings>
+----
+
+.+++.travis.deploy.artifacts.sh+++
+[source,shell]
+----
+PROJECT_VERSION=$(mvn org.apache.maven.plugins:maven-help-plugin:evaluate -Dexpression=project.version -B | grep -v '\[')
+if [[ "$PROJECT_VERSION" =~ .*SNAPSHOT ]] && [[ "${TRAVIS_BRANCH}" =~ ^master$|^[0-9]+\.[0-9]+$ ]] && [[ "${TRAVIS_PULL_REQUEST}" = "false" ]];
+then
+  mvn deploy -s .travis.maven.settings.xml -DskipTests -B;
+fi
+----
+
 == Common YAML file configuration
 
 === Specific branches builds
@@ -89,97 +180,6 @@ Then you can run Docker commands in any phase. Here's an example from the `vertx
 before_install:
 - docker run -e POSTGRES_USER=vertx -e POSTGRES_PASSWORD=password -e POSTGRES_DB=testdb -p 5432:5432 -d postgres
 - docker run -e MYSQL_ALLOW_EMPTY_PASSWORD=yes -e MYSQL_USER=vertx -e MYSQL_PASSWORD=password -e MYSQL_DATABASE=testdb -p 3306:3306 -d mysql
-----
-
-== How to add a new project?
-
-The Vert.x project lead is the only one in the GitHub org with repo admin rights.
-So the first step is asking the lead to enable the project:
-
-- enable the repository on Travis
-- set the Sonatype credentials as environment variables for the build
-- create the email notification encrypted variable
-
-Projects are listed here:
-
-- https://travis-ci.org/profile/eclipse-vertx
-- https://travis-ci.org/profile/vert-x3
-
-The second step is to copy the Travis configuration files from below in the project repo:
-
-- `.travis.yml`
-- `.travis.maven.settings.xml`
-- `.travis.deploy.artifacts.sh`
-
-The third step is to adapt the configuration in `.travis.yml`: you might need specific services to run
-(see _Builds using Docker_ section).
-
-The last step is to commit and push your changes.
-
-== Template descriptors
-
-.+++.travis.yml+++
-[source,yml]
-----
-language: java
-before_install:
-- cp .travis.maven.settings.xml $HOME/.m2/settings.xml
-branches:
-  only:
-  - master
-  - /^\d+\.\d+$/
-jobs:
-  include:
-    - stage: test
-      name: "OracleJDK 8"
-      jdk: oraclejdk8
-      script: mvn -q clean verify -B
-    - if: type != pull_request
-      name: "OpenJDK 11"
-      jdk: openjdk11
-      script: mvn -q clean verify -B
-    - stage: deploy
-      name: "Deploy to Sonatype's snapshots repository"
-      if: type != pull_request AND env(SONATYPE_NEXUS_USERNAME) IS present
-      script: bash .travis.deploy.artifacts.sh
-notifications:
-  email:
-    recipients:
-      - secure: <ENCRYPTED EMAIL RECIPIENT> <1>
-    on_success: always
-    on_failure: always
-----
-<1> see <<notifications>>
-
-.+++.travis.maven.settings.xml+++
-[source,xml]
-----
-<settings xmlns="http://maven.apache.org/SETTINGS/1.0.0"
-          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-          xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.0.0
-                      http://maven.apache.org/xsd/settings-1.0.0.xsd">
-
-  <interactiveMode>false</interactiveMode>
-
-  <servers>
-    <server>
-      <id>sonatype-nexus-snapshots</id>
-      <username>${env.SONATYPE_NEXUS_USERNAME}</username>
-      <password>${env.SONATYPE_NEXUS_PASSWORD}</password>
-    </server>
-  </servers>
-
-</settings>
-----
-
-.+++.travis.deploy.artifacts.sh+++
-[source,shell]
-----
-PROJECT_VERSION=$(mvn org.apache.maven.plugins:maven-help-plugin:evaluate -Dexpression=project.version -B | grep -v '\[')
-if [[ "$PROJECT_VERSION" =~ .*SNAPSHOT ]] && [[ "${TRAVIS_BRANCH}" =~ ^master$|^[0-9]+\.[0-9]+$ ]] && [[ "${TRAVIS_PULL_REQUEST}" = "false" ]];
-then
-  mvn deploy -s .travis.maven.settings.xml -DskipTests -B;
-fi
 ----
 
 == Troubleshooting
