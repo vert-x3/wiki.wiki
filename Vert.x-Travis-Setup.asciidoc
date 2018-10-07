@@ -52,6 +52,26 @@ Then Maven can connect to Sonatype with the following server settings:
   </servers>
 ----
 
+[[notifications]]
+== Notifications
+
+The `vertx3-CI` google group is notified with build results from the original repository only. In order to prevent forks notifying this list, the list is encrypted using Travis so only the original repository will send notifications, here is the notification block that is used
+
+```
+notifications:
+  email:
+    recipients:
+      - secure: <ENCRYPTED EMAIL RECIPIENT>
+    on_success: always
+    on_failure: always
+```
+
+The encrypted email recipient can be created using the Travis CLI:
+
+```
+travis encrypt -r vert-x3/vertx-shell vertx3-ci@googlegroups.com
+```
+
 == Builds using Docker
 
 To use Docker in the build, the service needs to be enabled in the YAML file:
@@ -78,6 +98,7 @@ So the first step is asking the lead to enable the project:
 
 - enable the repository on Travis
 - set the Sonatype credentials as environment variables for the build
+- create the email notification encrypted variable
 
 Projects are listed here:
 
@@ -119,15 +140,16 @@ jobs:
       script: mvn -q clean verify -B
     - stage: deploy
       name: "Deploy to Sonatype's snapshots repository"
-      if: type != pull_request
+      if: type != pull_request AND env(SONATYPE_NEXUS_USERNAME) IS present
       script: bash .travis.deploy.artifacts.sh
 notifications:
   email:
     recipients:
-      - vertx3-ci@googlegroups.com
+      - secure: <ENCRYPTED EMAIL RECIPIENT> <1>
     on_success: always
     on_failure: always
 ----
+<1> see <<notifications>>
 
 .+++.travis.maven.settings.xml+++
 [source,xml]
