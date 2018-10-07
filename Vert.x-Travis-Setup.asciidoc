@@ -27,6 +27,8 @@ The last step is to commit and push your changes.
 [[descriptors]]
 == Template descriptors
 
+The following descriptors are used by Travis to build the repository jobs:
+
 .+++.travis.yml+++
 [source,yml]
 ----
