@@ -102,7 +102,7 @@
 |vertx-mysql-postgresql-client
 | image:https://travis-ci.org/vert-x3/vertx-mysql-postgresql-client.svg?branch=master["Build Status",link="https://travis-ci.org/vert-x3/vertx-mysql-postgresql-client"]
 |vertx-cassandra-client
-| *todo*
+| image:https://travis-ci.org/vert-x3/vertx-cassandra-client.svg?branch=master["Build Status",link="https://travis-ci.org/vert-x3/vertx-cassandra-client"]
 |vertx-lang-scala
 | *todo*
 |vertx-hazelcast
