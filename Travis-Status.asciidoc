@@ -104,7 +104,7 @@
 |vertx-cassandra-client
 | image:https://travis-ci.org/vert-x3/vertx-cassandra-client.svg?branch=master["Build Status",link="https://travis-ci.org/vert-x3/vertx-cassandra-client"]
 |vertx-lang-scala
-| *todo*
+| image:https://travis-ci.org/vert-x3/vertx-lang-scala.svg?branch=master["Build Status",link="https://travis-ci.org/vert-x3/vertx-lang-scala"]
 |vertx-hazelcast
 | image:https://travis-ci.org/vert-x3/vertx-hazelcast.svg?branch=master["Build Status",link="https://travis-ci.org/vert-x3/vertx-hazelcast"]
 |vertx-infinispan
