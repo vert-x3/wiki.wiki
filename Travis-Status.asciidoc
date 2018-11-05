@@ -9,7 +9,6 @@
 | image:https://travis-ci.org/eclipse-vertx/vert.x.svg?branch=master["Build Status",link="https://travis-ci.org/eclipse-vertx/vert.x"]
 |vertx-web
 | image:https://travis-ci.org/vert-x3/vertx-web.svg?branch=master["Build Status",link="https://travis-ci.org/vert-x3/vertx-web"]
-ci.org/vert-x3/vertx-junit5"]
 |vertx-junit5
 | image:https://travis-ci.org/vert-x3/vertx-junit5.svg?branch=master["Build Status",link="https://travis-ci.org/vert-x3/vertx-junit5"]
 |vertx-rabbitmq-client
