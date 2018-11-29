@@ -58,7 +58,7 @@
 | image:https://travis-ci.org/vert-x3/vertx-auth.svg?branch=master["Build Status",link="https://travis-ci.org/vert-x3/vertx-auth"]
 | image:https://travis-ci.org/vert-x3/vertx-auth.svg?branch=3.6["Build Status",link="https://travis-ci.org/vert-x3/vertx-auth"]
 |vertx-amqp-bridge
-| image:https://travis-ci.org/vert-x3/vertx-amqp-bridge.svg?branch=master["Build Status",link="https://travis-ci.org/vert-x3/vertx-amqp-bridge"]
+|
 | image:https://travis-ci.org/vert-x3/vertx-amqp-bridge.svg?branch=3.6["Build Status",link="https://travis-ci.org/vert-x3/vertx-amqp-bridge"]
 |vertx-grpc
 | image:https://travis-ci.org/vert-x3/vertx-grpc.svg?branch=master["Build Status",link="https://travis-ci.org/vert-x3/vertx-grpc"]
@@ -94,7 +94,7 @@
 | image:https://travis-ci.org/vert-x3/vertx-service-factory.svg?branch=master["Build Status",link="https://travis-ci.org/vert-x3/vertx-service-factory"]
 | image:https://travis-ci.org/vert-x3/vertx-service-factory.svg?branch=3.6["Build Status",link="https://travis-ci.org/vert-x3/vertx-service-factory"]
 |vertx-embedded-mongo-db
-| image:https://travis-ci.org/vert-x3/vertx-embedded-mongo-db.svg?branch=master["Build Status",link="https://travis-ci.org/vert-x3/vertx-embedded-mongo-db"]
+|
 | image:https://travis-ci.org/vert-x3/vertx-embedded-mongo-db.svg?branch=3.6["Build Status",link="https://travis-ci.org/vert-x3/vertx-embedded-mongo-db"]
 |vertx-stomp
 | image:https://travis-ci.org/vert-x3/vertx-stomp.svg?branch=master["Build Status",link="https://travis-ci.org/vert-x3/vertx-stomp"]
@@ -142,10 +142,10 @@
 | image:https://travis-ci.org/vert-x3/vertx-sockjs-service-proxy.svg?branch=master["Build Status",link="https://travis-ci.org/vert-x3/vertx-sockjs-service-proxy"]
 | image:https://travis-ci.org/vert-x3/vertx-sockjs-service-proxy.svg?branch=3.6["Build Status",link="https://travis-ci.org/vert-x3/vertx-sockjs-service-proxy"]
 |vertx-client-services
-| image:https://travis-ci.org/vert-x3/vertx-client-services.svg?branch=master["Build Status",link="https://travis-ci.org/vert-x3/vertx-client-services"]
+|
 | image:https://travis-ci.org/vert-x3/vertx-client-services.svg?branch=3.6["Build Status",link="https://travis-ci.org/vert-x3/vertx-client-services"]
 |vertx-mysql-postgresql-client
-| image:https://travis-ci.org/vert-x3/vertx-mysql-postgresql-client.svg?branch=master["Build Status",link="https://travis-ci.org/vert-x3/vertx-mysql-postgresql-client"]
+|
 | image:https://travis-ci.org/vert-x3/vertx-mysql-postgresql-client.svg?branch=3.6["Build Status",link="https://travis-ci.org/vert-x3/vertx-mysql-postgresql-client"]
 |vertx-cassandra-client
 | image:https://travis-ci.org/vert-x3/vertx-cassandra-client.svg?branch=master["Build Status",link="https://travis-ci.org/vert-x3/vertx-cassandra-client"]
