@@ -31,8 +31,8 @@
 | image:https://travis-ci.org/vert-x3/vertx-codetrans.svg?branch=master["Build Status",link="https://travis-ci.org/vert-x3/vertx-codetrans"]
 | image:https://travis-ci.org/vert-x3/vertx-codetrans.svg?branch=3.6["Build Status",link="https://travis-ci.org/vert-x3/vertx-codetrans"]
 |vertx-jdbc-client
-| image:https://travis-ci.org/vert-x3/vertx-codetrans.svg?branch=master["Build Status",link="https://travis-ci.org/vert-x3/vertx-codetrans"]
-| image:https://travis-ci.org/vert-x3/vertx-codetrans.svg?branch=3.6["Build Status",link="https://travis-ci.org/vert-x3/vertx-codetrans"]
+| image:https://travis-ci.org/vert-x3/vertx-jdbc-client.svg?branch=master["Build Status",link="https://travis-ci.org/vert-x3/vertx-jdbc-client"]
+| image:https://travis-ci.org/vert-x3/vertx-jdbc-client.svg?branch=3.6["Build Status",link="https://travis-ci.org/vert-x3/vertx-jdbc-client"]
 |vertx-mongo-client
 | image:https://travis-ci.org/vert-x3/vertx-mongo-client.svg?branch=master["Build Status",link="https://travis-ci.org/vert-x3/vertx-mongo-client"]
 | image:https://travis-ci.org/vert-x3/vertx-mongo-client.svg?branch=3.6["Build Status",link="https://travis-ci.org/vert-x3/vertx-mongo-client"]
