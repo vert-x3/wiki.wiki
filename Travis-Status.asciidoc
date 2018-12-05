@@ -157,8 +157,8 @@
 | image:https://travis-ci.org/vert-x3/vertx-hazelcast.svg?branch=master["Build Status",link="https://travis-ci.org/vert-x3/vertx-hazelcast"]
 | image:https://travis-ci.org/vert-x3/vertx-hazelcast.svg?branch=3.6["Build Status",link="https://travis-ci.org/vert-x3/vertx-hazelcast"]
 |vertx-infinispan
-| *todo*
-| *todo*
+| image:https://travis-ci.org/vert-x3/vertx-infinispan.svg?branch=master["Build Status",link="https://travis-ci.org/vert-x3/vertx-infinispan"]
+| image:https://travis-ci.org/vert-x3/vertx-infinispan.svg?branch=3.6["Build Status",link="https://travis-ci.org/vert-x3/vertx-infinispan"]
 |vertx-zookeeper
 | *todo*
 | *todo*
