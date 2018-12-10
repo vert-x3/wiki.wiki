@@ -1,5 +1,7 @@
 ## Context tracking
 
+### Intro
+
 There has been a few attempts to introduce tracing in Vert.x which have not proven to be worthy because they are mainly difficult to support.
 
 Such effort focused on thread local based propagation with hooks in Vert.x to be aware of asynchronous tasks allowing to combine asynchronous task events and thread local to track a context.
@@ -35,6 +37,21 @@ As it is deployment scoped, it is actually not useful because it cannot track in
 
 This proposal aims to extend the notion of context, in order to provide finer grained context and allow to track them. In the above Cassandra example, if the context is bound to the lifecycle of an operation (e.g `HttpServerRequest`) then it will be propagated naturally by the Cassandra client and by most of the Vert.x ecosystem (given it respects this).
 
+### Proposed changes
 
+1. allow to create a `io.vertx.core.Context` with an operation, this creates a new context which shares the same state than its creating context (same event-loop, same attribute map, same concurrency, etc...).
 
+2. add a _local_ map storage on the context, that is used to store state to distinguish contexts (i.e it can store a span id, etc...)
 
+3. modify server implementations so that contexts are created when necessary
+
+- per HTTP server request
+- per event-bus message received
+- per TCP socket
+- etc...
+
+4. Examine the client so that they capture contexts correctly (as they already should)
+
+Modify HttpClient so it captures the context per `HttpClientRequest`. Currently it does that but it fails with pooled requests that will keep the context of the initiating request. 
+
+The `HttpClient` is a special case, because an client request is an operation that has several interactions with the application. One-shot operations are expected to work out of the box.
