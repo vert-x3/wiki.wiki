@@ -1,0 +1,40 @@
+## Context tracking
+
+There has been a few attempts to introduce tracing in Vert.x which have not proven to be worthy because they are mainly difficult to support.
+
+Such effort focused on thread local based propagation with hooks in Vert.x to be aware of asynchronous tasks allowing to combine asynchronous task events and thread local to track a context.
+
+In essence, what is important is to capture some context before an asynchronous operation, so it's available when the asynchronous operation executes:
+
+```java
+// Capture context
+runAsync(() -> {
+  // Restore context
+});
+```
+
+Vertx has actually already a notion of context (`io.vertx.core.Context`) that is associated with a deployment, most of the Vert.x ecosystem uses it in order to guarantee concurrency and threading, for instance in Cassandra client:
+
+```java
+public CassandraClient execute(Statement statement, Handler<AsyncResult<ResultSet>> resultHandler) {
+  Context context = vertx.getOrCreateContext();
+  executeWithSession(session -> {
+    handleOnContext(session.executeAsync(statement), context, ar -> {
+      if (ar.succeeded()) {
+        resultHandler.handle(Future.succeededFuture(new ResultSetImpl(ar.result(), vertx)));
+      } else {
+        resultHandler.handle(Future.failedFuture(ar.cause()));
+      }
+    });
+  }, resultHandler);
+  return this;
+}
+```
+
+As it is deployment scoped, it is actually not useful because it cannot track individual flows (i.e a flow triggered by an `HttpServerRequest` or an event-bus message.
+
+This proposal aims to extend the notion of context, in order to provide finer grained context and allow to track them. In the above Cassandra example, if the context is bound to the lifecycle of an operation (e.g `HttpServerRequest`) then it will be propagated naturally by the Cassandra client and by most of the Vert.x ecosystem (given it respects this).
+
+
+
+
