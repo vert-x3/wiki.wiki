@@ -1,4 +1,4 @@
-## Context tracking
+## Context tracing
 
 ### Intro
 
