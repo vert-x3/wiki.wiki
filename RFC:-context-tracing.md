@@ -2,9 +2,9 @@
 
 ### Intro
 
-There has been a few attempts to introduce tracing in Vert.x which have not proven to be worthy because they are mainly difficult to support.
+There has been a few attempts to introduce tracing in Vert.x which have not proven to be worthy because they were mainly difficult to support.
 
-Such effort focused on thread local based propagation with hooks in Vert.x to be aware of asynchronous tasks allowing to combine asynchronous task events and thread local to track a context.
+Such effort focused on providing a thread local based propagation with hooks in Vert.x to be aware of asynchronous tasks allowing to combine asynchronous task events and thread local to track a context.
 
 In essence, what is important is to capture some context before an asynchronous operation, so it's available when the asynchronous operation executes:
 
@@ -15,7 +15,7 @@ runAsync(() -> {
 });
 ```
 
-Vertx has actually already a notion of context (`io.vertx.core.Context`) that is associated with a deployment, most of the Vert.x ecosystem uses it in order to guarantee concurrency and threading, for instance in Cassandra client:
+Vertx has a built-in notion of context (`io.vertx.core.Context`) usually associated with a deployment, most of the Vert.x ecosystem uses it in order to guarantee concurrency and threading for a deployment, for instance in Cassandra client:
 
 ```java
 public CassandraClient execute(Statement statement, Handler<AsyncResult<ResultSet>> resultHandler) {
@@ -33,9 +33,11 @@ public CassandraClient execute(Statement statement, Handler<AsyncResult<ResultSe
 }
 ```
 
-As it is deployment scoped, it is actually not useful because it cannot track individual flows (i.e a flow triggered by an `HttpServerRequest` or an event-bus message.
+Since it is deployment scoped, it is actually not useful because it cannot track finer grained activities, like a flow triggered by an `HttpServerRequest` or an event-bus message.
 
-This proposal aims to extend the notion of context, in order to provide finer grained context and allow to track them. In the above Cassandra example, if the context is bound to the lifecycle of an operation (e.g `HttpServerRequest`) then it will be propagated naturally by the Cassandra client and by most of the Vert.x ecosystem (given it respects this).
+This proposal aims to extend the notion of context, to provide finer grained context and allow to track them. Simply put, the proposal builds on the fact that most of the Vert.x ecosystem already uses the context.
+
+In the above Cassandra example, when the context is bound to the lifecycle of an operation (e.g `HttpServerRequest`) then it will be propagated naturally by the Cassandra client and by most of the Vert.x ecosystem (given it respects this).
 
 ### Goals
 
@@ -50,7 +52,7 @@ This proposal aims to extend the notion of context, in order to provide finer gr
 
 ### Proposed changes
 
-1. allow to create a `io.vertx.core.Context` with an operation, this creates a new context which shares the same state than its creating context (same event-loop, same attribute map, same concurrency, etc...).
+1. allow to clone and attach data to `io.vertx.core.Context`, this creates a new context which shares the same state than its creating context (same event-loop, same attribute map, same concurrency, etc...).
 
 2. add a _local_ map storage on the context, that is used to store state to distinguish contexts (i.e it can store a span id, etc...)
 
@@ -63,9 +65,9 @@ This proposal aims to extend the notion of context, in order to provide finer gr
 
 4. Examine the client so that they capture contexts correctly (as they already should)
 
-Modify HttpClient so it captures the context per `HttpClientRequest`. Currently it does that but it fails with pooled requests that will keep the context of the initiating request. 
+Some clients will capture a context for their life time (i.e an HTTP client connectin) and it will be reused to service concurrent requests (connection pooling or HTTP/2), in this situation individual usage of the connection will cline the implicit context (i.e HTTP client connection's context) with the contextual data.
 
-The `HttpClient` is a special case, because an client request is an operation that has several interactions with the application. One-shot operations are expected to work out of the box.
+Some clients provide one-shot operations, a simple propagation will work, like in the Cassandra client case.
 
 ### Stack support
 
