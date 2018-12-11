@@ -66,3 +66,20 @@ This proposal aims to extend the notion of context, in order to provide finer gr
 Modify HttpClient so it captures the context per `HttpClientRequest`. Currently it does that but it fails with pooled requests that will keep the context of the initiating request. 
 
 The `HttpClient` is a special case, because an client request is an operation that has several interactions with the application. One-shot operations are expected to work out of the box.
+
+### Stack support
+
+A major concern is the ability to support this feature in the Vert.x stack with a small cost, beyond the Vert.x stack, this should also play nicely with existing Vert.x based middleware.
+
+Previous attempts have been discarded because they were too intrusive or complicated and make this difficult to support. This effort builds on the existing Vert.x context and its thread local association (i.e `getOrCreateContext()` that is used in the stack and beyond.
+
+An important point that is advocated by the community is the role of the Vert.x context and how it should be used when crossing Vert.x boundaries:
+
+1. capture the context
+2. use the context to perform the callback
+
+Simple callbacks should be supported out of the box, i.e the Cassandra client example above.
+
+Longer interactions (like a stream or a transaction) will need to capture the context and use it for the lifetime of the interaction so they report to the same activity.
+
+
