@@ -37,6 +37,17 @@ As it is deployment scoped, it is actually not useful because it cannot track in
 
 This proposal aims to extend the notion of context, in order to provide finer grained context and allow to track them. In the above Cassandra example, if the context is bound to the lifecycle of an operation (e.g `HttpServerRequest`) then it will be propagated naturally by the Cassandra client and by most of the Vert.x ecosystem (given it respects this).
 
+### Goals
+
+- trace an activity or flow attached to the current Vert.x context (which implies it can be statically retrieved using a thread local using the Vert.x context)
+- hooks for transport context propagation (HTTP client/server, event-bus consumer/producer)
+- tracing management, i.e the ability to start/end an activity for third-party integration
+
+### Non goals
+
+- generic framework for tracing arbitrary continuations
+- thread local like registries
+
 ### Proposed changes
 
 1. allow to create a `io.vertx.core.Context` with an operation, this creates a new context which shares the same state than its creating context (same event-loop, same attribute map, same concurrency, etc...).
