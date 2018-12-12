@@ -65,7 +65,7 @@ In the above Cassandra example, when the context is bound to the lifecycle of an
 
 4. Examine the client so that they capture contexts correctly (as they already should)
 
-Some clients will capture a context for their life time (i.e an HTTP client connectin) and it will be reused to service concurrent requests (connection pooling or HTTP/2), in this situation individual usage of the connection will cline the implicit context (i.e HTTP client connection's context) with the contextual data.
+Some clients will capture a context for their life time (i.e an HTTP client connectin) and it will be reused to service concurrent requests (connection pooling or HTTP/2), in this situation individual usage of the connection will clone the implicit context (i.e HTTP client connection's context) with the contextual data.
 
 Some clients provide one-shot operations, a simple propagation will work, like in the Cassandra client case.
 
@@ -82,6 +82,25 @@ An important point that is advocated by the community is the role of the Vert.x 
 
 Simple callbacks should be supported out of the box, i.e the Cassandra client example above.
 
-Longer interactions (like a stream or a transaction) will need to capture the context and use it for the lifetime of the interaction so they report to the same activity.
+Longer interactions (like a stream or a transaction) need to capture the context and use it for the lifetime of the interaction so they report to the same activity.
 
+### Deprecations
 
+We might have to deprecate/remove a few static methods that use `getOrCreateContext()`:
+
+1. `Vertx#runOnContext(Handler<Void>)`
+
+This method will use `getOrCreateContext()` which means it can be used this way:
+
+```
+asyncCall(result -> vertx.runOnContext(callback.handle(result)));
+```
+
+In favor or:
+
+```
+Context current = vertx.getOrCreateContext();
+asyncCall(result -> current.runOnContext(callback.handle(result)));
+```
+
+2...
