@@ -90,13 +90,15 @@ We might have to deprecate/remove a few static methods that use `getOrCreateCont
 
 1. `Vertx#runOnContext(Handler<Void>)`
 
-This method will use `getOrCreateContext()` which means it can be used this way:
+This method uses `getOrCreateContext()` under the hood and lead to capturing the context at callback time instead of call time.
+
+It can be used this way:
 
 ```
 asyncCall(result -> vertx.runOnContext(callback.handle(result)));
 ```
 
-In favor or:
+Instead one should do:
 
 ```
 Context current = vertx.getOrCreateContext();
