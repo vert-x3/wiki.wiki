@@ -148,10 +148,10 @@ The project lead has the power to resolve disputes and determine direction if co
 * JavaScript - Paulo Lopes
 * Ruby - Julien Viet
 * Groovy - Julien Viet
-* Ceylon - Stephane Epardaud
 * Scala - Jochen Mader
-* Kotlin - Sergey Mashkov
+* Kotlin - Guido Pio Mariotti, Sergey Mashkov
 * Python - Jordan Halterman
+* Ceylon - Stephane Epardaud
 
 ## Retired components
 
