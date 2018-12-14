@@ -1,3 +1,5 @@
+IMPORTANT: discontinued effort in favor of https://github.com/vert-x3/wiki/wiki/RFC:-context-tracing
+
 ## Continuation instrumentation
 
 A set of hooks in Vert.x for instrumenting continuations, part of Vert.x value add.
@@ -164,4 +166,3 @@ someMethod(result -> {
   completion.complete(result);
 });
 ```
-
