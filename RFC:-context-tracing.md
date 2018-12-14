@@ -106,3 +106,7 @@ asyncCall(result -> current.runOnContext(callback.handle(result)));
 ```
 
 2...
+
+### Notes
+
+- Armeria's tracing support described in this [page](https://cwiki.apache.org/confluence/display/ZIPKIN/2018-08-06+Zipkin+and+Armeria+at+LINE+Fukuoka) looks similar to this proposal
