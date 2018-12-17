@@ -1,7 +1,7 @@
 # Travis Status
 
 |===
-|Module|Vert.x 4|Vert.x 3.6
+|Module|Status master|Status 3.6
 
 |vertx-codegen
 | image:https://travis-ci.org/vert-x3/vertx-codegen.svg?branch=master["Build Status",link="https://travis-ci.org/vert-x3/vertx-codegen"]
@@ -24,9 +24,6 @@
 |vertx-unit
 | image:https://travis-ci.org/vert-x3/vertx-unit.svg?branch=master["Build Status",link="https://travis-ci.org/vert-x3/vertx-unit"]
 | image:https://travis-ci.org/vert-x3/vertx-unit.svg?branch=3.6["Build Status",link="https://travis-ci.org/vert-x3/vertx-unit"]
-|vertx-docgen
-| image:https://travis-ci.org/vert-x3/vertx-docgen.svg?branch=master["Build Status",link="https://travis-ci.org/vert-x3/vertx-docgen"]
-| image:https://travis-ci.org/vert-x3/vertx-docgen.svg?branch=3.6["Build Status",link="https://travis-ci.org/vert-x3/vertx-docgen"]
 |vertx-codetrans
 | image:https://travis-ci.org/vert-x3/vertx-codetrans.svg?branch=master["Build Status",link="https://travis-ci.org/vert-x3/vertx-codetrans"]
 | image:https://travis-ci.org/vert-x3/vertx-codetrans.svg?branch=3.6["Build Status",link="https://travis-ci.org/vert-x3/vertx-codetrans"]
@@ -169,4 +166,10 @@
 | image:https://travis-ci.org/vert-x3/vertx-stack.svg?branch=master["Build Status",link="https://travis-ci.org/vert-x3/vertx-stack"]
 | image:https://travis-ci.org/vert-x3/vertx-stack.svg?branch=3.6["Build Status",link="https://travis-ci.org/vert-x3/vertx-stack"]
 
+|===
+
+|===
+|Module|Status
+|vertx-docgen
+| image:https://travis-ci.org/vert-x3/vertx-docgen.svg?branch=master["Build Status",link="https://travis-ci.org/vert-x3/vertx-docgen"]
 |===
