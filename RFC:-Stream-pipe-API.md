@@ -2,7 +2,9 @@
 
 The API in Vert.x v3 for transferring stream with back-pressure is the pump API. This API has several limitations (it does not handle stream termination or error, it requires extra book keeping when piping to an asynchronous stream) and remains quite low level.
 
-This proposal introduces a new API for achieving the same effect:
+POC branch: https://github.com/vietj/vert.x/tree/pipe-over-pump
+
+This proposal introduces a new API for achieving the same effect.
 
 ### Simple pipe
 
