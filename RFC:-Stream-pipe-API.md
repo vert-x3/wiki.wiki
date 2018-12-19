@@ -41,3 +41,7 @@ fileSystem.openFile(path, ar1 -> {
 ```
 Pipe<Buffer> pipe = readStream.pipe().end(false).to(writeStream);
 ```
+
+## Roll out
+
+Introduce this in 3.x and in v4, deprecate pump ?
