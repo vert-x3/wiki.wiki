@@ -23,12 +23,12 @@ readStream.pipeTo(writeStream, ar -> {
 ### Asynchronous pipe
 
 ```
-// This pause readStream
+// pause readStream
 Pipe<Buffer> pipe = readStream.pipe();
 
 fileSystem.openFile(path, ar1 -> {
   if (ar1.succeeded()) {
-    // Resume and pipe
+    // Resume and pipe readStream
     pipe.to(ar1.result, ar2 -> {
       // Done
     });
