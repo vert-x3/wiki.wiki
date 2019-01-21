@@ -22,6 +22,7 @@
 
 == Planning ==
 
+* [[Vert.x-Roadmap|Roadmap]]
 * [[4.0.0-Deprecations-and-breaking-changes|Deprecations and breaking changes in version 4]]
 * [[Post-Java-8-Support|Post Java 8 support]]
 
