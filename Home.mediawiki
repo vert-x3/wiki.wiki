@@ -1,0 +1,51 @@
+= 📝 Vert.x Wiki =
+
+== Quick links ==
+
+* [[Travis-Status|Travis-CI Dashboard]]
+* [[Vert.x-Roadmap|Roadmap]]
+* [[The-google-groups|The Google Groups]]
+* [[https://gitter.im/eclipse-vertx/vertx-users|Gitter chat]]
+* [[Project-Information|Project information and statement]]
+
+== Developer resources ==
+
+* [[Continuous-Integration|Continuous integration]] ([[Travis-Status|Travis-CI Dashboard]])
+* [[Development-Process|Our development process]]
+* [[Handling-Issues|Handling issues]]
+* [[Project-release-naming|Naming releases]]
+* [[Naming-conventions-for-official-Vert.x-projects|Naming conventions for official Vert.x projects]]
+* [[Release-Process|Release process]]
+* [[Vert.x-3-Official-stack-and-component-maintainers|Official stack and component maintainers]]
+* [[Vert.x-code-style-guidelines|Code style guidelines]]
+* [[Vert.x-Travis-Setup|Travis-CI setup for projects]]
+
+== Planning ==
+
+* [[4.0.0-Deprecations-and-breaking-changes|Deprecations and breaking changes in version 4]]
+* [[Post-Java-8-Support|Post Java 8 support]]
+
+== RFCs ==
+
+* [[RFC:-clustering-SPI-revisited|Clustering SPI revisited]]
+* [[RFC:-codegen-any-Java-type-support|Supporting any Java type in codegen]]
+* [[RFC:-context-tracing|Context tracing]]
+* [[RFC:-Stream-pipe-API|Stream pipe API]]
+
+== Technical notes ==
+
+* [[How-to:-Trusted-builds|How-to: trusted builds]]
+* [[KeyCloak-integration|KeyCloak integration]]
+
+== Community ==
+
+* [[The-google-groups|The Google Groups]]
+* [[https://gitter.im/eclipse-vertx/vertx-users|Gitter chat]]
+* [[How-to-contribute-to-Vert.x|How to contribute to Vert.x]]
+
+== ♻️ Pages to rework ==
+
+These pages seem to contain useful bits, but they need some care.
+
+* Documentation: [[Documentation]] and [[How-is-managed-vert.x-documentation]]
+* Stack projects: [[Vert.x-stack-projects]]
