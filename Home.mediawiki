@@ -5,7 +5,7 @@
 * [[Travis-Status|Travis-CI Dashboard]]
 * [[Vert.x-Roadmap|Roadmap]]
 * [[The-google-groups|The Google Groups]]
-* [[https://gitter.im/eclipse-vertx/vertx-users|Gitter chat]]
+* [https://gitter.im/eclipse-vertx/vertx-users Gitter chat]
 * [[Project-Information|Project information and statement]]
 
 == Developer resources ==
@@ -40,7 +40,7 @@
 == Community ==
 
 * [[The-google-groups|The Google Groups]]
-* [[https://gitter.im/eclipse-vertx/vertx-users|Gitter chat]]
+* [https://gitter.im/eclipse-vertx/vertx-users Gitter chat]
 * [[How-to-contribute-to-Vert.x|How to contribute to Vert.x]]
 
 == ♻️ Pages to rework ==
