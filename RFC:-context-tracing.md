@@ -89,17 +89,19 @@ Longer interactions (like a stream or a transaction) need to capture the context
 Event-bus has various interactions between a producer and a consumer.
 
 - send
-  - producer side: sendRequest
-  - producer side: receiveResponse with an empty body (since there is no reply expected)
-  - consumer side: receiveRequest
-  - consumer side: sendResponse
+  - producer side: `sendRequest`
+  - producer side: `receiveResponse` (with an empty body since there is no reply expected)
+  - consumer side: `receiveRequest`
+  - consumer side: `sendResponse`
 - request-reply
-  - producer side: sendRequest
-  - consumer side: receiveRequest
-  - consumer side: sendResponse
-  - producer side: receiveResponse
+  - producer side: `sendRequest`
+  - consumer side: `receiveRequest`
+  - consumer side: `sendResponse`
+  - producer side: `receiveResponse`
 - request-reply-reply: modelled as request-reply + send
 - etc...
+
+Caveat: the consumer `sendResponse` has no body and is always done upon message delivery since there is no guarantee that the actual message handler will provide a response.
 
 ### Deprecations
 
