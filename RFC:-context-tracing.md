@@ -52,7 +52,7 @@ In the above Cassandra example, when the context is bound to the lifecycle of an
 
 ### Proposed changes
 
-1. allow to clone and attach data to `io.vertx.core.Context`, this creates a new context which shares the same state than its creating context (same event-loop, same attribute map, same concurrency, etc...).
+1. allow to shallow clone and attach data to `io.vertx.core.Context`, this creates a new context which shares the same state than its creating context (same event-loop, same attribute map, same concurrency, etc...).
 
 2. add a _local_ map storage on the context, that is used to store state to distinguish contexts (i.e it can store a span id, etc...)
 
@@ -83,6 +83,23 @@ An important point that is advocated by the community is the role of the Vert.x 
 Simple callbacks should be supported out of the box, i.e the Cassandra client example above.
 
 Longer interactions (like a stream or a transaction) need to capture the context and use it for the lifetime of the interaction so they report to the same activity.
+
+### Event-bus integration
+
+Event-bus has various interactions between a producer and a consumer.
+
+- send
+  - producer side: sendRequest
+  - producer side: receiveResponse with an empty body (since there is no reply expected)
+  - consumer side: receiveRequest
+  - consumer side: sendResponse
+- request-reply
+  - producer side: sendRequest
+  - consumer side: receiveRequest
+  - consumer side: sendResponse
+  - producer side: receiveResponse
+- request-reply-reply: modelled as request-reply + send
+- etc...
 
 ### Deprecations
 
