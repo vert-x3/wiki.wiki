@@ -87,7 +87,7 @@ See this [RFC](https://github.com/vert-x3/wiki/wiki/RFC:-context-tracing) for th
 
 ### Clustering (4.0)
 
-Todo (Thomas)
+See [RFC](https://github.com/vert-x3/wiki/wiki/RFC:-clustering-SPI-revisited)
 
 ### AMQP Client (4.0)
 
@@ -183,6 +183,8 @@ The detyped API will also provide better `Buffer` support to minimize conversion
 todo
 
 ### Stream pipe API
+
+The API in Vert.x v3 for transferring stream with back-pressure is the pump API. This API has several limitations (it does not handle stream termination or error, it requires extra book keeping when piping to an asynchronous stream) and remains quite low level.
 
 See this [RFC](https://github.com/vert-x3/wiki/wiki/RFC:-Stream-pipe-API) for the details.
 
