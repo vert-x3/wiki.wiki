@@ -84,6 +84,10 @@ Vert.x shall provide support for tracing of its asynchronous flows to enable the
 
 See this [RFC](https://github.com/vert-x3/wiki/wiki/RFC:-context-tracing) for the details.
 
+### Clustering (4.0)
+
+Todo (Thomas)
+
 ### AMQP Client (4.0)
 
 An AMQP client that replaces the 3.x AMQP bridge
@@ -91,7 +95,7 @@ An AMQP client that replaces the 3.x AMQP bridge
 - Allow configuring AMQP links options without diving too much in the protocol
 - Can be used in non pure-Vert.x application
 
-### new JS stack (4.0)
+### ES4X (4.0)
 
 * NPM first
   * Modules hosted on npm instead of maven central
@@ -100,6 +104,8 @@ An AMQP client that replaces the 3.x AMQP bridge
 * Benefits
   * Normal workflow for JS developers
   * Less maintenance (just 1 maven artifact)
+
+Todo: determine where it should live.
 
 ### Vert.x Web
 
@@ -110,7 +116,7 @@ The package `io.vertx.ext.web.templ` is split between `vertx-web` and every engi
 - In 3.6 each engine is deprecated and the interface is copied to its own package. 
 - in 4.0 the deprecated interface is removed
 
-### gRPC
+### gRPC (4.0)
 
 Goals: simplify the integration of gRPC in Vert.x, we don't want to use the same version of Netty than `grpc-netty` uses.
 
