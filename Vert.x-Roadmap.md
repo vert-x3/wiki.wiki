@@ -4,19 +4,17 @@ This document present the Vert.x projects global roadmap for the next releases.
 * [3.6](#vertx-36)
 * [Other](#other-features)
 
-## Vert.x 4.0
+## Vert.x 4
 
 - Vert.x 4 modernizes a few important aspects of Vert.x 3 and breaking changes can be expected
 - Breaking changes should be kept minimal and used when it is necessary
 - 3.6 users will have an easy and documented migration path
 
-### 4.0 main themes
-
 - dual asynchronous programming model `CompletionStage` / callback
 - split package removal
 - focus on backend clients usability and offering
 
-### CompletionStage support
+### CompletionStage support (4.0)
 
 The asynchronous programming model will evolve to support `CompletionStage` in addition of the callback approach. It is a fundamental change for users and thus the callback model will remain (in addition a portion of our users are fine with callbacks according to a survey).
 
@@ -40,19 +38,59 @@ Polyglot is affected since the new programming model needs to be translated into
 - Ruby, JS should have their model upgraded to a promise or keep the original wrapping ?
 - Code translation needs to be adapted as well
 
-### Asynchronous flow instrumentation
+### JSON improvements 4.0
 
-It is sometimes necessary for third-party libraries to follow the flow of an asynchronous program. Traditionally such libraries rely on the current thread to achieve it. Libraries falling this this category are most notably:
+#### Jackson
+
+- Currently Jackson exposed publicly
+  - Jackson data-binding is the culprit
+  - Many CVEs
+  - Bloated JPMS modules (java.desktop module)
+  - Works with native images ? (YES and NO)
+- 2 potential solutions
+  - Solution 1: make only Jackson data-binding classpath optional
+  - Solution 2: make Jackson optional
+    - Need solution for data-binding (jsoniter)
+    - Need solution for json streaming (actson?)
+
+##### Proposal
+
+- Encapsulate Jackson so the API are not exposed publicly
+  - Need replacement for TypeReference
+- Make data-binding optional to avoid CVEs
+  - Define SPI for POJO mapping
+  - Handle data object out of the box ?
+  - Extra jar for data-binding ?
+
+##### Performance improvements
+
+Drop unnecessary rewrapping  of map/list/byte[]/date on put/add that can consume resource when used on the hot path
+
+#### JSON codec
+
+- Currently the event-bus service proxies are required to use the data object type for transferring custom types
+- Extend the notion of data object to map any possible type to JSON
+
+### Tracing (4.0)
+
+It is sometimes necessary for third-party libraries to follow the flow of an asynchronous program. Traditionally such libraries rely on thread local storage to achieve it. Libraries falling this this category are most notably:
 
 - distributed tracing integration
 - thread local storage
 - [MDC logging](https://logback.qos.ch/manual/mdc.html)
 
-Vert.x shall provide instrumentation of its asynchronous flows to enable these use cases.
+Vert.x shall provide support for tracing of its asynchronous flows to enable these use cases.
 
-See this [RFC](https://github.com/vert-x3/wiki/wiki/RFC:-continuation-instrumentation) for the details.
+See this [RFC](https://github.com/vert-x3/wiki/wiki/RFC:-context-tracing) for the details.
 
-### new JS stack
+### AMQP Client (4.0)
+
+An AMQP client that replaces the 3.x AMQP bridge
+
+- Allow configuring AMQP links options without diving too much in the protocol
+- Can be used in non pure-Vert.x application
+
+### new JS stack (4.0)
 
 * NPM first
   * Modules hosted on npm instead of maven central
@@ -61,6 +99,48 @@ See this [RFC](https://github.com/vert-x3/wiki/wiki/RFC:-continuation-instrument
 * Benefits
   * Normal workflow for JS developers
   * Less maintenance (just 1 maven artifact)
+
+### Vert.x Web
+
+#### Split package resolution (4.0)
+
+The package `io.vertx.ext.web.templ` is split between `vertx-web` and every engine implementation.
+
+- In 3.6 each engine is deprecated and the interface is copied to its own package. 
+- in 4.0 the deprecated interface is removed
+
+### Removals (4.0)
+
+List of project dropped after 3.x
+
+- vertx-rx-js
+- vertx-rx-groovy
+- vertx-mysql-postgres-client
+- vertx-jca
+- vertx-embedded-mongo-db: provides a way to start / stop mongo embedded as a vertx service, it is not really needed and worth to support
+- vertx-client-services: in practice client services (Mongo, Consul and Mail) are not much used and instead people use clients
+- vertx-lang-ceylon
+- vertx-amqp-bridge
+- vertx-camel-bridge (TBD)
+- vertx-maven-service-factory (TBD)
+- vertx-service-factory (TBD)
+- vertx-http-service-factory (TBD)
+
+### Infinispan Client (4)
+
+A new module in the vertx-infinispan project that provides a lightweight / simple client for Infinispan based on the HotRod Java client
+
+- Polyglot client (including RxJava)
+- Manages the HotRod thread / Vert.x context switch
+- Compatibility with SharedData API
+- Client listeners
+- Continuous queries
+
+## Vert.x 3.7
+
+### Cassandra mapping manager
+
+Todo (Thomas).
 
 ### Detyped redis Client 
 
@@ -82,51 +162,15 @@ redis.open(SocketAddress.inetSocketAddress(6379, "localhost"), open -> {
 
 The detyped API will also provide better `Buffer` support to minimize conversions.
 
-### Vert.x Web
-
-#### Split package resolution
-
-The package `io.vertx.ext.web.templ` is split between `vertx-web` and every engine implementation.
-
-- In 3.6 each engine is deprecated and the interface is copied to its own package. 
-- in 4.0 the deprecated interface is removed
-
-#### Modularity (not JPMS)
-
-todo
-
 #### Redis backed session
 
 todo
 
-### RxJava
+### Stream pipe API
 
-#### toObserver() method generation
-
-Generate WriteStream#toObserver() with back-pressure
-
-### Networking
-
-### Removals
-
-List of project dropped after 3.x
-
-- vertx-rx-js
-- vertx-rx-groovy
-- vertx-mysql-postgres-client
-- vertx-jca
-- vertx-embedded-mongo-db: provides a way to start / stop mongo embedded as a vertx service, it is not really needed and worth to support
-- vertx-client-services: in practice client services (Mongo, Consul and Mail) are not much used and instead people use clients
-- vertx-lang-ceylon
-- vertx-amqp-bridge
-- vertx-camel-bridge (TBD)
-- vertx-maven-service-factory (TBD)
-- vertx-service-factory (TBD)
-- vertx-http-service-factory (TBD)
+See this [RFC](https://github.com/vert-x3/wiki/wiki/RFC:-Stream-pipe-API) for the details.
 
 ## Vert.x 3.6
-
-Vert.x 3.6.x will be the last minor version of the 3.x release, it will remain LTS (until 12/2020) for bug fix releases and library version updates.
 
 ### Stream improvements
 
@@ -253,25 +297,13 @@ Use the new stream fetch mode to avoid intermediary queue between in the stream 
 
 ### Cassandra Client
 
-[Work In Progress](https://github.com/Sammers21/vertx-cassandra-client) as a Google Summer of Code contribution, based on top of the DataStax Java Driver.
+https://github.com/Sammers21/vertx-cassandra-client as a Google Summer of Code contribution, based on top of the DataStax Java Driver.
 
 ### Mail client
 
 Support for Oauth2 authentication.
 
 ## 3.6.x
-
-### Infinispan Client
-
-A new module in the vertx-infinispan project that provides a lightweight / simple client for Infinispan based on the HotRod Java client
-
-- Polyglot client (including RxJava)
-- Manages the HotRod thread / Vert.x context switch
-- Compatibility with SharedData API
-- Client listeners
-- Continuous queries
-
-*Best effort* delivery for 3.6.0
 
 ## Other features
 
@@ -280,7 +312,6 @@ These features could either be in 3.6 or 4.x depending on community contribution
 ### Web client
 
 - authentication (basic, JWT, Oauth)
-- session / cookies
 - response expectations (status code, content-type)
 - URL templates
 - caching
