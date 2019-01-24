@@ -117,6 +117,32 @@ The package `io.vertx.ext.web.templ` is split between `vertx-web` and every engi
 - In 3.6 each engine is deprecated and the interface is copied to its own package. 
 - in 4.0 the deprecated interface is removed
 
+#### Redis backed session (4)
+
+Port old yoke Redis store as a quick win.
+
+#### Router performance improvement (4)
+
+todo
+
+#### Sub router improvements (4)
+
+Sub routers can be fixed using the same API. To achieve this the path evaluation is split in several steps
+
+e.g for `/a/b/c/d`
+
+- partial evaluation at the parent `/a/b/*`
+- the child continues the evaluation `/c/*`
+
+#### Handler merge (4.0)
+
+Some handlers are fine grained and are anyway always used togethers
+
+- Session + UserSession
+- OAuth2/OIDC + JWT
+
+#### GraphQL support (4)
+
 ### gRPC (4.0)
 
 Goals: simplify the integration of gRPC in Vert.x, we don't want to use the same version of Netty than `grpc-netty` uses.
@@ -177,10 +203,6 @@ redis.open(SocketAddress.inetSocketAddress(6379, "localhost"), open -> {
 ```
 
 The detyped API will also provide better `Buffer` support to minimize conversions.
-
-#### Redis backed session
-
-todo
 
 ### Stream pipe API
 
