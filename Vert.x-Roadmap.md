@@ -8,10 +8,11 @@ This document present the Vert.x projects global roadmap for the next releases.
 
 - Vert.x 4 modernizes a few important aspects of Vert.x 3 and breaking changes can be expected
 - Breaking changes should be kept minimal and used when it is necessary
-- 3.6 users will have an easy and documented migration path
+- 3.x users will have an easy and documented migration path
 
 - dual asynchronous programming model `CompletionStage` / callback
 - split package removal
+- tracing
 - focus on backend clients usability and offering
 
 ### CompletionStage support (4.0)
