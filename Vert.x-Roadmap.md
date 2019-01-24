@@ -110,6 +110,14 @@ The package `io.vertx.ext.web.templ` is split between `vertx-web` and every engi
 - In 3.6 each engine is deprecated and the interface is copied to its own package. 
 - in 4.0 the deprecated interface is removed
 
+### gRPC
+
+Goals: simplify the integration of gRPC in Vert.x, we don't want to use the same version of Netty than `grpc-netty` uses.
+
+Actions:
+- Drop custom reactive-grpc compiler
+- Use shaded grpc-netty version
+
 ### Removals (4.0)
 
 List of project dropped after 3.x
