@@ -118,7 +118,7 @@ List of project dropped after 3.x
 - vertx-embedded-mongo-db: provides a way to start / stop mongo embedded as a vertx service, it is not really needed and worth to support
 - vertx-client-services: in practice client services (Mongo, Consul and Mail) are not much used and instead people use clients
 - vertx-lang-ceylon
-- vertx-amqp-bridge (TBD)
+- vertx-amqp-bridge
 - vertx-camel-bridge (TBD)
 - vertx-maven-service-factory (TBD)
 - vertx-service-factory (TBD)
