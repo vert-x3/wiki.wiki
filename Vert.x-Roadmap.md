@@ -95,6 +95,16 @@ An AMQP client that replaces the 3.x AMQP bridge
 - Allow configuring AMQP links options without diving too much in the protocol
 - Can be used in non pure-Vert.x application
 
+### Kafka  Client
+
+#### Admin client (4.0)
+
+The current admin client uses the Scala based admin client, there is a new admin client written in Java. We aim to drop the Scala version and use the Java version instead using the asynchronous version. For the initial version, the same features should be supported, other features can be added later or contributed easily.
+
+#### Producer (4.0)
+
+The idiomatic way to send records is to use a `send` method. Currently the producer uses the `write` method inherited from `WriteStream`. A simple new `send` method that delegates to write will be added and the documentation will use it instead of write.
+
 ### ES4X (4.0)
 
 * NPM first
@@ -178,6 +188,10 @@ A new module in the vertx-infinispan project that provides a lightweight / simpl
 - Continuous queries
 
 ## Vert.x 3.7
+
+### MQTT
+
+MQTT over websocket community contribution for server, try to get a client version as well.
 
 ### Cassandra mapping manager
 
