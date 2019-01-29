@@ -188,6 +188,10 @@ A new module in the vertx-infinispan project that provides a lightweight / simpl
 
 ## Vert.x 3.7
 
+### Core
+
+- deprecate `EventBus#send(..., Handler<AsyncResult<T>>)` for `EventBus#request(..., Handler<AsyncResult<T>>)`
+
 ### MQTT
 
 MQTT over websocket community contribution for server, try to get a client version as well.
