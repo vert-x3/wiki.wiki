@@ -118,6 +118,10 @@ Todo: determine where it should live.
 
 ### Vert.x Web
 
+### OSGI (4.0)
+
+OSGI is quite difficult to maintain and it is preferrable to not continue supporting it in v4.
+
 #### Split package resolution (4.0)
 
 The package `io.vertx.ext.web.templ` is split between `vertx-web` and every engine implementation.
