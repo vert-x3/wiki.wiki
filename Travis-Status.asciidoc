@@ -154,6 +154,7 @@
 |vertx-lang-groovy
 | image:https://travis-ci.org/vert-x3/vertx-lang-groovy.svg?branch=master["Build Status",link="https://travis-ci.org/vert-x3/vertx-lang-groovy"]
 | image:https://travis-ci.org/vert-x3/vertx-lang-groovy.svg?branch=3.6["Build Status",link="https://travis-ci.org/vert-x3/vertx-lang-groovy"]
+| image:https://travis-ci.org/vert-x3/vertx-lang-groovy.svg?branch=3.7["Build Status",link="https://travis-ci.org/vert-x3/vertx-lang-groovy"]
 |vertx-lang-kotlin
 | image:https://travis-ci.org/vert-x3/vertx-lang-kotlin.svg?branch=master["Build Status",link="https://travis-ci.org/vert-x3/vertx-lang-kotlin"]
 | image:https://travis-ci.org/vert-x3/vertx-lang-kotlin.svg?branch=3.6["Build Status",link="https://travis-ci.org/vert-x3/vertx-lang-kotlin"]
