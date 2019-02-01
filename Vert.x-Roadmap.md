@@ -30,23 +30,23 @@ Most Vert.x asynchronous methods can be migrated to this. There are a few edge c
 - `EventBus#send(String, Object)` and `EventBus#send(String, Object, Handler<AsyncResult<Message>>)` don't have the same semantic
 - `HttpClient` methods are `Handler` based and not `Handler<AsyncResult>` based
 
-Composing a resolved future should trampoline on the event loop instead of doing a direct execution, in order to provide a non racy model that people can reason about.
+Composing a resolved future should trampoline on the event loop instead of doing a direct execution, in order to provide a non-racy model that people can reason about.
 
 Polyglot is affected since the new programming model needs to be translated into other languages.
 
 - Java API languages shall be fine out of the box
-- Ruby, JS should have their model upgraded to a promise or keep the original wrapping ?
+- Ruby, JS should have their model upgraded to a promise or keep the original wrapping?
 - Code translation needs to be adapted as well
 
 ### JSON improvements 4.0
 
 #### Jackson
 
-- Currently Jackson exposed publicly
+- Currently, Jackson exposed publicly
   - Jackson data-binding is the culprit
   - Many CVEs
   - Bloated JPMS modules (java.desktop module)
-  - Works with native images ? (YES and NO)
+  - Works with native images? (YES and NO)
 - 2 potential solutions
   - Solution 1: make only Jackson data-binding classpath optional
   - Solution 2: make Jackson optional
@@ -55,12 +55,12 @@ Polyglot is affected since the new programming model needs to be translated into
 
 ##### Proposal
 
-- Encapsulate Jackson so the API are not exposed publicly
-  - Need replacement for TypeReference
+- Encapsulate Jackson so the API is not exposed publicly
+  - Need a replacement for TypeReference
 - Make data-binding optional to avoid CVEs
   - Define SPI for POJO mapping
-  - Handle data object out of the box ?
-  - Extra jar for data-binding ?
+  - Handle data object out of the box?
+  - Extra jar for data-binding?
 
 ##### Performance improvements
 
@@ -68,12 +68,12 @@ Drop unnecessary rewrapping  of map/list/byte[]/date on put/add that can consume
 
 #### JSON codec
 
-- Currently the event-bus service proxies are required to use the data object type for transferring custom types
-- Extend the notion of data object to map any possible type to JSON
+- Currently, the event-bus service proxies are required to use the data object type for transferring custom types
+- Extend the notion of Data Objects to map any possible type to JSON
 
 ### Tracing (4.0)
 
-It is sometimes necessary for third-party libraries to follow the flow of an asynchronous program. Traditionally such libraries rely on thread local storage to achieve it. Libraries falling this this category are most notably:
+It is sometimes necessary for third-party libraries to follow the flow of an asynchronous program. Traditionally such libraries rely on thread local storage to achieve it. Libraries falling in this category are most notably:
 
 - distributed tracing integration
 - thread local storage
@@ -98,11 +98,11 @@ An AMQP client that replaces the 3.x AMQP bridge
 
 #### Admin client (4.0)
 
-The current admin client uses the Scala based admin client, there is a new admin client written in Java. We aim to drop the Scala version and use the Java version instead using the asynchronous version. For the initial version, the same features should be supported, other features can be added later or contributed easily.
+The current admin client uses the Scala based admin client, there is a new admin client written in Java. We aim to drop the Scala version and use the Java version instead of using the asynchronous version. For the initial version, the same features should be supported, other features can be added later or contributed easily.
 
 #### Producer (4.0)
 
-The idiomatic way to send records is to use a `send` method. Currently the producer uses the `write` method inherited from `WriteStream`. A simple new `send` method that delegates to write will be added and the documentation will use it instead of write.
+The idiomatic way to send records is to use a `send` method. Currently, the producer uses the `write` method inherited from `WriteStream`. A simple new `send` method that delegates to write will be added and the documentation will use it instead of write.
 
 ### ES4X (4.0)
 
@@ -118,9 +118,9 @@ Todo: determine where it should live.
 
 ### Vert.x Web
 
-### OSGI (4.0)
+### OSGi (4.0)
 
-OSGI is quite difficult to maintain and it is preferrable to not continue supporting it in v4.
+OSGi is quite difficult to maintain and it is preferable to not continue supporting it in v4.
 
 #### Split package resolution (4.0)
 
@@ -139,7 +139,7 @@ todo
 
 #### Sub router improvements (4)
 
-Sub routers can be fixed using the same API. To achieve this the path evaluation is split in several steps
+Sub-routers can be fixed using the same API. To achieve this the path evaluation is split into several steps
 
 e.g for `/a/b/c/d`
 
@@ -148,7 +148,7 @@ e.g for `/a/b/c/d`
 
 #### Handler merge (4.0)
 
-Some handlers are fine grained and are anyway always used togethers
+Some handlers are fine-grained and are anyway always used together
 
 - Session + UserSession
 - OAuth2/OIDC + JWT
@@ -198,7 +198,7 @@ A new module in the vertx-infinispan project that provides a lightweight / simpl
 
 ### MQTT
 
-MQTT over websocket community contribution for server, try to get a client version as well.
+MQTT over WebSocket community contribution for the server, try to get a client version as well.
 
 ### Cassandra mapping manager
 
@@ -206,10 +206,9 @@ Todo (Thomas).
 
 ### Detyped redis Client 
 
-The 3.x client provides a type API modelled after Redis commands, this makes a strong coupling between the client API and the Redis version.
+The 3.x client provides a type-API modeled after Redis commands, this makes a strong coupling between the client API and the Redis version.
 
-An detyped version of the client will provide a more generic framework for interacting with Redis and the client version will be independant of the
-Redis server version.
+An _untyped_ version of the client will provide a more generic framework for interacting with Redis and the client version will be independent of the Redis server version.
 
 ```java
 Redis redis = Redis.create(vertx);
@@ -222,10 +221,10 @@ redis.open(SocketAddress.inetSocketAddress(6379, "localhost"), open -> {
 });
 ```
 
-The detyped API will also provide better `Buffer` support to minimize conversions.
+The _untyped_ API will also provide better `Buffer` support to minimize conversions.
 
 ### Stream pipe API
 
-The API in Vert.x v3 for transferring stream with back-pressure is the pump API. This API has several limitations (it does not handle stream termination or error, it requires extra book keeping when piping to an asynchronous stream) and remains quite low level.
+The API in Vert.x v3 for transferring stream with back-pressure is the pump API. This API has several limitations (it does not handle stream termination or error, it requires extra bookkeeping when piping to an asynchronous stream) and remains low level.
 
 See this [RFC](https://github.com/vert-x3/wiki/wiki/RFC:-Stream-pipe-API) for the details.
