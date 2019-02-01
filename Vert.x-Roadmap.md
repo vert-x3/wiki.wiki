@@ -3,7 +3,7 @@ This document present the Vert.x projects global roadmap for the next releases.
 * [4.0](#vertx-40)
 * [3.7](#vertx-37)
 
-## Vert.x 4
+## Vert.x 4.0
 
 - Vert.x 4 modernizes a few important aspects of Vert.x 3 and breaking changes can be expected
 - Breaking changes should be kept minimal and used when it is necessary
@@ -83,9 +83,34 @@ Vert.x shall provide support for tracing of its asynchronous flows to enable the
 
 See this [RFC](https://github.com/vert-x3/wiki/wiki/RFC:-context-tracing) for the details.
 
+### Local version of shared data structures (4.0)
+
+When Vert.x is clustered, AsyncMap, Lock and Counter are always distributed.
+
+Sometimes you just need a local AsyncMap, Lock or Counter and you don’t want to pay the price (latency) of clustering.
+
 ### Clustering (4.0)
 
-See [RFC](https://github.com/vert-x3/wiki/wiki/RFC:-clustering-SPI-revisited)
+Revisit clustering to address some limitations.
+
+The goals for this effort are as follows:
+
+- enable smart routing of messages
+- clearly separate concerns (delivery, routing, storage) to get a moderate level of complexity
+- avoid code duplication across clustering SPI implementations
+- lower the bar for clustering SPI implementation
+- cohesive configuration
+
+See [RFC: clustering SPI revisited](https://github.com/vert-x3/wiki/wiki/RFC:-clustering-SPI-revisited)
+
+### Infinispan cluster manager improvements (4)
+
+Provide an alternative cluster manager implementation as a client of a separate data grid:
+
+- JGroups for discovery/membership
+- Infinispan client for data storage
+
+This should improve startup time (no rebalancing) and memory footprint (no data stored on the node) by a great margin.
 
 ### AMQP Client (4.0)
 
@@ -153,8 +178,6 @@ Some handlers are fine-grained and are anyway always used together
 - Session + UserSession
 - OAuth2/OIDC + JWT
 
-#### GraphQL support (4)
-
 ### gRPC (4.0)
 
 Goals: simplify the integration of gRPC in Vert.x, we don't want to use the same version of Netty than `grpc-netty` uses.
@@ -200,11 +223,41 @@ A new module in the vertx-infinispan project that provides a lightweight / simpl
 
 MQTT over WebSocket community contribution for the server, try to get a client version as well.
 
-### Cassandra mapping manager
+### Cassandra Client
 
-Todo (Thomas).
+#### Redesign client lifecyle
 
-### Detyped redis Client 
+As of 3.6, Cassandra clients can be shared or non shared.
+Before querying, the user must invoke `connect`.
+There is no method for the user to _close_ a client, it can only be _disconnected_.
+
+This lifecycle design is not aligned with the rest of Vert.x stack and does not fit well the typical Vert.x application model (with different verticles, possibly multiple instances).
+
+Most Vert.x data clients work as follows:
+
+- client connects automatically on first request
+- client disconnects automatically when calling `close` (immediately if non shared or later if other shared clients are still running)
+- `close` method is idempotent (user may invoke it any time in verticle code and yet undeploying the verticle later will not eagerly disconnect another shared client still running)
+
+#### Mapping manager
+
+Provide a vertxy version of the Datastax driver mapping manager (row/object mapper).
+
+#### Collector API
+
+Provide a method on `ResultSet` which allows to consume with a Java collector (cf. the Reactive Pg driver).
+
+### Vert.x Web
+
+#### GraphQL support
+
+Based on the [graphql-java](https://github.com/graphql-java/graphql-java) library, a GraphQL handler for:
+
+- GET and POST requests
+- request batching (POST-only)
+- websocket transport (compatible with [apollo-link-ws](https://www.apollographql.com/docs/link/links/ws.html))
+
+### Detyped Redis client 
 
 The 3.x client provides a type-API modeled after Redis commands, this makes a strong coupling between the client API and the Redis version.
 
