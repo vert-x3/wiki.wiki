@@ -1,7 +1,7 @@
 This document present the Vert.x projects global roadmap for the next releases.
 
-* <<vertx-40>>
-* <<vertx-37>>
+* <<vertx-40,4.0>>
+* <<vertx-37,3.7>>
 
 Disclaimer: this road-map is not written in stone and might evolve over time. It reflects the actual commitments that the community is able to sustain and does not exclude additional contributions.
 
