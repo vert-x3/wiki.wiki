@@ -1,7 +1,7 @@
 This document present the Vert.x projects global roadmap for the next releases.
 
-* [4.0](#vertx-40)
-* [3.7](#vertx-37)
+* link:vertx-40[4.0]
+* link:vertx-37[3.7]
 
 Disclaimer: this road-map is not written in stone and might evolve over time. It reflects the actual commitments that the community is able to sustain and does not exclude additional contributions.
 
@@ -79,11 +79,11 @@ It is sometimes necessary for third-party libraries to follow the flow of an asy
 
 - distributed tracing integration
 - thread local storage
-- [MDC logging](https://logback.qos.ch/manual/mdc.html)
+- https://logback.qos.ch/manual/mdc.html[MDC logging]
 
 Vert.x shall provide support for tracing of its asynchronous flows to enable these use cases.
 
-See this [RFC](https://github.com/vert-x3/wiki/wiki/RFC:-context-tracing) for the details.
+See this https://github.com/vert-x3/wiki/wiki/RFC:-context-tracing[RFC] for the details.
 
 ### Local version of shared data structures (4.0)
 
@@ -103,7 +103,7 @@ The goals for this effort are as follows:
 - lower the bar for clustering SPI implementation
 - cohesive configuration
 
-See [RFC: clustering SPI revisited](https://github.com/vert-x3/wiki/wiki/RFC:-clustering-SPI-revisited)
+See https://github.com/vert-x3/wiki/wiki/RFC:-clustering-SPI-revisited[RFC: clustering SPI revisited]
 
 ### Infinispan cluster manager improvements (4)
 
@@ -253,11 +253,11 @@ Provide a method on `ResultSet` which allows to consume with a Java collector (c
 
 #### GraphQL support
 
-Based on the [graphql-java](https://github.com/graphql-java/graphql-java) library, a GraphQL handler for:
+Based on the https://github.com/graphql-java/graphql-java[graphql-java] library, a GraphQL handler for:
 
 - GET and POST requests
 - request batching (POST-only)
-- websocket transport (compatible with [apollo-link-ws](https://www.apollographql.com/docs/link/links/ws.html))
+- websocket transport (compatible with https://www.apollographql.com/docs/link/links/ws.html[apollo-link-ws])
 
 ### Detyped Redis client 
 
@@ -282,4 +282,4 @@ The _untyped_ API will also provide better `Buffer` support to minimize conversi
 
 The API in Vert.x v3 for transferring stream with back-pressure is the pump API. This API has several limitations (it does not handle stream termination or error, it requires extra bookkeeping when piping to an asynchronous stream) and remains low level.
 
-See this [RFC](https://github.com/vert-x3/wiki/wiki/RFC:-Stream-pipe-API) for the details.
+See this https://github.com/vert-x3/wiki/wiki/RFC:-Stream-pipe-API[RFC] for the details.
