@@ -3,6 +3,8 @@ This document present the Vert.x projects global roadmap for the next releases.
 * [4.0](#vertx-40)
 * [3.7](#vertx-37)
 
+Disclaimer: this road-map is not written in stone and might evolve over time. It reflects the actual commitments that the community is able to sustain and does not exclude additional contributions.
+
 ## Vert.x 4
 
 - Vert.x 4 modernizes a few important aspects of Vert.x 3 and breaking changes can be expected
