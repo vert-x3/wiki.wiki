@@ -71,7 +71,7 @@ Drop unnecessary rewrapping  of map/list/byte[]/date on put/add that can consume
 #### JSON codec
 
 - Currently, the event-bus service proxies are required to use the data object type for transferring custom types
-- Extend the notion of Data Objects to map any possible type to JSON
+- Extend the notion of Data Objects to map any possible type to JSON https://github.com/vert-x3/vertx-codegen/issues/235[#vertx-codegen/235]
 
 ### Tracing (4.0)
 
