@@ -215,6 +215,10 @@ A new module in the vertx-infinispan project that provides a lightweight / simpl
 - Client listeners
 - Continuous queries
 
+### Consul Client
+
+The new client API, which will be much closer to the original golang interface provided by Hashicorp. The current API will be marked as deprecated and deleted in the future.
+
 ## Vert.x 3.7
 
 ### Core
