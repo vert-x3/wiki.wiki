@@ -54,6 +54,8 @@ Polyglot is affected since the new programming model needs to be translated into
   - Solution 2: make Jackson optional
     - Need solution for data-binding (jsoniter)
     - Need solution for json streaming (actson?)
+- Investigations
+  - Investigate the use of https://github.com/FasterXML/jackson-jr as a lighter alternative to full jackson
 
 ##### Proposal
 
