@@ -52,7 +52,7 @@ In the above Cassandra example, when the context is bound to the lifecycle of an
 
 ### Proposed changes
 
-1. allow to shallow clone and attach data to `io.vertx.core.Context`, this creates a new context which shares the same state than its creating context (same event-loop, same attribute map, same concurrency, etc...).
+1. allow to shallow duplicate and attach local data to a `io.vertx.core.Context`, this creates a new context which shares the same state than its creating context (same event-loop, same attribute map, same concurrency, etc...).
 
 2. add a _local_ map storage on the context, that is used to store state to distinguish contexts (i.e it can store a span id, etc...)
 
@@ -63,7 +63,7 @@ In the above Cassandra example, when the context is bound to the lifecycle of an
 - per TCP socket
 - etc...
 
-4. Examine the client so that they capture contexts correctly (as they already should)
+4. Examine clients so that they capture contexts correctly (as they already should)
 
 Some clients will capture a context for their life time (i.e an HTTP client connectin) and it will be reused to service concurrent requests (connection pooling or HTTP/2), in this situation individual usage of the connection will clone the implicit context (i.e HTTP client connection's context) with the contextual data.
 
@@ -100,6 +100,8 @@ Event-bus has various interactions between a producer and a consumer.
   - producer side: `receiveResponse`
 - request-reply-reply: modelled as request-reply + send
 - etc...
+
+Such interactions should be mapped to RPC style and not messaging (as it could be in tracer), mainly because otherwise it would be re-entrant and confusing, e.g an HTTP server request performs a request-reply, the reply would start a new trace and it's already in a trace.
 
 Caveat: the consumer `sendResponse` has no body and is always done upon message delivery since there is no guarantee that the actual message handler will provide a response.
 
