@@ -227,7 +227,7 @@ The new client API, which will be much closer to the original golang interface p
 
 MQTT over WebSocket community contribution for the server, try to get a client version as well.
 
-### Kafka client
+### Kafka Client
 
 #### Admin client
 
