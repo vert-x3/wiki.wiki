@@ -42,14 +42,16 @@ branches:
 cache:
   directories:
     - $HOME/.m2 <1>
+before_cache:
+  - rm -rf $HOME/.m2/repository/io/vertx/ <2>
 jobs:
   include:
     - stage: test
       name: "OracleJDK 8"
       jdk: oraclejdk8
-      install: true <2>
+      install: true <3>
       script: mvn -q clean verify -B
-    - if: type != pull_request <3>
+    - if: type != pull_request <4>
       name: "OpenJDK 11"
       jdk: openjdk11
       install: true
@@ -63,14 +65,15 @@ jobs:
 notifications:
   email:
     recipients:
-      - secure: <ENCRYPTED EMAIL RECIPIENT> <4>
+      - secure: <ENCRYPTED EMAIL RECIPIENT> <5>
     on_success: always
     on_failure: always
 ----
 <1> maven dependencies are cached and shared between jobs with same `os`, `distribution` and `jdk`
-<2> avoid unnecessary `mvn install` run
-<3> we don't build pull requests with OpenJDK11 to minimise the Travis load
-<4> notifications use an encrypted variable, so forks won't notify the list, see <<notifications,notifications>> section
+<2> avoid caching `io.vertx` dependencies
+<3> avoid unnecessary `mvn install` run
+<4> we don't build pull requests with OpenJDK11 to minimise the Travis load
+<5> notifications use an encrypted variable, so forks won't notify the list, see <<notifications,notifications>> section
 
 .+++.travis.maven.settings.xml+++
 [source,xml]
