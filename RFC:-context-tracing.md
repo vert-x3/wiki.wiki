@@ -128,6 +128,14 @@ asyncCall(result -> current.runOnContext(callback.handle(result)));
 
 2...
 
+### Status
+
+- currently a first milestone has been merged in vertx-core
+- TODO
+   - EventBus test publish
+   - EventBus on send, the trace might not be determined on timeout because the timeout can happen before the subs is resolved (specially with clustered)
+   - dispatch currently assumes the thread to be on the event loop which is fine and we should not dispatch at other moments or use run on context ???
+
 ### Notes
 
 - Armeria's tracing support described in this [page](https://cwiki.apache.org/confluence/display/ZIPKIN/2018-08-06+Zipkin+and+Armeria+at+LINE+Fukuoka) looks similar to this proposal
