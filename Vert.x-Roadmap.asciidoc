@@ -186,6 +186,22 @@ Actions:
 - Drop custom reactive-grpc compiler
 - Use shaded grpc-netty version
 
+### Groovy
+
+#### Code generation pruning
+
+In Vert.x 3.x, the Groovy generation has become more lightweight based on extension methods. Therefore Vert.x for Groovy currently uses Vert.x APIs directly. In Vert.x 4 we remove any code generation in favour of using instead Groovy operators to achieve the same
+
+```
+def server = vertx.createHttpServer(["port":80])
+server = vertx.createhttpServer(["port":80] data HttpServerOptions)
+def json = ["port":80] as JsonObject
+```
+
+#### Groovy verticle class pruning
+
+In Vert.x 3.x, the `GroovyVerticle` class for base verticles has been deprecated in favour of `io.vertx.core.AbstractVerticle`. `GroovyVerticle` is removed in 4.0.
+
 ### Removals (4.0)
 
 List of project dropped after 3.x
