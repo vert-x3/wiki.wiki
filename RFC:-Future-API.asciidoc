@@ -1,0 +1,18 @@
+== Future API
+
+=== Intro
+
+todo.
+
+=== Codegen
+
+```
+void m(Handler<AsyncResult<String>> handler);
+Future<String> m();
+```
+
+```
+@Fluent
+Owner m(Handler<AsyncResult<String>> handler);
+Future<String> m();
+```

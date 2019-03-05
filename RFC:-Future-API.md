@@ -1,5 +1,0 @@
-## Future API
-
-### Intro
-
-todo.
