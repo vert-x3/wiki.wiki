@@ -132,7 +132,9 @@ asyncCall(result -> current.runOnContext(callback.handle(result)));
 
 - currently a first milestone has been merged in vertx-core
 - TODO
-   - EventBus test publish
+   - Model as producer/consumer
+      - one way send/receive
+      - publish/receive
    - EventBus on send, the trace might not be determined on timeout because the timeout can happen before the subs is resolved (specially with clustered)
    - dispatch currently assumes the thread to be on the event loop which is fine and we should not dispatch at other moments or use run on context ???
 
