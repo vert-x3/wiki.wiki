@@ -1,18 +1,64 @@
 == Future API
 
-=== Intro
+Migrate Vert.x to expose a future like API compatible with Java `CompletionStage<T>` type.
 
-todo.
-
-=== Codegen
+The API will expose dual future/callback style.
 
 ```
-void m(Handler<AsyncResult<String>> handler);
-Future<String> m();
+class MyApi {
+  // The same method exposed with both styles
+  CompletionStage<T> doSomething();
+  void doSomething(Handler<AsyncResult<T>>);
+}
 ```
 
-```
-@Fluent
-Owner m(Handler<AsyncResult<String>> handler);
-Future<String> m();
-```
+
+=== Open questions
+
+==== Asynchronous type
+
+===== Proposal 1
+
+Use the existing Vert.x `Future<T>` and make it extends `CompletionStage<T>`
+
+[cols="^,<"]
+|===
+|-|can be completed manually
+|-|extends `Handler<AsyncResult<T>>`
+|-|the `Future#handle` method overload the `CompletionStage#handle` methods and don't have the same semantic at all
+|===
+
+===== Proposal 2
+
+Define a new Vert.x type that extends `CompletionStage<T>`, make Vert.x `Future<T>` extend this type too.
+
+[cols="^,<"]
+|===
+|+|Expose the useful subset of `Future<T>`
+|+|read only
+|+|won't extend `Handler<AsyncResult<T>>`
+|-|harder to find an appropriate name
+|-|the `Future#handle` method overload the `CompletionStage#handle` methods and don't have the same semantic at all
+|===
+
+===== Proposal 3
+
+Use plain `CompletionStage<T>`.
+
+==== Duality
+
+Choice between
+
+1. enforce always dual methods (i.e callback without future fails and conversely)
+2. callback enforce future but not conversely
+3. any style is allowed
+
+==== Polyglot aspect
+
+There are concerns for non-java interroperable languages (JavaScript and Ruby mainly)
+
+* what should be exposed ?
+** retain only the callback version
+** expose the API and rely on codegen to do so
+* code translation
+** docs will likely use the future version and that won't always be translatable
