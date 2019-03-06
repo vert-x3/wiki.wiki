@@ -74,7 +74,7 @@ Only the JavaScript case is handled as Ruby is mostly the same.
 |
 [source,java]
 ----
-CompletionStage<String> result = getSomeString();
+CompletionStage<String> result = m();
 // Handle the success case with the result
 result.thenAccept(result -> {
     // It worked but I won't know if it fails
@@ -83,7 +83,7 @@ result.thenAccept(result -> {
 |
 [source,javascript]
 ----
-getSomeString((result, result_err) -> {
+m((result, result_err) -> {
     if (result_err == null) {
        // It worked but I won't know if it fails
     }
@@ -92,7 +92,7 @@ getSomeString((result, result_err) -> {
 |
 [source,java]
 ----
-CompletionStage<String> result = getSomeString();
+CompletionStage<String> result = m();
 // Handle the success case without interest in the result
 result.thenRun(result -> {
     // It worked and I don' care of the result
@@ -101,7 +101,7 @@ result.thenRun(result -> {
 |
 [source,javascript]
 ----
-getSomeString((res, err) -> {
+m((res, err) -> {
     if (err == null) {
       // It worked and I don' care of the result
     }
@@ -110,7 +110,7 @@ getSomeString((res, err) -> {
 |
 [source,java]
 ----
-CompletionStage<String> result = getSomeString();
+CompletionStage<String> result = m();
 // Handle both cases
 result.whenComplete((result, err) -> {
   if (err != null) {
@@ -122,7 +122,7 @@ result.whenComplete((result, err) -> {
 |
 [source,javascript]
 ----
-getSomeString((result, err) -> {
+m((result, err) -> {
     if (err == null) {
       // It worked
     } else {
