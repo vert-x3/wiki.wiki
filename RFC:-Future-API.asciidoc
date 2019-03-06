@@ -75,7 +75,17 @@ Only the JavaScript case is handled as Ruby is mostly the same.
 [source,java]
 ----
 CompletionStage<String> result = m();
-// Handle the success case with the result
+----
+|
+[source,javascript]
+----
+m((result, result_err) -> {
+})
+----
+|
+[source,java]
+----
+CompletionStage<String> result = m();
 result.thenAccept(result -> {
     // Handle result
 });
@@ -93,7 +103,6 @@ m((result, result_err) -> {
 [source,java]
 ----
 CompletionStage<String> result = m();
-// Handle the success case without interest in the result
 result.thenRun(result -> {
     // On success
 });
@@ -111,7 +120,6 @@ m((res, err) -> {
 [source,java]
 ----
 CompletionStage<String> result = m();
-// Handle both cases
 result.whenComplete((result, err) -> {
   if (err != null) {
     // Handle result
@@ -128,6 +136,29 @@ m((result, err) -> {
       // Handle result
     } else {
       // Handle failure
+    }
+})
+----
+|
+[source,java]
+----
+CompletionStage<String> result = m();
+result.thenAccept(result -> {
+    // Handle result 1
+});
+result.thenAccept(result -> {
+    // Handle result 2
+});
+----
+|
+[source,javascript]
+----
+m((result, result_err) -> {
+    if (result_err == null) {
+       // Handle result 1
+    }
+    if (result_err == null) {
+       // Handle result 2
     }
 })
 ----
