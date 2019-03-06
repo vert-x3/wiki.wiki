@@ -57,8 +57,82 @@ Choice between
 
 There are concerns for non-java interroperable languages (JavaScript and Ruby mainly)
 
-* what should be exposed ?
-** retain only the callback version
-** expose the API and rely on codegen to do so
-* code translation
-** docs will likely use the future version and that won't always be translatable
+* which API should be exposed
+** only expose callback like before
+** expose a specific type
+** expose the vertx type assuming the type is `@Vertxgen`
+* how code translation operates
+
+===== Code translation
+
+Case 1:
+
+.Java
+[source,java]
+----
+CompletionStage<String> result = getSomeString();
+// Handle the success case with the result
+result.thenAccept(result -> {
+    // It worked but I won't know if it fails
+});
+----
+
+.JavaScript
+[source,javascript]
+----
+getSomeString((result, result_err) -> {
+    if (result_err == null) {
+       // It worked but I won't know if it fails
+    }
+})
+----
+
+Case 2:
+
+.Java
+[source,java]
+----
+CompletionStage<String> result = getSomeString();
+// Handle the success case without interest in the result
+result.thenRun(result -> {
+    // It worked and I don' care of the result
+});
+----
+
+.JavaScript
+[source,javascript]
+----
+getSomeString((res, err) -> {
+    if (err == null) {
+      // It worked and I don' care of the result
+    }
+})
+----
+
+Case 3:
+
+.Java
+[source,java]
+----
+CompletionStage<String> result = getSomeString();
+// Handle both cases
+result.whenComplete((result, err) -> {
+  if (err != null) {
+    // It worked
+  } else {
+    // It failed
+  }
+});
+----
+
+.JavaScript
+[source,javascript]
+----
+getSomeString((result, err) -> {
+    if (err == null) {
+      // It worked
+    } else {
+      // It failed
+    }
+})
+----
