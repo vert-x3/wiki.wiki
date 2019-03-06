@@ -65,9 +65,13 @@ There are concerns for non-java interroperable languages (JavaScript and Ruby ma
 
 ===== Code translation
 
-Case 1:
+Only the JavaScript case is handled as Ruby is mostly the same.
 
-.Java
+[cols="2a,2a",options=header]
+|===
+|Java
+|JavaScript
+|
 [source,java]
 ----
 CompletionStage<String> result = getSomeString();
@@ -76,8 +80,7 @@ result.thenAccept(result -> {
     // It worked but I won't know if it fails
 });
 ----
-
-.JavaScript
+|
 [source,javascript]
 ----
 getSomeString((result, result_err) -> {
@@ -86,10 +89,7 @@ getSomeString((result, result_err) -> {
     }
 })
 ----
-
-Case 2:
-
-.Java
+|
 [source,java]
 ----
 CompletionStage<String> result = getSomeString();
@@ -98,8 +98,7 @@ result.thenRun(result -> {
     // It worked and I don' care of the result
 });
 ----
-
-.JavaScript
+|
 [source,javascript]
 ----
 getSomeString((res, err) -> {
@@ -108,10 +107,7 @@ getSomeString((res, err) -> {
     }
 })
 ----
-
-Case 3:
-
-.Java
+|
 [source,java]
 ----
 CompletionStage<String> result = getSomeString();
@@ -122,10 +118,8 @@ result.whenComplete((result, err) -> {
   } else {
     // It failed
   }
-});
-----
-
-.JavaScript
+});----
+|
 [source,javascript]
 ----
 getSomeString((result, err) -> {
@@ -134,5 +128,5 @@ getSomeString((result, err) -> {
     } else {
       // It failed
     }
-})
-----
+})----
+|===
