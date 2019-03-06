@@ -77,7 +77,7 @@ Only the JavaScript case is handled as Ruby is mostly the same.
 CompletionStage<String> result = m();
 // Handle the success case with the result
 result.thenAccept(result -> {
-    // It worked but I won't know if it fails
+    // Handle result
 });
 ----
 |
@@ -85,7 +85,7 @@ result.thenAccept(result -> {
 ----
 m((result, result_err) -> {
     if (result_err == null) {
-       // It worked but I won't know if it fails
+       // Handle result
     }
 })
 ----
@@ -95,7 +95,7 @@ m((result, result_err) -> {
 CompletionStage<String> result = m();
 // Handle the success case without interest in the result
 result.thenRun(result -> {
-    // It worked and I don' care of the result
+    // On success
 });
 ----
 |
@@ -103,7 +103,7 @@ result.thenRun(result -> {
 ----
 m((res, err) -> {
     if (err == null) {
-      // It worked and I don' care of the result
+      // On success
     }
 })
 ----
@@ -114,9 +114,9 @@ CompletionStage<String> result = m();
 // Handle both cases
 result.whenComplete((result, err) -> {
   if (err != null) {
-    // It worked
+    // Handle result
   } else {
-    // It failed
+    // Handle failure
   }
 });----
 |
@@ -124,9 +124,9 @@ result.whenComplete((result, err) -> {
 ----
 m((result, err) -> {
     if (err == null) {
-      // It worked
+      // Handle result
     } else {
-      // It failed
+      // Handle failure
     }
 })----
 |===
