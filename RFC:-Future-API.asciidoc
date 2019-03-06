@@ -118,7 +118,8 @@ result.whenComplete((result, err) -> {
   } else {
     // Handle failure
   }
-});----
+});
+----
 |
 [source,javascript]
 ----
@@ -128,5 +129,6 @@ m((result, err) -> {
     } else {
       // Handle failure
     }
-})----
+})
+----
 |===
