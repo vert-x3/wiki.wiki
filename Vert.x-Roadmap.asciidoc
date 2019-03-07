@@ -20,25 +20,7 @@ NOTE: This road-map is not set in stone and might evolve over time. This documen
 
 The asynchronous programming model will evolve to support `CompletionStage` in addition of the callback approach. It is a fundamental change for users and thus the callback model will remain (in addition a portion of our users are fine with callbacks according to a survey).
 
-Asynchronous methods are overloaded with a `CompletionStage` variant:
-
-```java
-Future<T> asyncMethod(String s);
-void asyncMethod(String s, Handler<AsyncResult<T>>);
-```
-
-Most Vert.x asynchronous methods can be migrated to this. There are a few edge cases to care about:
-
-- `EventBus#send(String, Object)` and `EventBus#send(String, Object, Handler<AsyncResult<Message>>)` don't have the same semantic
-- `HttpClient` methods are `Handler` based and not `Handler<AsyncResult>` based
-
-Composing a resolved future should trampoline on the event loop instead of doing a direct execution, in order to provide a non-racy model that people can reason about.
-
-Polyglot is affected since the new programming model needs to be translated into other languages.
-
-- Java API languages shall be fine out of the box
-- Ruby, JS should have their model upgraded to a promise or keep the original wrapping?
-- Code translation needs to be adapted as well
+See this https://github.com/vert-x3/wiki/wiki/RFC:-context-tracing[RFC] for the details.
 
 ### JSON improvements 4.0
 
