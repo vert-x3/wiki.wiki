@@ -141,11 +141,11 @@ The idiomatic way to send records is to use a `send` method. Currently, the prod
 
 Todo: determine where it should live.
 
-### Vert.x Web
-
 ### OSGi (4.0)
 
 OSGi is quite difficult to maintain and it is preferable to not continue supporting it in v4.
+
+### Vert.x Web
 
 #### Split package resolution (4.0)
 
