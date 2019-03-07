@@ -12,6 +12,13 @@ class MyApi {
 }
 ```
 
+Composing a resolved future should trampoline on the event loop instead of doing a direct execution, in order to provide a non-racy model that people can reason about.
+
+Polyglot is affected since the new programming model needs to be translated into other languages.
+
+- Java API languages shall be fine out of the box
+- Ruby, JS should have their model upgraded to a promise or keep the original wrapping?
+- Code translation needs to be adapted as well
 
 === Open questions
 
@@ -61,6 +68,10 @@ Choice between
 1. enforce always dual methods (i.e callback without future fails and conversely)
 2. callback enforce future but not conversely
 3. any style is allowed
+
+==== Known existing API issues
+
+- `EventBus#send(String, Object)` and `EventBus#send(String, Object, Handler<AsyncResult<Message>>)` don't have the same semantic
 
 ==== Polyglot aspect
 
