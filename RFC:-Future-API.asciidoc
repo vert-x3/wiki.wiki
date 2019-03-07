@@ -17,33 +17,42 @@ class MyApi {
 
 ==== Asynchronous type
 
+Currently there is no firm settling on which asynchronous future type used by Vert.x 4. This provides a (non closed) list of proposal with pros/cons.
+
 ===== Proposal 1
 
-Use the existing Vert.x `Future<T>` and make it extends `CompletionStage<T>`
+Re-use the existing Vert.x `Future<T>` and make it extends `CompletionStage<T>`
 
 [cols="^,<"]
 |===
-|-|can be completed manually
-|-|extends `Handler<AsyncResult<T>>`
+|-|can be completed manually with `Future#complete` and `Future#fail`
+|-|extends `Handler<AsyncResult<T>>` and expose the `Handler#handle` method
 |-|the `Future#handle` method overload the `CompletionStage#handle` methods and don't have the same semantic at all
 |===
 
 ===== Proposal 2
 
-Define a new Vert.x type that extends `CompletionStage<T>`, make Vert.x `Future<T>` extend this type too.
+Define a new Vert.x type that extends `CompletionStage<T>`, make Vert.x `Future<T>` extend this type as well.
 
 [cols="^,<"]
 |===
-|+|Expose the useful subset of `Future<T>`
+|+|Expose a useful subset of `Future<T>`
 |+|read only
 |+|won't extend `Handler<AsyncResult<T>>`
-|-|harder to find an appropriate name
-|-|the `Future#handle` method overload the `CompletionStage#handle` methods and don't have the same semantic at all
+|-|find an appropriate name
 |===
 
 ===== Proposal 3
 
 Use plain `CompletionStage<T>`.
+
+[cols="^,<"]
+|===
+|+|
+|+|read only
+|+|won't extend `Handler<AsyncResult<T>>`
+|-|find an appropriate name
+|===
 
 ==== Duality
 
