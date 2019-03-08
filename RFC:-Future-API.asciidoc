@@ -58,7 +58,7 @@ Use plain `CompletionStage<T>`.
 |+|
 |+|read only
 |+|won't extend `Handler<AsyncResult<T>>`
-|-|find an appropriate name
+|-|API might be insufficient ?
 |===
 
 ==== Duality
