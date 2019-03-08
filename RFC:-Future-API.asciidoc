@@ -55,7 +55,6 @@ Use plain `CompletionStage<T>`.
 
 [cols="^,<"]
 |===
-|+|
 |+|read only
 |+|won't extend `Handler<AsyncResult<T>>`
 |-|API might be insufficient ?
