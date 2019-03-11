@@ -66,13 +66,13 @@ Use plain `CompletionStage<T>`.
 
 Fix `Future` in 4.0 + proposal 1.
 
-- 3.7
-  - deprecate write methods in `Future`
-  - introduce a `Promise` that extends `Future` and overrides the write methods of `Future` making them not deprecated (`@Deprecated` is not annotated with `@Inherited`)
-  - overload the `Verticle` `start`/`stop` methods with the `Promise` type
-- 4.0
-  - remove `Future` write methods
-  - remove `Verticle` `start` / `stop`
+* 3.7
+** deprecate write methods in `Future`
+** introduce a `Promise` that extends `Future` and overrides the write methods of `Future` making them not deprecated (`@Deprecated` is not annotated with `@Inherited`)
+** overload the `Verticle` `start`/`stop` methods with the `Promise` type
+* 4.0
+** remove `Future` write methods
+** remove `Verticle` `start` / `stop`
 
 [cols="^,<"]
 |===
