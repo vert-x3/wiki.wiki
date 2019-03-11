@@ -28,6 +28,7 @@
 
 == RFCs ==
 
+* [[RFC:-Future-API|Future and CompletionStage APIs]]
 * [[RFC:-clustering-SPI-revisited|Clustering SPI revisited]]
 * [[RFC:-codegen-any-Java-type-support|Supporting any Java type in codegen]]
 * [[RFC:-context-tracing|Context tracing]]
