@@ -49,6 +49,8 @@ Define a new Vert.x type that extends `CompletionStage<T>`, make Vert.x `Future<
 |-|find an appropriate name
 |===
 
+_Naming suggestions: `Deferred`?_ 
+
 ===== Proposal 3
 
 Use plain `CompletionStage<T>`.
