@@ -44,9 +44,32 @@ See this https://github.com/vert-x3/wiki/wiki/RFC:-Future-API[RFC] for the detai
 - Encapsulate Jackson so the API is not exposed publicly
   - Need a replacement for TypeReference
 - Make data-binding optional to avoid CVEs
-  - Define SPI for POJO mapping
+  - Define SPI for POJO mapping ?
   - Handle data object out of the box?
   - Extra jar for data-binding?
+
+#### Client JSON mapping
+
+Client that read/write tabular like data or read/write JSON should provide consistent API for mapping to POJO
+
+e.g in Web client:
+
+```
+client
+  .get(8080, "myserver.mycompany.com", "/some-uri")
+  .as(BodyCodec.jsonObject(User::new))
+  .send(ar -> {
+    if (ar.succeeded()) {
+      HttpResponse<JsonObject> response = ar.result();
+
+      JsonObject body = response.body();
+
+      System.out.println("Received response with status code" + response.statusCode() + " with body " + body);
+    } else {
+      System.out.println("Something went wrong " + ar.cause().getMessage());
+    }
+  });
+```
 
 ##### Performance improvements
 
