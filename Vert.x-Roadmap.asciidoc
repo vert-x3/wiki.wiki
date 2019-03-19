@@ -92,12 +92,6 @@ Vert.x shall provide support for tracing of its asynchronous flows to enable the
 
 See this https://github.com/vert-x3/wiki/wiki/RFC:-context-tracing[RFC] for the details.
 
-### Local version of shared data structures (4.0)
-
-When Vert.x is clustered, AsyncMap, Lock and Counter are always distributed.
-
-Sometimes you just need a local AsyncMap, Lock or Counter and you don’t want to pay the price (latency) of clustering.
-
 ### Clustering (4.0)
 
 Revisit clustering to address some limitations.
@@ -243,6 +237,12 @@ The new client API, which will be much closer to the original golang interface p
 ### Core
 
 - deprecate `EventBus#send(..., Handler<AsyncResult<T>>)` for `EventBus#request(..., Handler<AsyncResult<T>>)`
+
+### Local version of shared data structures
+
+When Vert.x is clustered, AsyncMap, Lock and Counter are always distributed.
+
+Sometimes you just need a local AsyncMap, Lock or Counter and you don’t want to pay the price (latency) of clustering.
 
 ### MQTT
 
