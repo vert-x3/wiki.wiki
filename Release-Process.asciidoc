@@ -274,8 +274,8 @@ Update vert.x version in:
 
 * https://github.com/vert-x3/vertx-starter
 
-1. Change supported versions in `master`
-2. https://github.com/vert-x3/vertx-starter#releasing[Release] the starter or cherry-pick the version changes to the `prod` branch
+1. Change supported versions and verify stack definitions in `master`
+2. https://github.com/vert-x3/vertx-starter#releasing[Release] the starter or cherry-pick the changes to the `prod` branch
 
 # Eclipse Che stack
 
