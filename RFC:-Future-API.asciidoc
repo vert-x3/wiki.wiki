@@ -20,6 +20,64 @@ Polyglot is affected since the new programming model needs to be translated into
 - Ruby, JS should have their model upgraded to a promise or keep the original wrapping?
 - Code translation needs to be adapted as well
 
+=== Current status
+
+The `io.vertx.core.Future` type is used as asynchronous type. This is not a definitive choice, this choice is rather motivated for the purpose of being practical for getting feedback on other aspects.
+
+Any method returning `Future<T>` will be erased from the codegen methods when there is a corresponding method with an `Handler<AsyncResult<T>>`.
+
+```
+void method(String s, Handler<AsyncResult<Integer>> handler);
+Future<Integer> method(Strings); // Is erased
+```
+
+This choice has been done since method carrying an `Handler<AsyncResult<T>>` are clearly identified as asynchronous methods. Methods returning `Future<T>` are currently ambiguous, e.g the `Future<U> Future#map(Function<T, U>)` is not an asynchronous method.
+
+==== Futurization of vertx-core
+
+===== HttpClient
+
+`HttpClient` is a special case because it is low level and gives great control over the request/response and most methods cannot use directly the `Future<T>`.
+
+Most request/response methods have already been updated to use an `Handler<AsyncResult<HttpClientResponse>>` async type instead of `Handler<HttpClientResponse>` in Vert.x 3.x.
+
+`*Now` methods _futurization_:
+
+```
+@Fluent
+HttpClient getNow(RequestOptions options, Handler<AsyncResult<HttpClientResponse>> responseHandler);
+default Future<HttpClientResponse> getNow(RequestOptions options);
+```
+
+The RxVersion will generate a `Single<HttpClientResponse> rxGetNow(RequestOptions options)`.
+
+Request methods returning an `HttpClientRequest` _futurization_:
+
+These methods cannot simultaneously return an `HttpClientRequest` and a `Future<HttpClientResponse>`. The current choice is to make `HttpClientRequest` extends `Future<HttpClientResponse>`. `HttpClientRequest` already has an `handler` method allowing to set the handler after the request is created, this method is replaced by `Future#setHandler(Handler<AsyncResult<HttpClientResponse>)` instead.
+
+For RxJava such methods are not translated to rx pretty much like before because they all return an `HttpClientResponse`.
+
+Body handler _futurization_:
+
+`HttpClientResponse` now provides:
+
+```
+HttpClientResponse body(Handler<AsyncResult<Buffer>> handler);
+Future<Buffer> body();
+```
+
+In addition of the existing `bodyHandler`.
+
+In RxJava now it is possible to write:
+
+```
+Single<Buffer> single = client
+  .rxGetNow(8080, "localhost", "/the_uri")
+  .flatMap(HttpClientResponse::rxBody);
+```
+
+We might provide more `*Now` methods in `HttpClient` that would use a `ReadStream<Buffer>` as argument, e.g `void put(int port, String host, String path, ReadStream<Buffer> body, Handler<AsyncResult<HttpClientResponse>> handler)`
+
 === Open questions
 
 ==== Asynchronous type
