@@ -41,7 +41,7 @@ This choice has been done since method carrying an `Handler<AsyncResult<T>>` are
 
 Most request/response methods have already been updated to use an `Handler<AsyncResult<HttpClientResponse>>` async type instead of `Handler<HttpClientResponse>` in Vert.x 3.x.
 
-`*Now` methods _futurization_:
+====== `*Now` methods _futurization_
 
 ```
 @Fluent
@@ -51,13 +51,13 @@ default Future<HttpClientResponse> getNow(RequestOptions options);
 
 The RxVersion will generate a `Single<HttpClientResponse> rxGetNow(RequestOptions options)`.
 
-Request methods returning an `HttpClientRequest` _futurization_:
+====== Request methods returning an `HttpClientRequest` _futurization_
 
 These methods cannot simultaneously return an `HttpClientRequest` and a `Future<HttpClientResponse>`. The current choice is to make `HttpClientRequest` extends `Future<HttpClientResponse>`. `HttpClientRequest` already has an `handler` method allowing to set the handler after the request is created, this method is replaced by `Future#setHandler(Handler<AsyncResult<HttpClientResponse>)` instead.
 
 For RxJava such methods are not translated to rx pretty much like before because they all return an `HttpClientResponse`.
 
-Body handler _futurization_:
+====== Body handler _futurization_
 
 `HttpClientResponse` now provides:
 
