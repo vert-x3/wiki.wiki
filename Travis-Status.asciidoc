@@ -199,6 +199,10 @@
 | image:https://travis-ci.org/vert-x3/vertx-stack.svg?branch=master["Build Status",link="https://travis-ci.org/vert-x3/vertx-stack"]
 | image:https://travis-ci.org/vert-x3/vertx-stack.svg?branch=3.6["Build Status",link="https://travis-ci.org/vert-x3/vertx-stack"]
 | image:https://travis-ci.org/vert-x3/vertx-stack.svg?branch=3.7["Build Status",link="https://travis-ci.org/vert-x3/vertx-stack"]
+|vertx-amqp-client
+| image:https://travis-ci.org/vert-x3/vertx-amqp-client.svg?branch=master["Build Status",link="https://travis-ci.org/vert-x3/vertx-amqp-client"]
+|
+| image:https://travis-ci.org/vert-x3/vertx-amqp-client.svg?branch=3.7["Build Status",link="https://travis-ci.org/vert-x3/vertx-amqp-client"]
 |vertx-amqp-bridge
 |
 | image:https://travis-ci.org/vert-x3/vertx-amqp-bridge.svg?branch=3.6["Build Status",link="https://travis-ci.org/vert-x3/vertx-amqp-bridge"]
