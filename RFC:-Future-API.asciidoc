@@ -78,6 +78,61 @@ Single<Buffer> single = client
 
 We might provide more `*Now` methods in `HttpClient` that would use a `ReadStream<Buffer>` as argument, e.g `void put(int port, String host, String path, ReadStream<Buffer> body, Handler<AsyncResult<HttpClientResponse>> handler)`
 
+===== WriteStream _futurization_
+
+The _futurization_ of `WriteStream` raises a couple of challenges due to the interface fluent design
+
+The `write(T)` method is fluent and therefore its return type cannot be changed to a `Future` type without a breaking change, the possible solutions are:
+
+- change `write(T)` return type to `Future<T>`, in fact the `write` method behaves as an fire and forget method as it will never report a write error directly (only through the exception handler of the stream)
+- add a version of `write(T)` method with that returns a `Future<T>`, akin to `writeWithFuture(T)` (find a better name) . That might be odd with existing overload of `write` such as `AsyncFile` or `HttpServerResponse` 
+
+In addition there are other current issues with `WriteStream<T>`
+
+- when the stream is not usable anymore it should raise an exception which can be inconvenient for usability purpose (in `HttpServerResponse` when the stream has been reset by the client).
+- the pipe feature added in Vert.x 3.7 can perform a callback when the operation completes after the `WriteStream` has ended but cannot guarantee that the end operation is finished (from the application perspective).
+
+Therefore here is the proposal:
+
+====== Vert.x 3.x
+
+. Add these in `WriteStream`
+.. `@Fluent WriteStream<T> WriteStream#write(T, Handler<AsyncResult<Void>>`)
+.. `@Fluent WriteStream<T> WriteStream#end(T, Handler<AsyncResult<Void>>`)
+. The method `HttpServerResponse#write(Buffer)` and `HttpServerResponse#end(Buffer)` won't anymore throw an `IllegalStateException` but instead raise it asynchronously in the asynchronous overload
+. Add missing methods interfaces extending `WriteStream`, some already exist, e.g
+.. `AsyncFile#write(Buffer, long, Handler<AsyncResult<Void>>)`
+.. `NetSocket#write(String, Handler<AsyncResult<Void>)`
+.. etc...
+. Update the pipe operation to use `WriteStream#end(Handler<AsyncResult<Void>>` to behave correctly
+
+====== Vert.x 4
+
+Do the same and change the fluent return type to a `Future<Void>` or `void`, e.g
+
+* `WriteStream`
+** `Future<Void> write(T)`
+** `void write(T, Handler<AsyncResult<Void>>)`
+** `Future<Void> end()`
+** `void end(Handler<AsyncResult<Void>>)`
+* `AsyncFile`
+** `Future<Void> write(Buffer, long)`
+** `void write(Buffer, long, Handler<AsyncResult<Void>>)`
+* `NetSocket`
+** `Future<Void> write(String)`
+** `void write(String, Handler<AsyncResult<Void>>)`
+** etc...
+
+This will be a breaking change but it seems to be the right trade-off.
+
+===== FileSystem _futurization_
+
+No particular issue with this.
+
+===== AsyncFile _futurization_
+
+Todo
+
 === Open questions
 
 ==== Asynchronous type
