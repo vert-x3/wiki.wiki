@@ -29,7 +29,7 @@ void connect(ConnectOptions options, Handler<AsyncResult<NetSocket>> connectHand
 
 ==== HTTP client
 
-The HTTP client has a `RequestOptions` that plays a similar role for HTTP. `RequestOptions` would now extend `ConnectOptions` and the server related fields be removed.
+The HTTP client has a `RequestOptions` that plays a similar role for HTTP. `RequestOptions` would now extend `ConnectOptions` and the corresponding fields be removed.
 
 === Unix domain sockets
 
