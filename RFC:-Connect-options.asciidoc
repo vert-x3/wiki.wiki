@@ -8,7 +8,7 @@ Group arguments defining how to connect to a server in a `io.vertx.core.net.Conn
 
 - Improve reusability
 - Encapsulation
-- Handle unix domain sockets
+- Handle https://en.wikipedia.org/wiki/Unix_domain_socket[unix domain sockets]
 
 === Use cases
 
@@ -36,4 +36,3 @@ The HTTP client has a `RequestOptions` that plays a similar role for HTTP. `Requ
 The `ConnectOptions` would allow to specify the `host` and `port`. In addition it can expose the path for unix domain sockets. When the path is specified, this would take over host and port.
 
 As consequence HTTP client will support unix domain socket connections when using connect options.
-
