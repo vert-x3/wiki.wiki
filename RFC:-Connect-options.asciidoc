@@ -1,6 +1,6 @@
 == Connect options
 
-Vert.x network client expose arguments details for TCP connections such as `host`, `port` and `sni` name.
+Vert.x network client expose arguments details for TCP connections such as `host`, `port` and `ssl`.
 
 === Goal
 
