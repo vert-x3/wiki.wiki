@@ -33,7 +33,6 @@
 * [[RFC:-codegen-any-Java-type-support|Supporting any Java type in codegen]]
 * [[RFC:-context-tracing|Context tracing]]
 * [[RFC:-Stream-pipe-API|Stream pipe API]]
-* [[RFC:-Connect-options|Connect options]]
 
 == Technical notes ==
 
