@@ -144,7 +144,7 @@ Docker images need to be built and deployed to DockerHub.
 
 . Clone the `vert-x3/vertx-stack` project
 . Checkout the tag corresponding to the released _$version_
-. Build it (`mvn clean install`)
+. Build it with `mvn clean install` (on Fedora and family you must disable selinux before or volume mounts will fail)
 . Go to the `stack-docker` sub-project
 . Run `mvn clean install docker:push` (this will take a while...)
 . Check that everything is fine on https://hub.docker.com/u/vertx/
