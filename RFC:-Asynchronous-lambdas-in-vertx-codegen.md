@@ -13,6 +13,12 @@ The primary use case is to add to vertx-web `Route` interface a handler that rem
 * A json handler that maps `RoutingContext` to `Object`, where `Object` is a Json type. Then a real handler writes the response using the asynchronous result. If the async result fails, then the routing context fails with the provided exception 
 * A more generic handler that maps a `RoutingContext` to `Response` or similar, that encapsulates status code, content-type and body
 
+An example usage of json handler with Rx could be:
+
+```java
+route.jsonHandler(rc -> Single.just(new JsonObject()))
+```
+
 ## Proposal
 
 My proposal is to recognize in vertx-codegen a particular type as an asynchronous lambda. We could accept as an asynchronous lambda one (or both) of these:
