@@ -140,14 +140,14 @@ sh push.sh
 
 **This step requires that artifacts are published on Maven Central**.
 
-Docker images need to be build and deployed to DockerHub.
+Docker images need to be built and deployed to DockerHub.
 
-1. Checkout the tag corresponding to the released _$version_ 
-2. Built it (`mvn clean install`)
-3. Go to the docker sub-project
-5. Launch `mvn clean install docker:push`
-6. This is going to take a while
-7. Check that everything is fine on https://hub.docker.com/u/vertx/
+. Clone the `vert-x3/vertx-stack` project
+. Checkout the tag corresponding to the released _$version_
+. Build it (`mvn clean install`)
+. Go to the `stack-docker` sub-project
+. Run `mvn clean install docker:push` (this will take a while...)
+. Check that everything is fine on https://hub.docker.com/u/vertx/
 
 Run:
 ```
