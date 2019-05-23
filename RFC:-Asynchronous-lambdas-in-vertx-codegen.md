@@ -16,7 +16,9 @@ The primary use case is to add to vertx-web `Route` interface a handler that rem
 An example usage of json handler with Rx could be:
 
 ```java
-route.jsonHandler(rc -> Single.just(new JsonObject()))
+route
+  .handler(BodyHandler.create()) // Normal vertx-web handler
+  .jsonHandler(rc -> Single.just(new JsonObject()))
 ```
 
 ## Proposal
