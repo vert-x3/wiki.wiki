@@ -11,7 +11,7 @@ The expected result is to improve the lambda support in RxJava (and possibly in 
 The primary use case is to add to vertx-web `Route` interface a handler that removes the necessary boilerplate to write the response. The not definitive ideas are:
 
 * A json handler that maps `RoutingContext` to `Object`, where `Object` is a Json type. Then a real handler writes the response using the asynchronous result. If the async result fails, then the routing context fails with the provided exception 
-* A more generic handler that maps a `RoutingContext` to `Response` or similar, that encapsulates status code, content-type and body
+* A more generic handler that maps a `RoutingContext` to `Response` or similar, that encapsulates status code, content-type and body. An example is: https://github.com/vert-x3/vertx-web/tree/rfc-async-lambda-handlers
 
 An example usage of json handler with Rx could be:
 
