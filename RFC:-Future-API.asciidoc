@@ -42,15 +42,16 @@ The current `Future` type has issues because it is not a read-only view of an as
 
 We will introduce a new `Promise<T>` type that handles the completion side and expose a `Future<T>`.
 
-* 3.7
+* 3.8
 ** deprecate write methods in `Future`
 ** introduce a `Promise` exposes a `Future`
 ** overload the `Verticle` `start`/`stop` methods with the `Promise` type
 ** deprecate and replace the `executeBlocking(Handler<Future<T>> handler,...)` methods by `execBlocking(Handler<Promise<T>> handler,...)``
 ** replace the `VerticleFactory#resolve(..., Future<String> fut)` by `VerticleFactory#resolve(..., Promise<String> fut)`
 * 4.0
+** same as 3.8
 ** remove `Future` write methods and it won't extend anymore `Handler<AsyncResult<T>>`
-** remove `Verticle` `start` / `stop`
+** remove `Verticle` `start` / `stop` methods with `Future<T>`
 ** remove `executeBlocking` methods
 
 ==== Futurization of vertx-core
@@ -151,7 +152,7 @@ No particular issue with this.
 
 ===== AsyncFile _futurization_
 
-Todo
+No particular issue with this.
 
 === Open questions
 
