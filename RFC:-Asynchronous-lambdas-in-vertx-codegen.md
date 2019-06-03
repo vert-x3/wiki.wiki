@@ -21,33 +21,57 @@ route
   .jsonHandler(rc -> Single.just(new JsonObject()))
 ```
 
-## Proposal
-
-My proposal is to recognize in vertx-codegen a particular type as an asynchronous lambda. We could accept as an asynchronous lambda one (or both) of these:
-
-* `Function<T, Future<R>>`
-* `BiConsumer<T, Handler<AsyncResult<R>>>`
-
-So the following method:
+Another use case could be `CircuitBreaker#execute` method. The method should be translated from `CircuitBreaker.execute(Handler<Future<T>> h)` to RxJava 2 `CircuitBreaker.execute(Supplier<Single<T>> s)`.
+An example usage could be:
 
 ```java
-void handler(Function<RoutingContext, Future<Object>> fn);
+cb.execute(() -> Single.just("completed"));
 ```
 
-or
+## Proposal
+
+My proposal is to recognize in vertx-codegen a particular type as an asynchronous lambda. We could accept as an asynchronous lambda:
+
+* An asynchronous function
+* An asynchronous value supplier
+
+### Asynchronous function
+
+The following signature:
 
 ```java
-void handler(BiConsumer<RoutingContext, Handler<AsyncResult<Object>>> consumer);
+void method(Function<T, Future<R>> fn);
 ```
 
 should be translated in RxJava like:
 
 ```java
-void handler(Function<RoutingContext, Single<Object>> fn);
+void method(Function<T, Single<R>> fn);
 ```
 
 and in Kotlin (with coroutines) like:
 
 ```kotlin
-fn handler(val fn: suspend RoutingContext -> Object);
+fn method(val fn: suspend T -> R);
 ```
+
+### Asynchronous supplier
+
+The following signature:
+
+```java
+void method(Handler<Future<T>> fn);
+```
+
+should be translated in RxJava like:
+
+```java
+void method(Supplier<Single<T>> fn);
+```
+
+and in Kotlin (with coroutines) like:
+
+```kotlin
+fn method(val fn: suspend () -> T);
+```
+
