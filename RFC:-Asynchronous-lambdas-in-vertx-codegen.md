@@ -30,14 +30,14 @@ cb.execute(() -> Single.just("completed"));
 
 ## Proposal
 
-My proposal is to recognize in vertx-codegen a particular type as an asynchronous lambda. We could accept as an asynchronous lambda:
+My proposal is to recognize in vertx-codegen a particular type as an asynchronous lambda. We define two different asynchrous lambdas:
 
-* An asynchronous function
-* An asynchronous value supplier
+* Asynchronous function
+* Asynchronous supplier
 
 ### Asynchronous function
 
-The following signature:
+The following parameter signature must be recognized as an _asynchronous function_:
 
 ```java
 void method(Function<T, Future<R>> fn);
@@ -57,7 +57,7 @@ fn method(val fn: suspend T -> R);
 
 ### Asynchronous supplier
 
-The following signature:
+The following parameter signature must be recognized as an _asynchronous supplier_:
 
 ```java
 void method(Handler<Future<T>> fn);
