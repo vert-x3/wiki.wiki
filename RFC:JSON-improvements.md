@@ -2,6 +2,8 @@
 
 This study the Jackson jr replacement of Jackson data-bind.
 
+See https://github.com/eclipse-vertx/vert.x/tree/jackson-jr
+
 ### Integration
 
 The parsing/writing requires to create extension of Jackson jr classes `in order to intercept some calls to map custom types not understood by Jackson jr out of the box:
