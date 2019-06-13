@@ -32,9 +32,12 @@ The following descriptors are used by Travis to build the repository jobs:
 .+++.travis.yml+++
 [source,yml]
 ----
+dist: xenial
 language: java
 before_install:
-- cp .travis.maven.settings.xml $HOME/.m2/settings.xml
+  - cp .travis.maven.settings.xml $HOME/.m2/settings.xml
+  - sudo apt-get update -qq
+  - sudo apt-get install --only-upgrade openjdk-8-jdk
 branches:
   only:
   - master
