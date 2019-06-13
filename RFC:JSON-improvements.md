@@ -29,7 +29,7 @@ The parsing/writing requires to create extension of Jackson jr classes `in order
 
 See `VertxTypeDetector`, `VertxJsonWriter`, etc...
 
-### Asynchronous parsing
+## Asynchronous parsing
 
 The asynchronous parser is mostly provided by Jackson core, however an utility class was used from data-bind to buffer Jackson JSON tokens and parse them when the Vert.x asynchronous parser is set in a specific mode (which allow the developer to perform event driven parsing but still parse graphs for some parts of the document). 
 
