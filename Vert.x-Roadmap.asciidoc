@@ -18,11 +18,13 @@ NOTE: This road-map is not set in stone and might evolve over time. This documen
 
 ### CompletionStage support (4.0)
 
-The asynchronous programming model will evolve to support `CompletionStage` in addition of the callback approach. It is a fundamental change for users and thus the callback model will remain (in addition a portion of our users are fine with callbacks according to a survey).
-
 See this https://github.com/vert-x3/wiki/wiki/RFC:-Future-API[RFC] for the details.
 
+The asynchronous programming model will evolve to support `CompletionStage` in addition of the callback approach. It is a fundamental change for users and thus the callback model will remain (in addition a portion of our users are fine with callbacks according to a survey).
+
 ### JSON improvements 4.0
+
+See this https://github.com/vert-x3/wiki/wiki/RFC:JSON-improvements for the details.
 
 #### Jackson
 
