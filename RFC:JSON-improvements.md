@@ -1,6 +1,22 @@
 
+## Data binding
 
-### Jackson jr study
+Several options
+
+### Make Jackson databind optional
+
+Currently jackson-databind is used by vertx-core to achieve mapping (POJO and `JsonObject`/`JsonArray`)
+
+Making Jackson databind implies:
+
+* rewrite `JsonObject`/`JsonArray` mapping
+* address the public static fields of the `Json` class
+** deprecate these fields in 3.x
+** remove these fields in 4
+* introduce a mapping SPI implemented by default with Jackson databind
+* rewrite some parts of the asynchronous JSON parser (see below)
+
+### Use Jackson jr
 
 This study the Jackson jr replacement of Jackson data-bind.
 
