@@ -40,19 +40,18 @@ Re-use the existing Vert.x `Future<T>` and make it extends `CompletionStage<T>` 
 
 The current `Future` type has issues because it is not a read-only view of an asynchronous result completion, i.e it extends `Handler<AsyncResult<T>>` and has the `complete/fail/tryComplete/tryFail` methods.
 
-We will introduce a new `Promise<T>` type that handles the completion side and expose a `Future<T>`.
+We introduce a new `Promise<T>` type that handles the completion side and expose a `Future<T>`.
 
 * 3.8
 ** deprecate write methods in `Future`
-** introduce a `Promise` exposes a `Future`
+** introduce a `Promise` that exposes a `Future`
 ** overload the `Verticle` `start`/`stop` methods with the `Promise` type
-** deprecate and replace the `executeBlocking(Handler<Future<T>> handler,...)` methods by `execBlocking(Handler<Promise<T>> handler,...)``
+** replace the `executeBlocking(Handler<Future<T>> handler,...)` methods by `executeBlocking(Handler<Promise<T>> handler,...)``
 ** replace the `VerticleFactory#resolve(..., Future<String> fut)` by `VerticleFactory#resolve(..., Promise<String> fut)`
 * 4.0
 ** same as 3.8
 ** remove `Future` write methods and it won't extend anymore `Handler<AsyncResult<T>>`
 ** remove `Verticle` `start` / `stop` methods with `Future<T>`
-** remove `executeBlocking` methods
 
 ==== Futurization of vertx-core
 
@@ -154,6 +153,10 @@ No particular issue with this.
 
 No particular issue with this.
 
+===== Execute blocking _futurization_
+
+No particular issue with this.
+
 === Open questions
 
 ==== Duality
@@ -167,6 +170,14 @@ Choice between
 ==== Known existing API issues
 
 - `EventBus#send(String, Object)` and `EventBus#send(String, Object, Handler<AsyncResult<Message>>)` don't have the same semantic
+
+Proposal to address this:
+
+- add a `request(String,Object)` method acting like `send(String,Object,Handler)`
+- add a similar `replyAndRequest(Object, Handler)` method on `Message`
+- `send(String,Object,Handler)` and `reply(Object,Handler)` will be kept in 4.0 for compatibility
+
+The `request` and `requestAndReply` methods will have a version that returns a `Future<Message<T>>`.
 
 ==== Polyglot aspect
 
