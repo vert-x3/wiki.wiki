@@ -10,7 +10,7 @@ Currently jackson-databind is used by vertx-core to achieve mapping (POJO and `J
 Making Jackson databind optional implies:
 
 * rewrite `JsonObject`/`JsonArray` mapping
-* `Json` class (see below)
+* refactor `Json` class (see below)
 * introduce a mapping SPI implemented by default with Jackson databind
 * rewrite some parts of the asynchronous JSON parser (see below)
 
