@@ -7,12 +7,10 @@ Several options
 
 Currently jackson-databind is used by vertx-core to achieve mapping (POJO and `JsonObject`/`JsonArray`)
 
-Making Jackson databind implies:
+Making Jackson databind optional implies:
 
 * rewrite `JsonObject`/`JsonArray` mapping
-* address the public static fields of the `Json` class
-** deprecate these fields in 3.x
-** remove these fields in 4
+* `Json` class (see below)
 * introduce a mapping SPI implemented by default with Jackson databind
 * rewrite some parts of the asynchronous JSON parser (see below)
 
@@ -35,6 +33,34 @@ The asynchronous parser is mostly provided by Jackson core, however an utility c
 
 Currently this part has been rewritten to serialise the JSON tokens to text which is then fully reparsed. This is not ideal performance wise and this will need to be rewritten.
 
+## `io.vertx.core.Json`
+
+This class is tightly coupled to jackson-databind and require some changes:
+
+First of all, we should deprecate the public static fields `mapper` and `prettyMapper` in 3.x and remove in 4.
+
+`encode`, `encodeToBuffer` and `encodePrettily` are used both for json data structures and pojos, we should split it and integrate both with `JsonCodec` and mapper SPI, e.g.:
+* Have an `encode` for vert.x json data structures. The encoding logic is manually written without using jackson
+* `encodeValue(Object value)` for pojos:
+  1. Checks if it's a json data structure and, in this case, use `encode`
+  2. If it's a plain pojo, it tries to encode to the json data structure using `JsonCodec` and then it encodes to string with `encode`
+  3. If no `JsonCodec` is found, it fallbacks to mapper SPI to encode to the json data structure and then it encodes to string with `encode`
+
+We can eventually decide to drop or keep the `encodePrettily`, since we must manually write the logic to handle it
+
+For decoding we have these methods (and `Buffer` equivalent):
+* `decodeValue(String str)` for decoding to a json data structure
+* `decodeValue(String str, Class<T> clazz)` for decoding to a class
+* `decodeValue(String str, TypeReference<T> type)` for decoding to POJO (`TypeReference<T>` is from jackson-core) 
+
+I would like to propose to:
+* rename `decodeValue(String str)` to `decode(String json)`, to keep consistency with encode method. This method decodes using only jackson core APIs and returns a valid vert.x json data structure
+* remove `decodeValue(String str, TypeReference<T> type)` as it's tightly coupled to a jackson type
+* refactor `decodeValue(String str, Class<T> clazz)` as follows:
+  1. Checks if `clazz` is a vert.x json data structure and, in this case, use `decode`
+  2. Try to find a codec for `clazz` in `JsonCodecMapper`. If there is any, use it to decode to vert.x json data structure
+  3. If no `JsonCodec` is found, it fallbacks to mapper SPI
+
 ## POJO / JsonObject mapping
 
 We can achieve `JsonObject` / POJO mapping using Jackson databind or data object converters (Json codecs in Vert.x 4 which is an evolution of data object).
@@ -46,4 +72,4 @@ We want to leverage this to provide simple POJO mapping when possible
 
 To achieve this, we need that the underlying map in `JsonObject` stores objects not restricted to JSON types (i.e String, Integer, etc...).
 
-Currently `Instant` are serialised as a string when they are stored in the map. We should remove this and perform the actual serialisation to string when the object is actually encoded to a string.
+Currently `Instant` are serialized as a string when they are stored in the map. We should remove this and perform the actual serialisation to string when the object is actually encoded to a string.
