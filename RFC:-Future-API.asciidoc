@@ -33,7 +33,6 @@ Future<Integer> method(Strings); // Is erased
 
 This choice has been done since method carrying an `Handler<AsyncResult<T>>` are clearly identified as asynchronous methods. Methods returning `Future<T>` are currently ambiguous, e.g the `Future<U> Future#map(Function<T, U>)` is not an asynchronous method.
 
-
 ==== Asynchronous type
 
 Re-use the existing Vert.x `Future<T>` and make it extends `CompletionStage<T>` or expose it.
@@ -53,7 +52,9 @@ We introduce a new `Promise<T>` type that handles the completion side and expose
 ** remove `Future` write methods and it won't extend anymore `Handler<AsyncResult<T>>`
 ** remove `Verticle` `start` / `stop` methods with `Future<T>`
 
-==== Futurization of vertx-core
+==== ️️☑ Futurization of vertx-core
+
+See https://github.com/eclipse-vertx/vert.x/issues/2998
 
 ===== HttpClient
 
@@ -71,13 +72,13 @@ default Future<HttpClientResponse> getNow(RequestOptions options);
 
 The RxVersion will generate a `Single<HttpClientResponse> rxGetNow(RequestOptions options)`.
 
-====== Request methods returning an `HttpClientRequest` _futurization_
+====== Request methods returning an `HttpClientRequest`
 
 These methods cannot simultaneously return an `HttpClientRequest` and a `Future<HttpClientResponse>`. The current choice is to make `HttpClientRequest` extends `Future<HttpClientResponse>`. `HttpClientRequest` already has an `handler` method allowing to set the handler after the request is created, this method is replaced by `Future#setHandler(Handler<AsyncResult<HttpClientResponse>)` instead.
 
 For RxJava such methods are not translated to rx pretty much like before because they all return an `HttpClientResponse`.
 
-====== Body handler _futurization_
+====== Body handler
 
 `HttpClientResponse` now provides:
 
@@ -98,7 +99,9 @@ Single<Buffer> single = client
 
 We might provide more `*Now` methods in `HttpClient` that would use a `ReadStream<Buffer>` as argument, e.g `void put(int port, String host, String path, ReadStream<Buffer> body, Handler<AsyncResult<HttpClientResponse>> handler)`
 
-===== WriteStream _futurization_
+Same for `HttpServerRequest`.
+
+===== WriteStream
 
 The _futurization_ of `WriteStream` raises a couple of challenges due to the interface fluent design
 
@@ -145,39 +148,35 @@ Do the same and change the fluent return type to a `Future<Void>` or `void`, e.g
 
 This will be a breaking change but it seems to be the right trade-off.
 
-===== FileSystem _futurization_
+===== FileSystem
 
 No particular issue with this.
 
-===== AsyncFile _futurization_
+===== AsyncFile
 
 No particular issue with this.
 
-===== Execute blocking _futurization_
+===== Execute blocking
 
 No particular issue with this.
+
+===== EventBus request-response
+
+`EventBus#send(String, Object)` and `EventBus#send(String, Object, Handler<AsyncResult<Message>>)` don't have the same semantic
+
+* add a `request(String,Object)` method acting like `send(String,Object,Handler)`
+* add a similar `replyAndRequest(Object, Handler)` method on `Message`
+* `send(String,Object,Handler)` and `reply(Object,Handler)` will be kept in 4.0 for compatibility
+
+The `request` and `requestAndReply` methods will have a version that returns a `Future<Message<T>>`.
 
 === Open questions
 
 ==== Duality
 
-Choice between
-
-1. enforce always dual methods (i.e callback without future fails and conversely)
-2. callback enforce future but not conversely
-3. any style is allowed
-
-==== Known existing API issues
-
-- `EventBus#send(String, Object)` and `EventBus#send(String, Object, Handler<AsyncResult<Message>>)` don't have the same semantic
-
-Proposal to address this:
-
-- add a `request(String,Object)` method acting like `send(String,Object,Handler)`
-- add a similar `replyAndRequest(Object, Handler)` method on `Message`
-- `send(String,Object,Handler)` and `reply(Object,Handler)` will be kept in 4.0 for compatibility
-
-The `request` and `requestAndReply` methods will have a version that returns a `Future<Message<T>>`.
+* asynchronous methods are declared as a callback method (like in 3.x)
+* any method returning a `Future` with the same signature than a callback method with its last parameter is erased and does not appear in the codegen class model
+* other `Future` methods appear as regular methods
 
 ==== Polyglot aspect
 
