@@ -52,7 +52,7 @@ We introduce a new `Promise<T>` type that handles the completion side and expose
 ** remove `Future` write methods and it won't extend anymore `Handler<AsyncResult<T>>`
 ** remove `Verticle` `start` / `stop` methods with `Future<T>`
 
-==== ️️☑ Futurization of vertx-core
+==== ☑️ Futurization of vertx-core
 
 See https://github.com/eclipse-vertx/vert.x/issues/2998
 
