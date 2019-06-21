@@ -20,7 +20,7 @@ Polyglot is affected since the new programming model needs to be translated into
 - Ruby, JS should have their model upgraded to a promise or keep the original wrapping?
 - Code translation needs to be adapted as well
 
-=== Current status
+=== Codegen model
 
 The `io.vertx.core.Future` type is used as asynchronous type. This is not a definitive choice, this choice is rather motivated for the purpose of being practical for getting feedback on other aspects.
 
@@ -32,6 +32,10 @@ Future<Integer> method(Strings); // Is erased
 ```
 
 This choice has been done since method carrying an `Handler<AsyncResult<T>>` are clearly identified as asynchronous methods. Methods returning `Future<T>` are currently ambiguous, e.g the `Future<U> Future#map(Function<T, U>)` is not an asynchronous method.
+
+* asynchronous methods are declared as a callback method (like in 3.x)
+* any method returning a `Future` with the same signature than a callback method with its last parameter is erased and does not appear in the codegen class model
+* other `Future` methods appear as regular methods
 
 ==== Asynchronous type
 
@@ -171,12 +175,6 @@ No particular issue with this.
 The `request` and `requestAndReply` methods will have a version that returns a `Future<Message<T>>`.
 
 === Open questions
-
-==== Duality
-
-* asynchronous methods are declared as a callback method (like in 3.x)
-* any method returning a `Future` with the same signature than a callback method with its last parameter is erased and does not appear in the codegen class model
-* other `Future` methods appear as regular methods
 
 ==== Polyglot aspect
 
