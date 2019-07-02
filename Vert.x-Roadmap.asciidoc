@@ -1,6 +1,7 @@
 This document present the Vert.x projects global roadmap for the next releases.
 
 * <<vertx-4,4>>
+* <<vertx-38,3.8>>
 * <<vertx-37,3.7>>
 
 NOTE: This road-map is not set in stone and might evolve over time. This document reflects the actual commitments sustainable by the developer community. It does not exclude additional contributions to the roadmap and the feature set.
@@ -117,19 +118,6 @@ Provide an alternative cluster manager implementation as a client of a separate 
 
 This should improve startup time (no rebalancing) and memory footprint (no data stored on the node) by a great margin.
 
-### AMQP Client (4.0)
-
-An AMQP client that replaces the 3.x AMQP bridge
-
-- Allow configuring AMQP links options without diving too much in the protocol
-- Can be used in non pure-Vert.x application
-
-### Kafka  Client
-
-#### Producer (4.0)
-
-The idiomatic way to send records is to use a `send` method. Currently, the producer uses the `write` method inherited from `WriteStream`. A simple new `send` method that delegates to write will be added and the documentation will use it instead of write.
-
 ### ES4X (4.0)
 
 * NPM first
@@ -234,11 +222,34 @@ A new module in the vertx-infinispan project that provides a lightweight / simpl
 
 The new client API, which will be much closer to the original golang interface provided by Hashicorp. The current API will be marked as deprecated and deleted in the future.
 
-## Vert.x 3.7
+## Vert.x 3.8
+
+### Future / Promise improvements
+
+Introduction of a new `Promise` API that is intends to replace parts of the current `Future` API.
+
+API that was using `Future` as a completable object (`executeBlocking` method, `BridgeEvent`, `Verticle` async start/stop) has been updated to use `Promise` instead.
+
+This is a change for the preparation of Vert.x 4.
 
 ### Core
 
-- deprecate `EventBus#send(..., Handler<AsyncResult<T>>)` for `EventBus#request(..., Handler<AsyncResult<T>>)`
+Deprecate `EventBus#send(..., Handler<AsyncResult<T>>)` for `EventBus#request(..., Handler<AsyncResult<T>>)`
+
+### AMQP Client (3.7)
+
+An AMQP client that replaces the 3.x AMQP bridge
+
+- Allow configuring AMQP links options without diving too much in the protocol
+- Can be used in non pure-Vert.x application
+
+### Vert.x SQL Client
+
+A new reactive client that has been incubating as _Reactive PostgreSQL Client_ and is now part of the Vert.x stack.
+
+It provides support for the PostgreSQL and MySQL databases.
+
+## Vert.x 3.7
 
 ### Local version of shared data structures
 
@@ -246,11 +257,11 @@ When Vert.x is clustered, AsyncMap, Lock and Counter are always distributed.
 
 Sometimes you just need a local AsyncMap, Lock or Counter and you don’t want to pay the price (latency) of clustering.
 
-### MQTT
-
-MQTT over WebSocket community contribution for the server, try to get a client version as well.
-
 ### Kafka Client
+
+#### Producer (4.0)
+
+The idiomatic way to send records is to use a `send` method. Currently, the producer uses the `write` method inherited from `WriteStream`. A simple new `send` method that delegates to write will be added and the documentation will use it instead of write.
 
 #### Admin client
 
