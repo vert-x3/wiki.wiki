@@ -236,6 +236,8 @@ This is a change for the preparation of Vert.x 4.
 
 Deprecate `EventBus#send(..., Handler<AsyncResult<T>>)` for `EventBus#request(..., Handler<AsyncResult<T>>)`
 
+Launcher allows setting the `priority` of commands and respects an optional `Default-Verticle-Factory` `MANIFEST.MF` entry which allows polyglot projects to use naked verticle names (without extension or prefix). 
+
 ### AMQP Client (3.7)
 
 An AMQP client that replaces the 3.x AMQP bridge
