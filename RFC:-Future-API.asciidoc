@@ -197,6 +197,17 @@ There are concerns for non-java interroperable languages (JavaScript and Ruby ma
 ** expose the vertx type assuming the type is `@Vertxgen`
 * how code translation operates
 
+===== Polyglot handling
+
+JavaScript and Ruby will return a Vert.x Future when no callback is provided, e.g
+
+```ruby
+future = $vertx.create_net_client.connect(port, address)
+future.set_handler { |err,res| ... }
+```
+
+This will allow code translation to operate on futures.
+
 ===== Code translation
 
 Only the JavaScript case is handled as Ruby is mostly the same.
