@@ -62,8 +62,6 @@ See this issue https://github.com/vert-x3/issues/issues/472
 
 ==== Vertx Core futurization
 
-See https://github.com/eclipse-vertx/vert.x/issues/2998
-
 ===== HttpClient
 
 `HttpClient` is a special case because it is low level and gives great control over the request/response and most methods cannot use directly the `Future<T>`.
