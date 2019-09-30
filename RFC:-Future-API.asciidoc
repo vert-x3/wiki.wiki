@@ -37,7 +37,7 @@ This choice has been made since method carrying an `Handler<AsyncResult<T>>` are
 * any method returning a `Future` with the same signature than a callback method with its last parameter is erased and does not appear in the codegen class model
 * other `Future` methods appear as regular methods
 
-==== Asynchronous type
+=== Asynchronous type
 
 Re-use the existing Vert.x `Future<T>`.
 
@@ -55,14 +55,14 @@ We introduced a new `Promise<T>` type that handles the completion side and expos
 ** remove `Verticle` `start` / `stop` methods with `Future<T>`
 
 
-==== Future API
+=== Future API
 
 Existing future libraries (for comparison purpose)
 
 - JDeferred (http://jdeferred.org)
 - java's CompletionStage
 
-==== Vert.x stack futurisation
+=== Vert.x stack futurisation
 
 See this issue https://github.com/vert-x3/issues/issues/472
 
