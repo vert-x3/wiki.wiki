@@ -22,7 +22,7 @@ Polyglot is affected since the new programming model needs to be translated into
 
 === Codegen model
 
-The `io.vertx.core.Future` type is used as asynchronous type. This is not a definitive choice, this choice is rather motivated for the purpose of being practical for getting feedback on other aspects.
+The `io.vertx.core.Future` type is used as asynchronous type. 
 
 Any method returning `Future<T>` will be erased from the codegen methods when there is a corresponding method with an `Handler<AsyncResult<T>>`.
 
@@ -31,7 +31,7 @@ void method(String s, Handler<AsyncResult<Integer>> handler);
 Future<Integer> method(Strings); // Is erased
 ```
 
-This choice has been done since method carrying an `Handler<AsyncResult<T>>` are clearly identified as asynchronous methods. Methods returning `Future<T>` are currently ambiguous, e.g the `Future<U> Future#map(Function<T, U>)` is not an asynchronous method.
+This choice has been made since method carrying an `Handler<AsyncResult<T>>` are clearly identified as asynchronous methods. Methods returning `Future<T>` are currently ambiguous, e.g the `Future<U> Future#map(Function<T, U>)` is not an asynchronous method.
 
 * asynchronous methods are declared as a callback method (like in 3.x)
 * any method returning a `Future` with the same signature than a callback method with its last parameter is erased and does not appear in the codegen class model
@@ -39,11 +39,9 @@ This choice has been done since method carrying an `Handler<AsyncResult<T>>` are
 
 ==== Asynchronous type
 
-Re-use the existing Vert.x `Future<T>` and make it extends `CompletionStage<T>` or expose it.
+Re-use the existing Vert.x `Future<T>`.
 
-The current `Future` type has issues because it is not a read-only view of an asynchronous result completion, i.e it extends `Handler<AsyncResult<T>>` and has the `complete/fail/tryComplete/tryFail` methods.
-
-We introduce a new `Promise<T>` type that handles the completion side and expose a `Future<T>`.
+We introduced a new `Promise<T>` type that handles the completion side and expose a `Future<T>`.
 
 * 3.8
 ** deprecate write methods in `Future`
@@ -56,125 +54,17 @@ We introduce a new `Promise<T>` type that handles the completion side and expose
 ** remove `Future` write methods and it won't extend anymore `Handler<AsyncResult<T>>`
 ** remove `Verticle` `start` / `stop` methods with `Future<T>`
 
+
+==== Future API
+
+Existing future libraries (for comparison purpose)
+
+- JDeferred (http://jdeferred.org)
+- java's CompletionStage
+
 ==== Vert.x stack futurisation
 
 See this issue https://github.com/vert-x3/issues/issues/472
-
-==== Vertx Core futurization
-
-===== HttpClient
-
-`HttpClient` is a special case because it is low level and gives great control over the request/response and most methods cannot use directly the `Future<T>`.
-
-Most request/response methods have already been updated to use an `Handler<AsyncResult<HttpClientResponse>>` async type instead of `Handler<HttpClientResponse>` in Vert.x 3.x.
-
-====== `*Now` methods _futurization_
-
-```
-@Fluent
-HttpClient getNow(RequestOptions options, Handler<AsyncResult<HttpClientResponse>> responseHandler);
-default Future<HttpClientResponse> getNow(RequestOptions options);
-```
-
-The RxVersion will generate a `Single<HttpClientResponse> rxGetNow(RequestOptions options)`.
-
-====== Request methods returning an `HttpClientRequest`
-
-These methods cannot simultaneously return an `HttpClientRequest` and a `Future<HttpClientResponse>`. The current choice is to make `HttpClientRequest` extends `Future<HttpClientResponse>`. `HttpClientRequest` already has an `handler` method allowing to set the handler after the request is created, this method is replaced by `Future#setHandler(Handler<AsyncResult<HttpClientResponse>)` instead.
-
-For RxJava such methods are not translated to rx pretty much like before because they all return an `HttpClientResponse`.
-
-====== Body handler
-
-`HttpClientResponse` now provides:
-
-```
-HttpClientResponse body(Handler<AsyncResult<Buffer>> handler);
-Future<Buffer> body();
-```
-
-In addition of the existing `bodyHandler`.
-
-In RxJava now it is possible to write:
-
-```
-Single<Buffer> single = client
-  .rxGetNow(8080, "localhost", "/the_uri")
-  .flatMap(HttpClientResponse::rxBody);
-```
-
-We might provide more `*Now` methods in `HttpClient` that would use a `ReadStream<Buffer>` as argument, e.g `void put(int port, String host, String path, ReadStream<Buffer> body, Handler<AsyncResult<HttpClientResponse>> handler)`
-
-Same for `HttpServerRequest`.
-
-===== WriteStream
-
-The _futurization_ of `WriteStream` raises a couple of challenges due to the interface fluent design
-
-The `write(T)` method is fluent and therefore its return type cannot be changed to a `Future` type without a breaking change, the possible solutions are:
-
-- change `write(T)` return type to `Future<T>`, in fact the `write` method behaves as an fire and forget method as it will never report a write error directly (only through the exception handler of the stream)
-- add a version of `write(T)` method with that returns a `Future<T>`, akin to `writeWithFuture(T)` (find a better name) . That might be odd with existing overload of `write` such as `AsyncFile` or `HttpServerResponse` 
-
-In addition there are other current issues with `WriteStream<T>`
-
-- when the stream is not usable anymore it should raise an exception which can be inconvenient for usability purpose (in `HttpServerResponse` when the stream has been reset by the client).
-- the pipe feature added in Vert.x 3.7 can perform a callback when the operation completes after the `WriteStream` has ended but cannot guarantee that the end operation is finished (from the application perspective).
-
-Therefore here is the proposal:
-
-====== Vert.x 3.x
-
-. Add these in `WriteStream`
-.. `@Fluent WriteStream<T> WriteStream#write(T, Handler<AsyncResult<Void>>`)
-.. `@Fluent WriteStream<T> WriteStream#end(T, Handler<AsyncResult<Void>>`)
-. The method `HttpServerResponse#write(Buffer)` and `HttpServerResponse#end(Buffer)` won't anymore throw an `IllegalStateException` but instead raise it asynchronously in the asynchronous overload
-. Add missing methods interfaces extending `WriteStream`, some already exist, e.g
-.. `AsyncFile#write(Buffer, long, Handler<AsyncResult<Void>>)`
-.. `NetSocket#write(String, Handler<AsyncResult<Void>)`
-.. etc...
-. Update the pipe operation to use `WriteStream#end(Handler<AsyncResult<Void>>` to behave correctly
-
-====== Vert.x 4
-
-Do the same and change the fluent return type to a `Future<Void>` or `void`, e.g
-
-* `WriteStream`
-** `Future<Void> write(T)`
-** `void write(T, Handler<AsyncResult<Void>>)`
-** `Future<Void> end()`
-** `void end(Handler<AsyncResult<Void>>)`
-* `AsyncFile`
-** `Future<Void> write(Buffer, long)`
-** `void write(Buffer, long, Handler<AsyncResult<Void>>)`
-* `NetSocket`
-** `Future<Void> write(String)`
-** `void write(String, Handler<AsyncResult<Void>>)`
-** etc...
-
-This will be a breaking change but it seems to be the right trade-off.
-
-===== FileSystem
-
-No particular issue with this.
-
-===== AsyncFile
-
-No particular issue with this.
-
-===== Execute blocking
-
-No particular issue with this.
-
-===== EventBus request-response
-
-`EventBus#send(String, Object)` and `EventBus#send(String, Object, Handler<AsyncResult<Message>>)` don't have the same semantic
-
-* add a `request(String,Object)` method acting like `send(String,Object,Handler)`
-* add a similar `replyAndRequest(Object, Handler)` method on `Message`
-* `send(String,Object,Handler)` and `reply(Object,Handler)` will be kept in 4.0 for compatibility
-
-The `request` and `requestAndReply` methods will have a version that returns a `Future<Message<T>>`.
 
 === Open questions
 
