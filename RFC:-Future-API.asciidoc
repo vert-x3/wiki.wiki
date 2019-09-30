@@ -60,7 +60,8 @@ We introduced a new `Promise<T>` type that handles the completion side and expos
 Existing future libraries (for comparison purpose)
 
 - JDeferred (http://jdeferred.org)
-- java's CompletionStage
+- VAVR (https://www.vavr.io)
+- java's `CompletionStage`
 
 === Vert.x stack futurisation
 
