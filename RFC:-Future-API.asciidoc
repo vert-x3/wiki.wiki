@@ -61,7 +61,9 @@ Existing future libraries (for comparison purpose)
 
 - JDeferred (http://jdeferred.org)
 - VAVR (https://www.vavr.io)
-- java's `CompletionStage`
+- Guava (https://github.com/google/guava)
+- Java's `CompletionStage`
+- Netty's `Promise`/`Future`
 
 === Vert.x stack futurisation
 
