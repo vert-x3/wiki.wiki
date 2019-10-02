@@ -1,4 +1,4 @@
-== Future API
+== Intro
 
 Migrate Vert.x to expose a future like API compatible with Java `CompletionStage<T>` type.
 
@@ -20,13 +20,13 @@ Polyglot is affected since the new programming model needs to be translated into
 - Ruby, JS should have their model upgraded to a promise or keep the original wrapping?
 - Code translation needs to be adapted as well
 
-=== Codegen model
+== Codegen model
 
 The `io.vertx.core.Future` type is used as asynchronous type. 
 
 Any method returning `Future<T>` will be erased from the codegen methods when there is a corresponding method with an `Handler<AsyncResult<T>>`.
 
-```
+```java
 void method(String s, Handler<AsyncResult<Integer>> handler);
 Future<Integer> method(Strings); // Is erased
 ```
@@ -37,7 +37,7 @@ This choice has been made since method carrying an `Handler<AsyncResult<T>>` are
 * any method returning a `Future` with the same signature than a callback method with its last parameter is erased and does not appear in the codegen class model
 * other `Future` methods appear as regular methods
 
-=== Asynchronous type
+== Asynchronous type
 
 Re-use the existing Vert.x `Future<T>`.
 
@@ -54,8 +54,7 @@ We introduced a new `Promise<T>` type that handles the completion side and expos
 ** remove `Future` write methods and it won't extend anymore `Handler<AsyncResult<T>>`
 ** remove `Verticle` `start` / `stop` methods with `Future<T>`
 
-
-=== Asynchronous API
+== Asynchronous API
 
 Existing future libraries (for comparison purpose)
 
@@ -74,11 +73,9 @@ Issues to address:
 - Currently Vert.x future only supports a single handler, we want to support instead a list of listeners
 - API improvements
 
-===== Future API improvements
+=== Terminal operations
 
-====== Terminal operations
-
-Operations that are pure events (they are fluent and won't return a new future), e.g
+`Future` operations that are pure events (they are fluent and won't return a new future), e.g
 
 - `onComplete(Handler<AsyncResult<T>>)` (currently `setHandler`)
 - `onSuccess(Handler<T>)`
@@ -90,15 +87,17 @@ Possible names:
 - `whenCompleted`, `whenSucceeded`, `whenFailed`
 - etc...
 
-====== Remapping a future
+=== Remapping a future
 
 Extending the current `compose` with `compose(Function<T, Future<U>>, Function<Throwable, Future<U>>)`
 
-====== Add flatMap
+=== Future flatMap
 
-Add a `flatMap(Function<T, Future<U>>)` delegating to `compose(Function<T, Future<U>>)`
+Add a `flatMap(Function<T, Future<U>>)` delegating to `compose(Function<T, Future<U>>)`.
 
-===== Promise API improvements
+The `flatMap` operation is the common name used for such operation.
+
+=== Promise API improvements
 
 A `Promise<T>` can be _completed_ as a `success` or `failure`.
 
@@ -113,13 +112,13 @@ This looks asymetric, we could have instead
 - `succeed(T)` set the success completed state
 - `complete(Object)` set either failure (when Object is instance of Throwable) or success completed state 
 
-=== Vert.x stack futurisation
+== Vert.x stack futurisation
 
 See this issue https://github.com/vert-x3/issues/issues/472
 
-=== Open questions
+== Open questions
 
-==== Polyglot aspect
+=== Polyglot aspect
 
 There are concerns for non-java interroperable languages (JavaScript and Ruby mainly)
 
@@ -129,7 +128,7 @@ There are concerns for non-java interroperable languages (JavaScript and Ruby ma
 ** expose the vertx type assuming the type is `@Vertxgen`
 * how code translation operates
 
-===== Polyglot handling
+==== Polyglot handling
 
 JavaScript and Ruby will return a Vert.x Future when no callback is provided, e.g
 
@@ -140,7 +139,7 @@ future.set_handler { |err,res| ... }
 
 This will allow code translation to operate on futures.
 
-===== Code translation
+==== Code translation
 
 Only the JavaScript case is handled as Ruby is mostly the same.
 
