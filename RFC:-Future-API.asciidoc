@@ -4,7 +4,7 @@ Migrate Vert.x to expose a future like API compatible with Java `CompletionStage
 
 The API will expose dual future/callback style.
 
-```
+```java
 class MyApi {
   // The same method exposed with both styles
   CompletionStage<T> doSomething();
