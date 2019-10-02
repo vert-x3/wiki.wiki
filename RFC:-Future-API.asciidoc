@@ -89,11 +89,33 @@ Possible names:
 
 === Remapping a future
 
-Extending the current `compose` with `compose(Function<T, Future<U>>, Function<Throwable, Future<U>>)`
+Extending the current `compose` operation:
+
+```java
+
+// Existing in 3.x
+<U> Future<U> compose(Function<T, Future<U>> mapper);
+
+// New
+<U> Future<U> compose(Function<T, Future<U>> successMapper, Function<Throwable, Future<U>> failureMapper);
+
+```
 
 === Future flatMap
 
 Add a `flatMap(Function<T, Future<U>>)` delegating to `compose(Function<T, Future<U>>)`.
+
+```java
+
+// Existing in 3.x
+<U> Future<U> compose(Function<T, Future<U>> mapper);
+
+// New
+default <U> Future<U> flatMap(Function<T, Future<U>> mapper) {
+  return compose(mapper);
+}
+
+```
 
 The `flatMap` operation is the common name used for such operation.
 
