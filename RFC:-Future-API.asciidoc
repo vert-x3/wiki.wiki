@@ -55,15 +55,63 @@ We introduced a new `Promise<T>` type that handles the completion side and expos
 ** remove `Verticle` `start` / `stop` methods with `Future<T>`
 
 
-=== Future API
+=== Asynchronous API
 
 Existing future libraries (for comparison purpose)
 
 - JDeferred (http://jdeferred.org)
 - VAVR (https://www.vavr.io)
 - Guava (https://github.com/google/guava)
+- ParSeq (https://github.com/linkedin/parseq)
 - Java's `CompletionStage`
 - Netty's `Promise`/`Future`
+- Scala's `Future`
+
+The current Vert.x API is quite close to the VAVR API
+
+Issues to address:
+
+- Currently Vert.x future only supports a single handler, we want to support instead a list of listeners
+- API improvements
+
+===== Future API improvements
+
+====== Terminal operations
+
+Operations that are pure events (they are fluent and won't return a new future), e.g
+
+- `onComplete(Handler<AsyncResult<T>>)` (currently `setHandler`)
+- `onSuccess(Handler<T>)`
+- `onFailure(Handler<Throwable>)`
+
+Possible names:
+
+- `onComplete`, `onSuccess`, `onFailure`
+- `whenCompleted`, `whenSucceeded`, `whenFailed`
+- etc...
+
+====== Remapping a future
+
+Extending the current `compose` with `compose(Function<T, Future<U>>, Function<Throwable, Future<U>>)`
+
+====== Add flatMap
+
+Add a `flatMap(Function<T, Future<U>>)` delegating to `compose(Function<T, Future<U>>)`
+
+===== Promise API improvements
+
+A `Promise<T>` can be _completed_ as a `success` or `failure`.
+
+Currently we do have
+
+- `fail(Throwable)` will set the failure completed state
+- `complete(T)` will set the success completed state
+
+This looks asymetric, we could have instead
+
+- `fail(Throwable` set the failure completed state
+- `succeed(T)` set the success completed state
+- `complete(Object)` set either failure (when Object is instance of Throwable) or success completed state 
 
 === Vert.x stack futurisation
 
