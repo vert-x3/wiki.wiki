@@ -138,19 +138,7 @@ This looks asymetric, we could have instead
 
 See this issue https://github.com/vert-x3/issues/issues/472
 
-== Open questions
-
-=== Polyglot aspect
-
-There are concerns for non-java interroperable languages (JavaScript and Ruby mainly)
-
-* which API should be exposed
-** only expose callback like before
-** expose a specific type
-** expose the vertx type assuming the type is `@Vertxgen`
-* how code translation operates
-
-==== Polyglot handling
+== Polyglot aspect
 
 JavaScript and Ruby will return a Vert.x Future when no callback is provided, e.g
 
@@ -208,3 +196,7 @@ fut.flatMap(function (res) {
   }
 });
 ```
+
+== Open questions
+
+Todo.
