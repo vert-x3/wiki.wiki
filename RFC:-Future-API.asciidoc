@@ -161,103 +161,50 @@ future.set_handler { |err,res| ... }
 
 This will allow code translation to operate on futures.
 
-==== Code translation
+As the Vert.x `Future` type is used, the methods are code generated and thus are regular Vert.x types which is the ideal case for code generation.
 
-Only the JavaScript case is handled as Ruby is mostly the same.
+Here is an example of code translation from Java:
 
-[cols="2a,2a",options=header]
-|===
-|Java
-|JavaScript
-|
-[source,java]
-----
-CompletionStage<String> result = m();
-----
-|
-[source,javascript]
-----
-m((result, result_err) -> {
-})
-----
-|
-[source,java]
-----
-CompletionStage<String> result = m();
-result.thenAccept(result -> {
-    // Handle result
+```java
+Future<String> fut = methodThatReturnsAFutureOfString();
+
+fut.whenSuccess(s -> {
+  System.out.println("Got the string " + s);
+}).whenFailure(err -> {
+  err.printStackTrace();
 });
-----
-|
-[source,javascript]
-----
-m((result, result_err) -> {
-    if (result_err == null) {
-       // Handle result
+
+fut
+  .flatMap(res -> Future.failedFuture("fail it anyway"))
+  .whenComplete(ar -> {
+    if (ar.succeeded()) {
+      System.out.println("Got the string " + ar.result());
+    } else {
+      ar.cause().printStackTrace();
     }
-})
-----
-|
-[source,java]
-----
-CompletionStage<String> result = m();
-result.thenRun(result -> {
-    // On success
+  });
+```
+
+To JavaScript:
+
+```js
+var Future = require("vertx-js/future");
+
+var fut = methodThatReturnsAFutureOfString();
+
+fut.whenSuccess(function (s) {
+  console.log("Got the string " + s);
+}).whenFailure(function (err) {
+  err.printStackTrace();
 });
-----
-|
-[source,javascript]
-----
-m((res, err) -> {
-    if (err == null) {
-      // On success
-    }
-})
-----
-|
-[source,java]
-----
-CompletionStage<String> result = m();
-result.whenComplete((result, err) -> {
-  if (err != null) {
-    // Handle result
+
+fut.flatMap(function (res) {
+  Future.failedFuture("fail it anyway");
+}).whenComplete(function (ar, ar_err) {
+  if (ar_err == null) {
+    console.log("Got the string " + ar);
   } else {
-    // Handle failure
+    ar_err.printStackTrace();
   }
 });
-----
-|
-[source,javascript]
-----
-m((result, err) -> {
-    if (err == null) {
-      // Handle result
-    } else {
-      // Handle failure
-    }
-})
-----
-|
-[source,java]
-----
-CompletionStage<String> result = m();
-result.thenAccept(result -> {
-    // Handle result 1
-});
-result.thenAccept(result -> {
-    // Handle result 2
-});
-----
-|
-[source,javascript]
-----
-m((result, result_err) -> {
-    if (result_err == null) {
-       // Handle result 1
-    }
-    if (result_err == null) {
-       // Handle result 2
-    }
-})
-----
-|===
+```
