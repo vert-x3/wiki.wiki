@@ -54,19 +54,40 @@ We introduced a new `Promise<T>` type that handles the completion side and expos
 ** remove `Future` write methods and it won't extend anymore `Handler<AsyncResult<T>>`
 ** remove `Verticle` `start` / `stop` methods with `Future<T>`
 
+== Context promises
+
+Until now `Promise` are created out of thin air and the corresponding future does not provide a predictable callback
+thread when used outside the event-loop model, when the future callback is set by another thread
+
+- before the promise resolution, the callback is executed on the promise resolver thread
+- after the promise resolution, the callback is executed on the current thread
+
+In Vert.x 4 we add context promises, i.e promise capturing a Vert.x context that allows to always execute the future
+callback on the context thread.
+
+Such promise are created from a `ContextInternal` and shall be used (at least initially) by the API implementations:
+
+```
+Promise<String> promise = context.promise();
+```
+
+When the promise is resolved, the future handler will be executed according to the current thread and context association
+
+* on the same context
+** on event-loop context
+*** on event-loop thread ⤇ execute handler on event-loop thread
+*** otherwise            ⤇ run handler on context (i.e resolving a promise in an execute blocking handler)
+** on worker thread
+*** on event-loop thread ⤇ should it ever happen ?
+*** on worker thread     ⤇ execute handler on worker thread
+* on event-loop thread   ⤇ execute handler on event-loop thread setting the context association (i.e resolving a promise from Netty callback)
+* otherwise              ⤇ run handler on context
+
+Handler failure are never be propagated to the caller, instead such failure is reported to the context promise.
+
+Future propagates the context on asynchronous operations such as `maop`, `compose`, `otherwise`, ...
+
 == Asynchronous API
-
-Existing future libraries (for comparison purpose)
-
-- JDeferred (http://jdeferred.org)
-- VAVR (https://www.vavr.io)
-- Guava (https://github.com/google/guava)
-- ParSeq (https://github.com/linkedin/parseq)
-- Java's `CompletionStage`
-- Netty's `Promise`/`Future`
-- Scala's `Future`
-
-The current Vert.x API is quite close to the VAVR API
 
 Issues to address:
 
@@ -197,6 +218,6 @@ fut.flatMap(function (res) {
 });
 ```
 
-== Open questions
+== Open questions / todo
 
-Todo.
+- multiple listeners per future
