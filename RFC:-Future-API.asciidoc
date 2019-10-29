@@ -20,7 +20,7 @@ Polyglot is affected since the new programming model needs to be translated into
 - Ruby, JS should have their model upgraded to a promise or keep the original wrapping?
 - Code translation needs to be adapted as well
 
-== Codegen model
+== Codegen model ☑️
 
 The `io.vertx.core.Future` type is used as asynchronous type. 
 
@@ -37,7 +37,7 @@ This choice has been made since method carrying an `Handler<AsyncResult<T>>` are
 * any method returning a `Future` with the same signature than a callback method with its last parameter is erased and does not appear in the codegen class model
 * other `Future` methods appear as regular methods
 
-== Asynchronous type
+== Asynchronous type ☑️
 
 Re-use the existing Vert.x `Future<T>`.
 
@@ -54,7 +54,7 @@ We introduced a new `Promise<T>` type that handles the completion side and expos
 ** remove `Future` write methods and it won't extend anymore `Handler<AsyncResult<T>>`
 ** remove `Verticle` `start` / `stop` methods with `Future<T>`
 
-== Context promises
+== Context promises ☑️
 
 Until now `Promise` are created out of thin air and the corresponding future does not provide a predictable callback
 thread when used outside the event-loop model, when the future callback is set by another thread
@@ -108,7 +108,7 @@ Possible names:
 - `whenCompleted`, `whenSucceeded`, `whenFailed`
 - etc...
 
-=== Remapping a future
+=== Remapping a future ☑️
 
 Extending the current `compose` operation:
 
@@ -122,7 +122,7 @@ Extending the current `compose` operation:
 
 ```
 
-=== Future flatMap
+=== Future flatMap ☑️
 
 Add a `flatMap(Function<T, Future<U>>)` delegating to `compose(Function<T, Future<U>>)`.
 
@@ -155,11 +155,11 @@ This looks asymetric, we could have instead
 - `succeed(T)` set the success completed state
 - `complete(Object)` set either failure (when Object is instance of Throwable) or success completed state 
 
-== Vert.x stack futurisation
+== Vert.x stack futurisation ☑️
 
 See this issue https://github.com/vert-x3/issues/issues/472
 
-== Polyglot aspect
+== Polyglot aspect ☑️
 
 JavaScript and Ruby will return a Vert.x Future when no callback is provided, e.g
 
@@ -221,3 +221,8 @@ fut.flatMap(function (res) {
 == Open questions / todo
 
 - multiple listeners per future
+- terminal operations
+- setHandler(Handler) case
+- CompletionStage handling
+- Promise succeed/complete operations
+- sticky event loop per non vertx thread
