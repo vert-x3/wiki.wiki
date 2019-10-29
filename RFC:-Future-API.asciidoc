@@ -223,6 +223,6 @@ fut.flatMap(function (res) {
 - multiple listeners per future
 - terminal operations
 - `setHandler(Handler)` case
-- CompletionStage handling
+- `CompletionStage` handling
 - Promise succeed/complete operations
 - sticky event loop per non vertx thread
