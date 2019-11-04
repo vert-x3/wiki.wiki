@@ -94,11 +94,12 @@ Issues to address:
 - Currently Vert.x future only supports a single handler, we want to support instead a list of listeners
 - API improvements
 
-=== Terminal operations
+=== Terminal operations ☑️
 
 `Future` operations that are pure events (they are fluent and won't return a new future), e.g
 
 - `onComplete(Handler<AsyncResult<T>>)` (currently `setHandler`)
+- `onComplete(Handler<T>, Handler<Throwable>)`
 - `onSuccess(Handler<T>)`
 - `onFailure(Handler<Throwable>)`
 
@@ -107,6 +108,10 @@ Possible names:
 - `onComplete`, `onSuccess`, `onFailure`
 - `whenCompleted`, `whenSucceeded`, `whenFailed`
 - etc...
+
+=== Multiple listeners ☑️
+
+Now the `Future` interface supports adding multiple listeners per future.
 
 === Remapping a future ☑️
 
@@ -220,9 +225,14 @@ fut.flatMap(function (res) {
 
 == Open questions / todo
 
-- multiple listeners per future
-- terminal operations
-- `setHandler(Handler)` case
-- `CompletionStage` handling
+- `setHandler(Handler)` case : deprecated 3.x , removal 4.y with y > 0 
+- `CompletionStage`
+  - `toCompletionStage()`
+  - `Future.fromCompletionStage(CompletionStage)` => delegate fully to CS
 - Promise succeed/complete operations
+- missing stuff ?
+- CompositeFuture behavior ...
+- Context extends Executor => runOnContext ... => see benefits (RxJava, CompletionStage async methods)
 - sticky event loop per non vertx thread
+
+
