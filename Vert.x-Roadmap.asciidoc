@@ -222,6 +222,17 @@ A new module in the vertx-infinispan project that provides a lightweight / simpl
 
 The new client API, which will be much closer to the original golang interface provided by Hashicorp. The current API will be marked as deprecated and deleted in the future.
 
+### Auth (4.0)
+
+#### Webauthn provider
+
+The Web Authentication API is an extension of the Credential Management API that enables strong authentication with public key cryptography, enabling passwordless authentication and/or secure second-factor authentication without SMS texts.
+
+#### JWT PSxxx
+
+Tokens with algorithms `PS256`, `PS384`, `PS512` are supported. Caveat, it requires JDK >= 11 as the required crypto support at the JDK level is only available on the last LTS release. If other crypto providers are installed (e.g.: BouncyCastle, then it should be possible to use it on older JDKs).
+
+
 ## Vert.x 3.8
 
 ### Future / Promise improvements
