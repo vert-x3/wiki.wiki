@@ -1,0 +1,21 @@
+# Vert.x 4 context model
+
+## Intro
+
+Vert.x 1 and 2 were designed to have component exclusively to be used from the event-loop thread: using an event-loop API from another thread was simply throwing an exception.
+
+Vert.x 3 has been simplified to allow being used from other threads, a thread can get a reference to a `WebSocket` and use it to write frames.
+
+## Problem
+
+Currently this model is still limited because the underlying component is pinned to an event-loop and most callbacks will be done on this event-loop. This is not an issue per se when the Vert.x model is used, however this is visible in some use cases, e.g sharing a client between several verticles: some client will naturally support it (e.g JDBC client, Mongo client) because they are not event-loop based and will use the calling context to piggy back the result, some will not like `HttpClient` because it is already associated with an event-loop (usually the event-loop of the Netty channel).
+
+## Goals
+
+- Vert.x 4 component can be used from other verticles
+- in the future we could extend Vert.x context to allow integration with other kind of contexts, e.g a worker context is already such kind of integration,  but it could be an integration with a specific framework using Vert.x
+
+## Proposal
+
+
+
