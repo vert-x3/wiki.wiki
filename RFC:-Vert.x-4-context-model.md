@@ -17,5 +17,19 @@ Currently this model is still limited because the underlying component is pinned
 
 ## Proposal
 
+Vert.x component should be upgraded so that they make the distinction between the resource context and the caller context.
 
+- Vert.x Core
+  - Vert.x HTTP client
+    - HTTP/1: HTTP connection is always bound to its creating context, however each HTTP stream (request/response) will have its own context
+    - HTTP/2
+    - WebSocket
+  - Vert.x HTTP server
+    - HTTP/1
+    - HTTP/2
+    - WebSocket
+  - Vert.x TCP client
+  - Vert.x TCP server
+- ☑️ Vert.x SQL Client
 
+NOTE: currently we have a similar situation with the SockJS handler with HTTP based transports (such as long polling). Such transport can reconnect and use a different event-loop that the initial one.
