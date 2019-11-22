@@ -19,6 +19,15 @@ Currently this model is still limited because the underlying component is pinned
 
 Vert.x component should be upgraded so that they make the distinction between the resource context and the caller context.
 
+- when the component is used within the same verticle, then it should work like before because the two contexts will be the same.
+- when the component is used from another context, then message passing will be done between the two event loops.
+
+Recently `ContextInternal` was added a `dispatch` method that will perform such task:
+- when used on the same event-loop this will be a handler call that associate the current thread with the context
+- otherwise it performs a `runOnContext` operation
+
+## Components
+
 - Vert.x Core
   - Vert.x HTTP client
     - HTTP/1: HTTP connection is always bound to its creating context, however each HTTP stream (request/response) will have its own context
@@ -31,5 +40,7 @@ Vert.x component should be upgraded so that they make the distinction between th
   - Vert.x TCP client
   - Vert.x TCP server
 - ☑️ Vert.x SQL Client
+
+There are more components, usually they should be easy to convert / check when they are not Netty based.
 
 NOTE: currently we have a similar situation with the SockJS handler with HTTP based transports (such as long polling). Such transport can reconnect and use a different event-loop that the initial one.
