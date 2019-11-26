@@ -215,7 +215,7 @@ The sync takes some time, so you will need to check later. The log should end wi
 
 # Homebrew
 
-Check https://github.com/Homebrew/brew/blob/master/share/doc/homebrew/Formula-Cookbook.md
+Check https://docs.brew.sh/Formula-Cookbook
 You need to have a fork of https://github.com/Homebrew/homebrew-core.
 
 ----
