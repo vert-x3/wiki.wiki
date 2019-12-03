@@ -33,7 +33,7 @@ Recently `ContextInternal` was added a `dispatch` method that will perform such 
     - ☑️ HTTP/1
     - ☑️ HTTP/2
     - ☑️ WebSocket
-  - ☑️ Vert.x HTTP server
+  - Vert.x HTTP server
     - ☑️ HTTP/1
     - ☑️ HTTP/2
     - ☑️ WebSocket
