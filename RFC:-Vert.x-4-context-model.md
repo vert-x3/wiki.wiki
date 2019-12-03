@@ -30,15 +30,13 @@ Recently `ContextInternal` was added a `dispatch` method that will perform such 
 
 - Vert.x Core
   - Vert.x HTTP client
-    - HTTP/1: HTTP connection is always bound to its creating context, however each HTTP stream (request/response) will have its own context
-    - HTTP/2
-    - WebSocket
-  - Vert.x HTTP server
-    - HTTP/1
-    - HTTP/2
-    - WebSocket
-  - Vert.x TCP client
-  - Vert.x TCP server
+    - ☑️ HTTP/1
+    - ☑️ HTTP/2
+    - ☑️ WebSocket
+  - ☑️ Vert.x HTTP server
+    - ☑️ HTTP/1
+    - ☑️ HTTP/2
+    - ☑️ WebSocket
 - ☑️ Vert.x SQL Client
 
 There are more components, usually they should be easy to convert / check when they are not Netty based.
