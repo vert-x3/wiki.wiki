@@ -64,15 +64,17 @@ The project lead has the power to resolve disputes and determine direction if co
 * Redis Client - Paulo Lopes
 * MySQL/PostgreSQL client - Jochen Mader
 * Consul client - Ruslan Sennov
+* SQL Client - Julien Viet
 
 ## Integration
 
-* SMTP Client - Alex Lehmann
+* SMTP Client - Alex Lehmann, Lin Gao
 * JCA Adaptor - Stefano Maestri
 * Camel bridge - Claus Ibsen
 * AMQP bridge - Robbie Gemmell
 * Vert.x Proton - Robbie Gemmell
 * Vert.x RabbitMQ Client - Pavel Drankov, Guillaume Charhon
+* AMQP Client - Clement Escoffier
 
 ## Auth
 
@@ -87,7 +89,7 @@ The project lead has the power to resolve disputes and determine direction if co
 ## Metrics
 
 * DropWizard Metrics - Julien Viet
-* Hawkular Metrics - Thomas Segismont
+* Micrometer Metrics - Joel Takvorian
 
 ## Testing
 
