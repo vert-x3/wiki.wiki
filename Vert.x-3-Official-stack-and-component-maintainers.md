@@ -64,7 +64,7 @@ The project lead has the power to resolve disputes and determine direction if co
 * Redis Client - Paulo Lopes
 * MySQL/PostgreSQL client - Jochen Mader
 * Consul client - Ruslan Sennov
-* SQL Client - Julien Viet
+* SQL Client - Julien Viet - Billy Yuan - Andy Guibert
 
 ## Integration
 
