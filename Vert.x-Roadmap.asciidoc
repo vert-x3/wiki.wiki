@@ -195,14 +195,14 @@ In Vert.x 3.x, the `GroovyVerticle` class for base verticles has been deprecated
 
 List of project dropped after 3.x
 
-- vertx-rx-js
-- vertx-rx-groovy
-- vertx-mysql-postgres-client
-- vertx-jca
+- vertx-rx-js: replaced by ES4X
+- vertx-rx-groovy: no value
+- vertx-mysql-postgres-client: replace SQL client
+- vertx-jca: no value
 - vertx-embedded-mongo-db: provides a way to start / stop mongo embedded as a vertx service, it is not really needed and worth to support
 - vertx-client-services: in practice client services (Mongo, Consul and Mail) are not much used and instead people use clients
-- vertx-lang-ceylon
-- vertx-amqp-bridge
+- vertx-lang-ceylon: no value
+- vertx-amqp-bridge: replaced by AMQP client
 - vertx-camel-bridge (TBD)
 - vertx-maven-service-factory (TBD)
 - vertx-service-factory (TBD)
