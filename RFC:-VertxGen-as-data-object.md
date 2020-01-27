@@ -11,15 +11,17 @@ Allowing such types to be convertible to JSON would enable:
 
 ## Proposed changes
 
+### Codegen
+
 Transform `DataObjectTypeInfo` type to `DataObjectInfo`, this class is not anymore part of the `TypeInfo` hierarchy and instead becomes a field of `ClassTypeInfo`.
 
 `@DataObject` annotated interfaces providing a static `fromJson` method are recognised as equivalent of the `JsonObject` constructor in `@DataObject` classes.
 
 `@DataObject` `toJson` and `fromJson` method can define any JSON type (i.e `JsonObject`, `String`, etc...).
 
-Update the service proxy and data object generators to handle such types.
+### Generators
 
-## Changes
+Update the service proxy and data object generators to handle such types.
 
 ### Buffer
 
@@ -34,3 +36,11 @@ Proposal is to provide a new `mapToJson()` method that does the same and use `to
 5. `fromJson(String s)` transforms a B64 encoded string to a buffer 
 
 1+2+3 will also be handled in Vert.x 3.x as part of the deprecation cycle.
+
+### MultiMap
+
+Annotated as `@DataObject`
+
+### SocketAddress
+
+Annotated as `@DataObject`
