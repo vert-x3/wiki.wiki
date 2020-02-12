@@ -144,9 +144,7 @@
 |vertx-zookeeper
 | *todo*
 | *todo*
-| *todo*
 |vertx-ignite
-| *todo*
 | *todo*
 | *todo*
 |vertx-stack
