@@ -152,24 +152,18 @@
 | image:https://travis-ci.org/vert-x3/vertx-stack.svg?branch=3.9["Build Status",link="https://travis-ci.org/vert-x3/vertx-stack"]
 |vertx-amqp-client
 | image:https://travis-ci.org/vert-x3/vertx-amqp-client.svg?branch=master["Build Status",link="https://travis-ci.org/vert-x3/vertx-amqp-client"]
-|
 | image:https://travis-ci.org/vert-x3/vertx-amqp-client.svg?branch=3.9["Build Status",link="https://travis-ci.org/vert-x3/vertx-amqp-client"]
 |vertx-amqp-bridge
-|
 | image:https://travis-ci.org/vert-x3/vertx-amqp-bridge.svg?branch=3.9["Build Status",link="https://travis-ci.org/vert-x3/vertx-amqp-bridge"]
 |vertx-embedded-mongo-db
-|
 | image:https://travis-ci.org/vert-x3/vertx-embedded-mongo-db.svg?branch=3.7["Build Status",link="https://travis-ci.org/vert-x3/vertx-embedded-mongo-db"]
 | image:https://travis-ci.org/vert-x3/vertx-embedded-mongo-db.svg?branch=3.9["Build Status",link="https://travis-ci.org/vert-x3/vertx-embedded-mongo-db"]
 |vertx-client-services
-|
 | image:https://travis-ci.org/vert-x3/vertx-client-services.svg?branch=3.9["Build Status",link="https://travis-ci.org/vert-x3/vertx-client-services"]
 |vertx-mysql-postgresql-client
-|
 | image:https://travis-ci.org/vert-x3/vertx-mysql-postgresql-client.svg?branch=3.7["Build Status",link="https://travis-ci.org/vert-x3/vertx-mysql-postgresql-client"]
 | image:https://travis-ci.org/vert-x3/vertx-mysql-postgresql-client.svg?branch=3.9["Build Status",link="https://travis-ci.org/vert-x3/vertx-mysql-postgresql-client"]
 |vertx-jca
-|
 | image:https://travis-ci.org/vert-x3/vertx-jca.svg?branch=3.9["Build Status",link="https://travis-ci.org/vert-x3/vertx-jca"]
 
 |===
