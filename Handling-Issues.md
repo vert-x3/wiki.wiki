@@ -21,9 +21,3 @@ You can browse all non Vert.x core issues for Vert.x 2.x or Vert.x 3 using the G
 [Issues for Vert.x 2](https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3Avert-x+)
 
 [Issues for Vert.x 3](https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3Avert-x3+)
-
-Alternatively (*recommended*), you can use waffle.io to manage issues. This has a nice interface and allows you to manage issues across all repositories at once:
-
-[Waffle.io for Vert.x 3](https://waffle.io/vert-x3/vertx-stack)
-
-[Waffle.io for Vert.x 2](https://waffle.io/eclipse/vert.x)
