@@ -1,5 +1,3 @@
-# Service Proxy refactoring & support other encoding/decoding mechanisms
-
 This project is composed by two phases:
 
 * Refactor the code generation logic inside [vertx-service-proxy](https://github.com/vert-x3/vertx-service-proxy) module
