@@ -27,7 +27,10 @@ String action = msg.headers().get("action");
 JsonObject body = msg.body();
 switch (action) {
   case "foo":
-    service.foo(MyMapper.readUUID(body.get("uuid)), MyMapper.readZonedDateTime(body.get("time")));
+    service.foo(
+      MyMapper.readUUID(body.get("uuid")),
+      MyMapper.readZonedDateTime(body.get("time"))
+    );
 }
 ``` 
 
