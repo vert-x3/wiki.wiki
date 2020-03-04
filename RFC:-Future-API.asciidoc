@@ -1,6 +1,6 @@
 == Intro
 
-Migrate Vert.x to expose a future like API compatible with Java `CompletionStage<T>` type.
+Migrate Vert.x to expose a future like API compatible.
 
 The API will expose dual future/callback style.
 
@@ -103,11 +103,7 @@ Issues to address:
 - `onSuccess(Handler<T>)`
 - `onFailure(Handler<Throwable>)`
 
-Possible names:
-
-- `onComplete`, `onSuccess`, `onFailure`
-- `whenCompleted`, `whenSucceeded`, `whenFailed`
-- etc...
+The existing `setHandler` will be deprecated in 3.9.0 and removed in 4.0.
 
 === Multiple listeners ☑️
 
@@ -144,6 +140,13 @@ default <U> Future<U> flatMap(Function<T, Future<U>> mapper) {
 ```
 
 The `flatMap` operation is the common name used for such operation.
+
+=== CompletionStage interrop
+
+Two operations helping out interactions with `CompletionStage`:
+
+- `Future#toCompletionStage()`
+- `Future#fromCompletionStage(CompletionStage stage)`
 
 === Promise API improvements
 
@@ -182,15 +185,15 @@ Here is an example of code translation from Java:
 ```java
 Future<String> fut = methodThatReturnsAFutureOfString();
 
-fut.whenSuccess(s -> {
+fut.onSuccess(s -> {
   System.out.println("Got the string " + s);
-}).whenFailure(err -> {
+}).onFailure(err -> {
   err.printStackTrace();
 });
 
 fut
   .flatMap(res -> Future.failedFuture("fail it anyway"))
-  .whenComplete(ar -> {
+  .onComplete(ar -> {
     if (ar.succeeded()) {
       System.out.println("Got the string " + ar.result());
     } else {
@@ -206,15 +209,15 @@ var Future = require("vertx-js/future");
 
 var fut = methodThatReturnsAFutureOfString();
 
-fut.whenSuccess(function (s) {
+fut.onSuccess(function (s) {
   console.log("Got the string " + s);
-}).whenFailure(function (err) {
+}).onFailure(function (err) {
   err.printStackTrace();
 });
 
 fut.flatMap(function (res) {
   Future.failedFuture("fail it anyway");
-}).whenComplete(function (ar, ar_err) {
+}).onComplete(function (ar, ar_err) {
   if (ar_err == null) {
     console.log("Got the string " + ar);
   } else {
@@ -225,10 +228,6 @@ fut.flatMap(function (res) {
 
 == Open questions / todo
 
-- `setHandler(Handler)` case : deprecated 3.x , removal 4.y with y > 0 
-- `CompletionStage`
-  - `toCompletionStage()`
-  - `Future.fromCompletionStage(CompletionStage)` => delegate fully to CS
 - Promise succeed/complete operations
 - missing stuff ?
 - CompositeFuture behavior ...
