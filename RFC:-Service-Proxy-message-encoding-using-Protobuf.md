@@ -6,14 +6,14 @@
 
 ## Non-Goals
 
-* Don't do breaking changes the actual features of service proxy, nor the features shared with web-api-service module (which should be refactored accordingly with the changes in service-proxy module)
 * Support other encodings as hard dependencies of vertx-service-proxy
 * Allow the service interfaces with non valid Vert.x JSON types to be used in conjunction with `@VertxGen` and `vertx-lang-js` and `vertx-lang-ruby`
 * Allow the same `*Handler` and/or the same `*EBProxy` to handle two different encodings at same time
 
 ## Requirements
 
-
+* Don't do breaking changes the actual features of service proxy, nor the features shared with web-api-service module (which should be refactored accordingly with the changes in service-proxy module)
+* protobuf encoding must be an opt-in feature
 
 ## Decouple the encoding/decoding code generation in order to support other encodings than JSON
 
