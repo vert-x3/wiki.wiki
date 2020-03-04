@@ -141,7 +141,7 @@ default <U> Future<U> flatMap(Function<T, Future<U>> mapper) {
 
 The `flatMap` operation is the common name used for such operation.
 
-=== CompletionStage interrop
+=== CompletionStage interop
 
 Two operations helping out interactions with `CompletionStage`:
 
