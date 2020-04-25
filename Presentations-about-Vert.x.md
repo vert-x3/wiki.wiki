@@ -36,3 +36,6 @@
 * 26/06/15 - Bartek Zdanowski - JBCN Conf - https://speakerdeck.com/zdanek/vert-dot-x-3-high-performance-polyglot-application-platform
 * 10/11/15 - Clement Escoffier/Paulo Lopes - Devoxx BE - https://www.youtube.com/watch?v=vC1EdeBZl7M
 * 12/11/15 - Clement Escoffier/Paulo Lopes - Devoxx BE - https://www.youtube.com/watch?v=qL5BGHPXrac
+
+
+
