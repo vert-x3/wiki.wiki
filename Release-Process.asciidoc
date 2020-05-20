@@ -225,7 +225,8 @@ cd $(brew --repo homebrew/core)
 git checkout -b vertx-$VERSION # vertx-3.3.1
 open Formula/vert.x.rb
 # Set the location, filename and hash
-# Get these details from https://bintray.com/vertx/downloads/distribution/VERSION
+# Get these details from bintray.com
+open https://bintray.com/vertx/downloads/distribution/$VERSION
 # Save the file
 brew uninstall vert.x
 brew install --verbose --debug vert.x
@@ -243,7 +244,7 @@ Update the vert.x formula to 3.3.1.
 Push the branch to your fork:
 
 ----
-git push git@github.com:cescoffier/homebrew-core.git vertx-3.3.1
+git push git@github.com:$(whoami)/homebrew-core.git vertx-$VERSION
 ----
 
 And then open a PR. The PR message must check all the items (check you did them before). Keep the log message.
