@@ -222,8 +222,8 @@ You need to have a fork of https://github.com/Homebrew/homebrew-core.
 brew update
 brew upgrade
 cd $(brew --repo homebrew/core)
-git checkout -b vertx-VERSION # vertx-3.3.1
-atom Formula/vert.x.rb
+git checkout -b vertx-$VERSION # vertx-3.3.1
+open Formula/vert.x.rb
 # Set the location, filename and hash
 # Get these details from https://bintray.com/vertx/downloads/distribution/VERSION
 # Save the file
