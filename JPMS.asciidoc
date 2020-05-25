@@ -5,6 +5,10 @@ Vert.x 4.0 enhances its JPMS support in order to ease the creation of modular ap
 
 ## Automatic module names
 
+Here is the list of automatic module names currently in the Vert.x 4.0 stack.
+
+Most artifacts are a module but some are not for specific reasons
+
 [%header,%autowidth]
 |===
 |artifact name|module name
@@ -13,8 +17,6 @@ Vert.x 4.0 enhances its JPMS support in order to ease the creation of modular ap
 |io.vertx.core
 |vertx-codegen
 |io.vertx.codegen
-
-2+^.^|*Web*
 
 |vertx-web
 |io.vertx.web
@@ -36,8 +38,6 @@ Vert.x 4.0 enhances its JPMS support in order to ease the creation of modular ap
 |io.vertx.web.graphql
 |vertx-web-sstore-*
 |io.vertx.web.sstore.*
-
-2+|*Clients*
 
 |vertx-mongo-client
 |io.vertx.client.mongo
@@ -183,13 +183,5 @@ Vert.x 4.0 enhances its JPMS support in order to ease the creation of modular ap
 |io.vertx.auth.sql
 |vertx-auth-webauthn
 |io.vertx.auth.webauthn
-
-
-
-
-
-
-
-
 
 |===
