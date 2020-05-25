@@ -5,7 +5,7 @@ Vert.x 4.0 enhances its JPMS support in order to ease the creation of modular ap
 
 ## Automatic module names
 
-[%header,format=dsv,width=50%]
+[%header,%autowidth,format=dsv]
 |===
 artifact name:module name
 
