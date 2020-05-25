@@ -179,8 +179,8 @@ Most artifacts are a module but some are not for specific reasons
 |io.vertx.auth.htdigest
 |vertx-auth-htpasswd
 |io.vertx.auth.htpasswd
-|vertx-auth-sql
-|io.vertx.auth.sql
+|vertx-auth-sql-client
+|io.vertx.auth.sqlclient
 |vertx-auth-webauthn
 |io.vertx.auth.webauthn
 
