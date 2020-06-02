@@ -9,14 +9,14 @@ E.g.
 `io.vertx:vertx-lang-js:1.0`
 `io.vertx:vertx-lang-groovy:1.0`
 
-## For service implementations:
+## For client implementations:
 
-`io.vertx:vertx-{name}-service:version`
+`io.vertx:vertx-{name}-client:version`
 
 E.g.
 
-`io.vertx:vertx-mongo-service:1.0`
-`io.vertx:vertx-jdbc-service:1.0`
+`io.vertx:vertx-mongo-client:1.0`
+`io.vertx:vertx-jdbc-client:1.0`
 
 ## For others:
 
