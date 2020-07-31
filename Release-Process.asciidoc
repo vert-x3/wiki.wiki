@@ -26,6 +26,13 @@ Check the different report in `target/report-it` to see the failing examples.
 
 Also run the example on a windows machine (same command).
 
+## Vert.x in Action examples
+
+Check that these compile:
+
+* 4.x.y https://github.com/jponge/vertx-in-action
+* 3.9.x https://github.com/jponge/qa-via-examples
+
 ## Technical requirements
 
 * Install the releaser plugin from https://github.com/vietj/releaser-maven-plugin if you don't have it
