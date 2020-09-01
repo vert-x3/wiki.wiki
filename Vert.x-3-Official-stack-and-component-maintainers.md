@@ -152,12 +152,12 @@ The project lead has the power to resolve disputes and determine direction if co
 * Groovy - Julien Viet
 * Scala - Jochen Mader
 * Kotlin - Guido Pio Mariotti, Sergey Mashkov
-* Python - Jordan Halterman
-* Ceylon - Stephane Epardaud
 
 ## Retired components
 
 * JGroups Cluster Manager
+* Python
+* Ceylon
 
 ## Retired contributors
 
