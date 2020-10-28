@@ -172,7 +172,7 @@ docker run vertx/vertx3-exec version
 # Check version
 ```
 
-# NPM and WebJars
+# NPM
 
 **This step requires that artifacts are published on Maven Central**.
 
@@ -182,7 +182,6 @@ You need to have valid credentials. Create them using: `npm adduser`. Once added
 
 **NPM artifacts:**
 
-* https://www.npmjs.com/package/vertx3-eventbus-client
 * https://www.npmjs.com/package/vertx3-min
 * https://www.npmjs.com/package/vertx3-full
 
@@ -191,34 +190,6 @@ To deploy the npm to the npmjs registry:
 1. Checkout the released tag in vertx-stack
 2. `cd stack-npm`
 3. Run npm build and deployment using: `mvn clean deploy -Pdeploy-npm`
-
-**Bower**
-
-* https://github.com/vert-x3/vertx-bus-bower
-
-----
-export VERSION=enter-version
-git clone git@github.com:vert-x3/vertx-bus-bower.git
-cd vertx-bus-bower
-# Edit the pom.xml file to set the project version and 2 variables to $VERSION
-mvn clean package
-git add bower.json vertx-eventbus.js pom.xml
-git commit -m "update version to $VERSION"
-git tag -a $VERSION -m "tag for version $VERSION"
-git push origin --tags master
-----
-
-**WebJar**
-
-1. Go to https://www.webjars.org/
-2. Click on _Add a webjar_
-3. In the dialog, select `NPM` as WebJar Type
-4. Enter `vertx3-eventbus-client` in the NPM name text area
-4. Select the new version
-5. Click on _Deploy_
-6. Wait and check log
-
-The sync takes some time, so you will need to check later. The log should end with "Syncing to Maven Central (this could take a while)" - or something similar.
 
 # Homebrew
 
