@@ -55,8 +55,8 @@
 | image:https://travis-ci.org/vert-x3/vertx-auth.svg?branch=master["Build Status",link="https://travis-ci.org/vert-x3/vertx-auth"]
 | image:https://travis-ci.org/vert-x3/vertx-auth.svg?branch=3.9["Build Status",link="https://travis-ci.org/vert-x3/vertx-auth"]
 |vertx-grpc
-| image:https://travis-ci.org/vert-x3/vertx-grpc.svg?branch=master["Build Status",link="https://travis-ci.org/vert-x3/vertx-grpc"]
-| image:https://travis-ci.org/vert-x3/vertx-grpc.svg?branch=3.9["Build Status",link="https://travis-ci.org/vert-x3/vertx-grpc"]
+| image:https://github.com/vert-x3/vertx-grpc/workflows/CI/badge.svg?branch=master["Build Status",link="https://github.com/vert-x3/vertx-grpc"]
+| image:https://github.com/vert-x3/vertx-grpc/workflows/CI/badge.svg?branch=3.9["Build Status",link="https://github.com/vert-x3/vertx-grpc"]
 |vertx-consul-client
 | image:https://travis-ci.org/vert-x3/vertx-consul-client.svg?branch=master["Build Status",link="https://travis-ci.org/vert-x3/vertx-consul-client"]
 | image:https://travis-ci.org/vert-x3/vertx-consul-client.svg?branch=3.9["Build Status",link="https://travis-ci.org/vert-x3/vertx-consul-client"]
