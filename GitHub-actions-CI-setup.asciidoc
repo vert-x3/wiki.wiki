@@ -12,6 +12,12 @@ todo
 
 todo
 
+== Testing actions
+
+To troubleshot or experiment with GitHub Actions CI, you should use them in your own repository fork instead of the Vert.x repository.
+
+Vert.x CI GitHub actions are designed to be used in repository forks, all you need to do is enable GitHub actions.
+
 == Deploying snapshots
 
 todo
