@@ -1,4 +1,4 @@
-IMPORTANT: due to the decreasing QoS of Travis CI for open source project, the CI is migrated to [[GitHub actions CI setup]]
+IMPORTANT: due to the decreasing QoS of Travis CI for open source project, the CI is migrated to https://github.com/vert-x3/wiki/wiki/GitHub-actions-CI-setup[GitHub actions]
 
 = Vert.x Travis CI setup
 
