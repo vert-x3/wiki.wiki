@@ -1,3 +1,5 @@
+IMPORTANT: due to the decreasing QoS of Travis CI for open source project, the CI is migrated to [[GitHub actions CI setup]]
+
 = Vert.x Travis CI setup
 
 == How to add a new project?
