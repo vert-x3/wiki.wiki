@@ -61,6 +61,7 @@ Both setters "seem" to attempt to achieve the same result, but for the sake of t
 
   /**
    * @deprecated Use {@link #setTrustStoreOptions(KeystoreOptions)} instead.
+   */
   @Override
   @Deprecated
   public NetClientOptions setPfxTrustOptions(PfxOptions options) {
