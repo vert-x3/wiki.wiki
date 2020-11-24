@@ -35,6 +35,7 @@
 * [[RFC:-context-tracing|Context tracing]]
 * [[RFC:-Stream-pipe-API|Stream pipe API]]
 * [[RFC:-Service-Proxy-Protobuf-support|Service Proxy Protobuf support]] 
+* [[RFC:-Allow-any-kind-of-keystore-in-vert.x-core|Allow any kind of keystore in vert.x core]]
 
 == Technical notes ==
 
