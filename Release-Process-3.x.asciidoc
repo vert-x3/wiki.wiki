@@ -259,28 +259,6 @@ The PR is going to be checked automatically, so monitor it.
 
 # Starter projects
 
-Update vert.x version in:
-
-* https://github.com/vert-x3/vertx-cli-starter
-
-1. Open project
-2. In the `vertx-stack.json` file, update version and align tc native version
-3. From root launch: `./vertx.sh resolve`
-4. `rm vertx/.stack-manager-cache.json`
-5. `git add -A`
-6. `git commit -m "update vert.x version to $VERSION"`
-7. `git tag $VERSION`
-8. `git push origin master --tag`
-
-* https://github.com/vert-x3/vertx-maven-starter
-* https://github.com/vert-x3/vertx-gradle-starter
-
-1. In both project, update the vert.x version
-2. `git add -A`
-3. `git commit -m "update vert.x version to $VERSION"`
-4. `git tag $VERSION`
-5. `git push origin master --tag`
-
 * https://github.com/vert-x3/vertx-starter
 
 1. Change supported versions and verify stack definitions in `master`
