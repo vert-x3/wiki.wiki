@@ -172,25 +172,6 @@ docker run vertx/vertx3-exec version
 # Check version
 ```
 
-# NPM
-
-**This step requires that artifacts are published on Maven Central**.
-
-You need to have valid credentials. Create them using: `npm adduser`. Once added, ask the project maintainer to add you as collaborator.
-
-**You need NPM credential and be a collaborator on the different projects.**
-
-**NPM artifacts:**
-
-* https://www.npmjs.com/package/vertx3-min
-* https://www.npmjs.com/package/vertx3-full
-
-To deploy the npm to the npmjs registry:
-
-1. Checkout the released tag in vertx-stack
-2. `cd stack-npm`
-3. Run npm build and deployment using: `mvn clean deploy -Pdeploy-npm`
-
 # Homebrew
 
 Check https://docs.brew.sh/Formula-Cookbook
