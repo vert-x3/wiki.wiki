@@ -1,9 +1,9 @@
 _This page presents the Vert.x Stack release process. It's presented as an ordered checklist._
 
 
-# Prerequisites
+## Prerequisites
 
-## Stack
+### Stack
 
 * Decide which component are going to be released and be part of the stack
 * For every new components:
@@ -14,7 +14,7 @@ _This page presents the Vert.x Stack release process. It's presented as an order
 
 Be sure that everything need to be pushed before doing anything else.
 
-## Examples
+### Examples
 
 ----
 git clone https://github.com/cescoffier/vertx-examples-it.git
@@ -26,24 +26,24 @@ Check the different report in `target/report-it` to see the failing examples.
 
 Also run the example on a windows machine (same command).
 
-## Vert.x in Action examples
+### Vert.x in Action examples
 
 Check that these compile:
 
 * 4.x.y https://github.com/jponge/vertx-in-action
 * 3.9.x https://github.com/jponge/qa-via-examples
 
-## Technical requirements
+### Technical requirements
 
 * Install the releaser plugin from https://github.com/vietj/releaser-maven-plugin if you don't have it
 
 NOTE: In this document _${version}_ denotes the release version, while _${newVersion} is the `SNAPSHOT` version succeeding the release.
 
-# Eclipse Release Preparation
+## Eclipse Release Preparation
 
-# Maven Release Process
+## Maven Release Process
 
-## vert.x dependencies
+### vert.x dependencies
 
 ----
 git clone https://githu.com/vert-x3/vertx-dependencies
@@ -56,7 +56,7 @@ git commit -m "Releasing ${version}"
 git tag ${version}
 ----
 
-## Deploy stack projects
+### Deploy stack projects
 
 ----
 git clone git@github.com:vietj/vertx-aggregator.git
@@ -70,13 +70,13 @@ mvn io.vertx:releaser-maven-plugin:apply
 mvn clean install -DskipTests
 ----
 
-## Deploy stack components
+### Deploy stack components
 
 ----
 mvn deploy -Psonatype-oss-release -Dgpg.passphrase="my pass phrase" -DskipTests
 ----
 
-## Deploy Scala stack
+### Deploy Scala stack
 
 ----
 git clone git@github.com:vert-x3/vertx-lang-scala.git
@@ -99,7 +99,7 @@ mvn deploy -Psonatype-oss-release -Dgpg.passphrase="my pass phrase" -DskipTests
 
 Now this is staged on Nexus
 
-## Cut the release
+### Cut the release
 
 When we are sure everything is ok (Nexus checked, components checked, ...), we can commit all components, this performs a git commit on all modules with the message `Releasing ${version}`
 
@@ -115,7 +115,7 @@ mvn io.vertx:releaser-maven-plugin:tag
 
 This adds the tag ${version} to each module
 
-## Switch back to dependencies
+### Switch back to dependencies
 
 Edit the root `pom.xml` and change the vertx-dependencies to `${newVersion}` in the releaser plugin and perform
 
@@ -132,7 +132,7 @@ sh push.sh
 
 **And also for vertx-dependencies and Scala stack of course.**
 
-# Web Site
+## Web Site
 
 1. Check out the website repository (https://github.com/vert-x3/vertx-web-site).
 2. Edit the main pom.xml file to update the project version, and the `vertx.version` and `vertx.docs.version` variables
@@ -143,7 +143,7 @@ sh push.sh
 7. If everything is fine, push your changes and deploy the website (`mvn clean install site-deploy`)
 
 
-# Docker
+## Docker
 
 **This step requires that artifacts are published on Maven Central**.
 
@@ -172,7 +172,7 @@ docker run vertx/vertx3-exec version
 # Check version
 ```
 
-# Homebrew
+## Homebrew
 
 Check https://docs.brew.sh/Formula-Cookbook
 You need to have a fork of https://github.com/Homebrew/homebrew-core.
@@ -209,7 +209,7 @@ git push git@github.com:$(whoami)/homebrew-core.git vertx-$VERSION
 And then open a PR. The PR message must check all the items (check you did them before). Keep the log message.
 The PR is going to be checked automatically, so monitor it.
 
-# Starter projects
+## Starter projects
 
 Update vert.x version in:
 
@@ -227,7 +227,7 @@ Update vert.x version in:
 1. Change supported versions and verify stack definitions in `master`
 2. https://github.com/vert-x3/vertx-starter#releasing[Release] the starter or cherry-pick the changes to the `prod` branch
 
-# Eclipse Che stack
+## Eclipse Che stack
 
 * Fork https://github.com/eclipse/che-dockerfiles
 * Edit `recipes/centos_vertx/Dockerfile` to update the version
