@@ -174,46 +174,20 @@ docker run vertx/vertx3-exec version
 
 # NPM and WebJars
 
-**This step requires that artifacts are published on Maven Central**.
+**This step is not required anymore as the artifacts are now versioned independently**
 
-You need to have valid credentials. Create them using: `npm adduser`. Once added, ask the project maintainer to add you as collaborator.
+**NPM artifact:**
 
-**You need NPM credential and be a collaborator on the different projects.**
-
-**NPM artifacts:**
-
-* https://www.npmjs.com/package/vertx3-eventbus-client
-* https://www.npmjs.com/package/vertx3-min
-* https://www.npmjs.com/package/vertx3-full
-
-To deploy the npm to the npmjs registry:
-
-1. Checkout the released tag in vertx-stack
-2. `cd stack-npm`
-3. Run npm build and deployment using: `mvn clean deploy -Pdeploy-npm`
-
-**Bower**
-
-* https://github.com/vert-x3/vertx-bus-bower
-
-----
-export VERSION=enter-version
-git clone git@github.com:vert-x3/vertx-bus-bower.git
-cd vertx-bus-bower
-# Edit the pom.xml file to set the project version and 2 variables to $VERSION
-mvn clean package
-git add bower.json vertx-eventbus.js pom.xml
-git commit -m "update version to $VERSION"
-git tag -a $VERSION -m "tag for version $VERSION"
-git push origin --tags master
-----
+* https://www.npmjs.com/package/@vertx/eventbus-bridge-client.js
 
 **WebJar**
+
+**This step is only needed IF the package above version ever changes from 1.0.0**
 
 1. Go to https://www.webjars.org/
 2. Click on _Add a webjar_
 3. In the dialog, select `NPM` as WebJar Type
-4. Enter `vertx3-eventbus-client` in the NPM name text area
+4. Enter `@vertx/eventbus-bridge-client.js` in the NPM name text area
 4. Select the new version
 5. Click on _Deploy_
 6. Wait and check log
