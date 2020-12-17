@@ -18,6 +18,7 @@ The HTTP client pool has a few limitations that we need to circumvent:
 - The pool can use several event loops and distribute the load among them
 - SQL pool and Mail client pool reuse the pool
 - Acquisition timeout
+
 ## Non goals
 
 Not identified for now
@@ -25,3 +26,9 @@ Not identified for now
 ## Implementation
 
 todo.
+
+## Resources
+
+A few useful resources to read that impact this effort:
+
+- https://github.com/eclipse-vertx/vert.x/issues/2773
