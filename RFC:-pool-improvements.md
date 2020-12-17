@@ -15,9 +15,9 @@ The HTTP client pool has a few limitations that we need to circumvent:
 
 ## Goals
 
-- the pool can use several event loops and distribute the load among them
+- The pool can use several event loops and distribute the load among them
 - SQL pool and Mail client pool reuse the pool
-
+- Acquisition timeout
 ## Non goals
 
 Not identified for now
