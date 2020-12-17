@@ -31,4 +31,5 @@ todo.
 
 A few useful resources to read that impact this effort:
 
-- https://github.com/eclipse-vertx/vert.x/issues/2773
+- [Pool Javadoc](https://github.com/eclipse-vertx/vert.x/blob/master/src/main/java/io/vertx/core/net/impl/clientconnection/Pool.java#L25)
+- [Connection racy delivery bug fix]https://github.com/eclipse-vertx/vert.x/issues/2773
