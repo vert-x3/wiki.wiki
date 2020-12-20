@@ -23,6 +23,10 @@ The HTTP client pool has a few limitations that we need to circumvent:
 
 Not identified for now
 
+## Notes
+
+- the pool should perform a best effort to provide a connection with the same event loop thread whenever possible to deliver the event directly
+
 ## Implementation
 
 todo.
