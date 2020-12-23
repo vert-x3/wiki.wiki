@@ -15,17 +15,15 @@ The HTTP client pool has a few limitations that we need to circumvent:
 
 ## Goals
 
-- The pool can use several event loops and distribute the load among them
-- SQL pool and Mail client pool reuse the pool
+- The pool can use several event loops (the current pool uses a single event loop)
+- The client can specify an event loop to use and the pool should do a best effort to use it but does not have to
+- The pool can handle connections with a configurable concurrency, i.e the same connection can be borrowed multiple times from the pool
 - Acquisition timeout
+- SQL pool and Mail client pool reuse the pool
 
 ## Non goals
 
 Not identified for now
-
-## Notes
-
-- the pool should perform a best effort to provide a connection with the same event loop thread whenever possible to deliver the event directly
 
 ## Implementation
 
