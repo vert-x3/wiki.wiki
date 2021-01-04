@@ -15,7 +15,7 @@ The HTTP client pool has a few limitations that we need to circumvent:
 
 ## Goals
 
-- The pool can use several event loops (the current pool uses a single event loop)
+- The pool can use multiple event loops (the current pool uses a single event loop)
 - The client can specify an event loop to use and the pool should do a best effort to use it but does not have to
 - The pool can handle connections with a configurable concurrency, i.e the same connection can be borrowed multiple times from the pool
 - Acquisition timeout
@@ -27,7 +27,7 @@ Not identified for now
 
 ## Implementation
 
-todo.
+WIP https://github.com/eclipse-vertx/vert.x/pull/3731
 
 ## Resources
 
