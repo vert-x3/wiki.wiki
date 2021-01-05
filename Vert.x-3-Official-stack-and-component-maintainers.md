@@ -153,10 +153,6 @@ The project lead has the power to resolve disputes and determine direction if co
 * Scala - Jochen Mader
 * Kotlin - Guido Pio Mariotti, Sergey Mashkov
 
-## OSGi (all modules)
-
-Jelle Nellis
-
 ## Retired components
 
 * JGroups Cluster Manager
