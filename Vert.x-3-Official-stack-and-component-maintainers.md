@@ -100,7 +100,7 @@ The project lead has the power to resolve disputes and determine direction if co
 
 * Hazelcast Cluster Manager - Thomas Segismont
 * Zookeeper Cluster Manager - Stream Liu
-* Apache Ignite Cluster Manager - Andrey Gura
+* Apache Ignite Cluster Manager - Lukas Prettenthaler
 * Infinispan Cluster Manager - Thomas Segismont
 
 # IOT
@@ -152,6 +152,10 @@ The project lead has the power to resolve disputes and determine direction if co
 * Groovy - Julien Viet
 * Scala - Jochen Mader
 * Kotlin - Guido Pio Mariotti, Sergey Mashkov
+
+## OSGi (all modules)
+
+Jelle Nellis
 
 ## Retired components
 
