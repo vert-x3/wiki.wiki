@@ -49,6 +49,7 @@ Example with HTTP/1 max pool size = 5 and HTTP/2 max pool size = 1:
 - client connects to create an HTTP/2 connection, weight => 0
 - server establishes an HTTP/2 connections
 
+
 - client connects to create an HTTP/2 connection, weight => 0
 - server establishes an HTTP/2 connections, weight => 1
 - client connects to create an HTTP/2 connection, weight => 6
