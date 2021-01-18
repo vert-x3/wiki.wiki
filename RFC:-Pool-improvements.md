@@ -25,6 +25,42 @@ The HTTP client pool has a few limitations that we need to circumvent:
 
 Not identified for now
 
+## Design
+
+### Connection weight
+
+Unlike traditional pools, the pool does not assume that all connections are equals.
+
+The main use case is creating a pool of HTTP/2 and HTTP/1 connections with mixed concurrency characteristics. A client that wants to establish and HTTP/2 connections to a server does not have the guarantee that the server supports this protocol: it will receive a response from the server whether the protocol will be HTTP/2 or HTTP/1 once the connection is created. Connection weight allows the client to establish an HTTP/2 connection and fallback to a HTTP/1 connection.
+
+The pool assigns each connection a weight, used to determine the maximum number of connections it can create. When a connection is created the initial weight is reserved and when the connection is established the weight can be corrected.
+
+### HTTP connection weight
+
+An HTTP client defines a different maximum values for HTTP/1 and HTTP/2, the pool max weight being the product of the HTTP/1 and HTTP/2 weights.
+
+- when the client creates a connection it provides the weight of the other protocols it wants to creates
+- when the client establish the connection it provides the weight of the other protocol that was actually created
+
+The pool can only create a connection when the sum of all connection weight is lesser than the max weight.
+
+Example with HTTP/1 max pool size = 5 and HTTP/2 max pool size = 1:
+
+- client connects to create an HTTP/2 connection, weight => 0
+- server establishes an HTTP/2 connections
+
+- client connects to create an HTTP/2 connection, weight => 0
+- server establishes an HTTP/2 connections, weight => 1
+- client connects to create an HTTP/2 connection, weight => 6
+- server establishes an HTTP/2 connections, weight => 2
+- ...
+
+### Connection capacity
+
+
+
+
+
 ## Implementation
 
 WIP https://github.com/eclipse-vertx/vert.x/pull/3731
