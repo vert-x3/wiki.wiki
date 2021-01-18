@@ -58,9 +58,12 @@ When the server downgrades to HTTP/1:
 
 ### Connection capacity
 
+In addition of weight, each connection maintains a capacity which is the number of times it can be borrowed from the pool.
 
+This is used by connections that supports pipelining and multiplexing.
 
-
+- an HTTP/1 connection with a pipelining limit can define this value as connection capacity
+- an HTTP/2 connection uses the connection max concurrency as connection capacity
 
 ## Implementation
 
