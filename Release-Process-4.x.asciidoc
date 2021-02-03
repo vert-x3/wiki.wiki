@@ -3,35 +3,11 @@ _This page presents the Vert.x Stack release process. It's presented as an order
 
 ## Prerequisites
 
-### Stack
-
-* Decide which component are going to be released and be part of the stack
-* For every new components:
-
-  1. Add them to the corresponding stack in https://github.com/vert-x3/vertx-stack/tree/master/stack-dist
-  2. If they have a manual, add it to https://github.com/vert-x3/vertx-stack/tree/master/stack-docs
-  3. Add it to https://github.com/vert-x3/vertx-stack/blob/master/stack-depchain/pom.xml and https://github.com/vert-x3/vertx-dependencies/blob/master/pom.xml if needed
-
-Be sure that everything need to be pushed before doing anything else.
-
-### Examples
-
-----
-git clone https://github.com/cescoffier/vertx-examples-it.git
-cd vertx-examples-it
-mvn clean install --fail-at-end
-----
-
-Check the different report in `target/report-it` to see the failing examples.
-
-Also run the example on a windows machine (same command).
-
 ### Vert.x in Action examples
 
 Check that these compile:
 
 * 4.x.y https://github.com/jponge/vertx-in-action
-* 3.9.x https://github.com/jponge/qa-via-examples
 
 ### Technical requirements
 
@@ -75,29 +51,6 @@ mvn clean install -DskipTests
 ----
 mvn deploy -Psonatype-oss-release -Dgpg.passphrase="my pass phrase" -DskipTests
 ----
-
-### Deploy Scala stack
-
-----
-git clone git@github.com:vert-x3/vertx-lang-scala.git
-----
-
-change the project version
-
-----
-mvn versions:set -DnewVersion=${version}
-git add .
-git commit -m "Releasing ${version}"
-git tag ${version}
-----
-
-deploy it
-
-----
-mvn deploy -Psonatype-oss-release -Dgpg.passphrase="my pass phrase" -DskipTests
-----
-
-Now this is staged on Nexus
 
 ### Cut the release
 
@@ -154,73 +107,58 @@ Docker images need to be built and deployed to DockerHub.
 . Build it with `mvn clean install` (on Fedora and family you must disable selinux before or volume mounts will fail)
 . Go to the `stack-docker` sub-project
 . Login to Docker with `docker login`
-. Run `mvn clean install docker:push` (this will take a while...)
+. Run `mvn clean install`
+. Push docker images
+.. `docker push vertx/vertx4:$VERTX_VERSION`
+.. `docker push vertx/vertx4-exec:$VERTX_VERSION`
 . Check that everything is fine on https://hub.docker.com/u/vertx/
 
 Run:
 ```
-export VERTX_VERSION=3.4.0
-docker rmi -f vertx/vertx3-exec-alpine vertx/vertx3-exec-alpine:$VERTX_VERSION vertx/vertx3-exec vertx/vertx3-exec:$VERTX_VERSION vertx/vertx3 vertx/vertx3:$VERTX_VERSION vertx/vertx3-alpine vertx/vertx3-alpine:$VERTX_VERSION
+export VERTX_VERSION=4.0.1
+docker rmi -f vertx/vertx4-exec vertx/vertx4-exec:$VERTX_VERSION vertx/vertx4 vertx/vertx4:$VERTX_VERSION
 
-docker run -it vertx/vertx3 vertx version
+docker run -it vertx/vertx4 vertx version
 # Check version
-docker run -it vertx/vertx3-alpine vertx version
-# Check version
-docker run vertx/vertx3-exec-alpine version
-# Check version
-docker run vertx/vertx3-exec version
+docker run vertx/vertx4-exec version
 # Check version
 ```
 
 ## Homebrew
 
+The homebrew distribution for Vert.x 4 uses a custom TAP https://github.com/vertx-distrib/homebrew-tap 
+
+
 Check https://docs.brew.sh/Formula-Cookbook
-You need to have a fork of https://github.com/Homebrew/homebrew-core.
+You need to have a fork of https://github.com/vertx-distrib/homebrew-tap.
 
 ----
-brew update
-brew upgrade
-cd $(brew --repo homebrew/core)
-git checkout -b vertx-$VERSION # vertx-3.3.1
-open Formula/vert.x.rb
-# Set the location, filename and hash
-# Get these details from bintray.com
-open https://bintray.com/vertx/downloads/distribution/$VERSION
-# Save the file
-brew uninstall vert.x
-brew install --verbose --debug vert.x
-brew test --verbose vert.x
-# Check version manually
-brew audit --strict --online --verbose vert.x
+cd homebrew-tap
+
+# Compute SHA256
+curl -s -X GET https://repo1.maven.org/maven2/io/vertx/vertx-stack-manager/4.0.1/vertx-stack-manager-4.0.1-full.zip | shasum -a 256
+
+# Update the download URL and the SHA256
+code Formula/vertx4.rb
+
+# Commit and tag
+git add .
+git commit -m "Update to Vert.x 4.0.1"
+git tag 4.0.1
+git push origin master
+git push origin 4.0.1
+
+# Upgrade vertx version
+brew upgrade vertx
+
+# Check version
+vertx version
+
+# Test it
+brew test --verbose vertx4
 ----
 
-Then commit the modified file. Be careful, the commit message must follow the Homebrew convention (2 lines...):
-----
-vert.x 3.3.1
-Update the vert.x formula to 3.3.1.
-----
-
-Push the branch to your fork:
-
-----
-git push git@github.com:$(whoami)/homebrew-core.git vertx-$VERSION
-----
-
-And then open a PR. The PR message must check all the items (check you did them before). Keep the log message.
-The PR is going to be checked automatically, so monitor it.
-
-## Starter projects
-
-Update vert.x version in:
-
-* https://github.com/vert-x3/vertx-maven-starter
-* https://github.com/vert-x3/vertx-gradle-starter
-
-1. In both project, update the vert.x version
-2. `git add -A`
-3. `git commit -m "update vert.x version to $VERSION"`
-4. `git tag $VERSION`
-5. `git push origin master --tag`
+## Upgrade Vert.x Starter 
 
 * https://github.com/vert-x3/vertx-starter
 
