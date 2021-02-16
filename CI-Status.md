@@ -1,8 +1,6 @@
 # CI Status
 
-The dashboards
-
-## Master
+Vert.x master
 
 Project | Status
 ------- | ------
@@ -55,7 +53,7 @@ Project | Status
 [vertx-zookeeper](https://github.com/vert-x3/vertx-zookeeper) | [![vertx-stack](https://github.com/vert-x3/vertx-zookeeper/workflows/CI/badge.svg?branch=master)](https://github.com/vert-x3/vertx-zookeeper/actions)
 [vertx-stack](https://github.com/vert-x3/vertx-stack) | [![vertx-stack](https://github.com/vert-x3/vertx-stack/workflows/CI/badge.svg?branch=master)](https://github.com/vert-x3/vertx-stack/actions)
 
-## 3.9
+Vert.x 3.9
 
 Project | Status
 ------- | ------
