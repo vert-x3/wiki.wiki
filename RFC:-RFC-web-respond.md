@@ -15,6 +15,12 @@ It is a common best practice to return `201` as status code for successful `POST
 
 The question we need to still address is the case of `null`.  Should we override the default value of `204` no content (for these HTTP verbs too?)
 
+https://www.w3.org/Protocols/rfc2616/rfc2616-sec14.html#sec14.30
+
+Also states: The Location response-header field is used to redirect the recipient to a location other than the Request-URI for completion of the request or identification of a new resource. For 201 (Created) responses, the Location is that of the new resource which was created by the request.
+
+The question to address right now is, should we also add the `Location` header? or use the presence of `Location` header to assume that the user wants 201 as status code?
+
 #### Codec support
 
 Any non `String/Buffer` result will be assumed to be `JSON`, we should try to reuse the codec functionality used in `vertx-web-client` to perform custom content encoding. 
