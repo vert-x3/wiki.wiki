@@ -36,6 +36,8 @@
 * [[RFC:-Stream-pipe-API|Stream pipe API]]
 * [[RFC:-Service-Proxy-Protobuf-support|Service Proxy Protobuf support]] 
 * [[RFC:-Allow-any-kind-of-keystore-in-vert.x-core|Allow any kind of keystore in vert.x core]]
+* [[RFC:-RFC-web-respond|Define behavior for Vert.x Web respond]]
+
 
 == Technical notes ==
 
