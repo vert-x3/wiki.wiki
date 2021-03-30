@@ -39,3 +39,33 @@ In this case, the codec would be responsible to provide the header `Content-Type
 
 1. We either assume that `stream`s are opaque and just pipe without setting any specific content-type
 2. We need to build on top of the previous item (`CODEC`s)
+
+#### Future composition
+
+A less intrusive alternative would be to recommend user to use `Future.compose()` to address any deviations from the default behavior, for example, a user wishing to have the custom 201 status code would:
+
+```java
+ctx.respond(ctx -> 
+  db
+    .findProductById(ctx.get("productId"))
+    .compose(prod -> {
+      ctx.response().setStatusCode(201);
+      return Future.succeededFuture(prod);
+    }));
+```
+
+The same can be said about `codec` support:
+
+```java
+ctx.respond(ctx -> 
+  db
+    .findProductById(ctx.get("productId"))
+    .compose(this::convertToXML));
+
+// ...
+
+public Future<Buffer> convertToXML(Object product) {
+  // ... conversion
+  return Future.succeededFuture(buffer);
+}
+```
