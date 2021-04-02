@@ -42,7 +42,7 @@ In this case, the codec would be responsible to provide the header `Content-Type
 
 #### Future composition
 
-A less intrusive alternative would be to recommend user to use `Future.compose()` to address any deviations from the default behavior, for example, a user wishing to have the custom 201 status code would:
+~A less intrusive alternative would be to recommend user to use `Future.compose()` to address any deviations from the default behavior, for example, a user wishing to have the custom 201 status code would:~
 
 ```java
 ctx.respond(ctx -> 
@@ -54,17 +54,28 @@ ctx.respond(ctx ->
     }));
 ```
 
+As suggested by @tsegismont a better approach is to use the `onSuccess` handler which is executed before the future is returned:
+
+```java
+ctx.respond(ctx -> 
+  db
+    .findProductById(ctx.get("productId"))
+    .onSuccess(prod -> ctx.response().setStatusCode(201)));
+```
+
+This approach also ensures that the end user doesn't need to remember to return the future again.
+
 The same can be said about `codec` support:
 
 ```java
 ctx.respond(ctx -> 
   db
     .findProductById(ctx.get("productId"))
-    .compose(this::convertToXML));
+    .map(this::convertToXML));
 
 // ...
 
-public Future<Buffer> convertToXML(Object product) {
+public <T> Future<Buffer> convertToXML(T source) {
   // ... conversion
   return Future.succeededFuture(buffer);
 }
