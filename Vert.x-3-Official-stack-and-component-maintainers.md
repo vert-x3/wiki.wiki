@@ -73,7 +73,7 @@ The project lead has the power to resolve disputes and determine direction if co
 * Camel bridge - Claus Ibsen
 * AMQP bridge - Robbie Gemmell
 * Proton - Robbie Gemmell
-* RabbitMQ Client - Pavel Drankov, Guillaume Charhon
+* RabbitMQ Client - Jim Talbot, Pavel Drankov, Guillaume Charhon
 * AMQP Client - Clement Escoffier
 
 ## Auth
