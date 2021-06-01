@@ -149,7 +149,7 @@ git push origin master
 git push origin 4.0.1
 
 # Upgrade vertx version
-brew upgrade vertx
+brew upgrade vertx4
 
 # Check version
 vertx version
