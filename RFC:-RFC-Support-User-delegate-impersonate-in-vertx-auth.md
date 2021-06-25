@@ -56,3 +56,7 @@ We currently have some PR that behaves somehow like this. There is a PR to add a
 ### U -> SVC RBAC
 
 Let's say I have admin permissions but I do not want to have them on my token doing my daily work. (Am I thinking wrong here? Is it OK to have the Admin in Roles, but the API/Application requests a re-authentication when trying to do an admin task?) Is it possible to get an Admin token after re-authenticate and that token expires soon? (I guess this might be an issue if one is not done with all admin task but he token is not valid any more, or should that be handle in the session?)
+
+### U -> U
+
+There is a flow for this too. User-Managed Access (UMA) 2.0: https://justinsecurity.medium.com/uma-2-0-437c293c3283 Where Alice (user) grants permission access to Bob (coach/doctor/whatever) to some specific resources.
