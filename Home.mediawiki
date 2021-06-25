@@ -37,7 +37,7 @@
 * [[RFC:-Service-Proxy-Protobuf-support|Service Proxy Protobuf support]] 
 * [[RFC:-Allow-any-kind-of-keystore-in-vert.x-core|Allow any kind of keystore in vert.x core]]
 * [[RFC:-RFC-web-respond|Define behavior for Vert.x Web respond]]
-* [[RFC: RFC Support User delegate impersonate in vertx auth]]
+* [[RFC:-RFC-Support-User-delegate-impersonate-in-vertx-auth|Support User delegate impersonate in vertx auth]]
 
 
 == Technical notes ==
