@@ -60,3 +60,10 @@ Let's say I have admin permissions but I do not want to have them on my token do
 ### U -> U
 
 There is a flow for this too. User-Managed Access (UMA) 2.0: https://justinsecurity.medium.com/uma-2-0-437c293c3283 Where Alice (user) grants permission access to Bob (coach/doctor/whatever) to some specific resources.
+
+## Actions
+
+A set of actions of what needs to be done:
+
+* regardless, when a user `impersonates/delegates` to a different identity, we **MUST** flag that on the user object, so later downstream dependencies (e.g.: `vertx-web`) can pick this flag and for example following OWASP: https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html#renew-the-session-id-after-any-privilege-level-change (Regenerate session ID on any privilege change).
+* `vertx-auth-oauth2`: The module requires a single `FLOW` to be set during configuration, it is clear that for many applications this is not how developers will use it and several flows can be used, which requires multiple configuration of the same provider for each flow. The configuration should change from **REQUIRED** to **RECOMMENDED**. Meaning that authentication requests can **OPTIONALLY** specify the desired flow. If the flow is defined in the `authenticate()` method, it takes precedence, if not present, it should pick the one from the provider configuration. If both are missing, then fail the authentication.
