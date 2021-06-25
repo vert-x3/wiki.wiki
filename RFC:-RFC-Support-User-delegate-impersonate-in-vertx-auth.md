@@ -39,4 +39,20 @@ U: User, SVC: Service; IMP: Impersonate, DG: Delegate
 * `U -> SVC IMP RBAC`: Logged in reading email. Want to do an Admin task. Adds credentials and gets admin access for a while. (Is this the same as Impersonation?)
 * `U -> U DG`: Does this exist? Can a User delegate to another user to do thing as the OBO flow?
 
+## Analysis
 
+### U -> SVC IMP
+
+This specific case is quite common, I've double checked how Spring does it. At its simplest, U is logged in. When there's a need to become someone else U1 (say for support), that HTTP request forces a HTTP Redirect to a well known endpoint, which internally, replaces U state, with U1 state and then the request redirects again to the initial call like if only U1 was known to the system.
+
+While this is very simple, I don't think we would need so many redirects dance, but the take-away is that even Spring assumes that impersonation is irreversible (by default), U becomes U1 and if there's a need to become U again, just logout and re-login. (From what I've seen using keycloak UI) this is also a common practice as Admin you can impersonate any user, change their password, but never go back to admin without a logout/login.
+
+### U -> SVC IMP RBAC
+
+We currently have some PR that behaves somehow like this. There is a PR to add a User.merge(User second) method. The idea is to allow merging the attributes and principal objects of a existing user. So U is permissions: [read] but needs to perform some admin task so it loads the Admin user with permissions: `[admin]` and does `u.merge(admin)` which ends up with:
+
+`permisions: [read, admin]`, now the user can perform all operations (and again it's irreversible). This PR is targetting the ChainAuth where for example we can have a chain of (HTTPBasic + 2FA) so the 1st check will create a basic user and the second will enhance it with checks against a second factor auth.
+
+### U -> SVC RBAC
+
+Let's say I have admin permissions but I do not want to have them on my token doing my daily work. (Am I thinking wrong here? Is it OK to have the Admin in Roles, but the API/Application requests a re-authentication when trying to do an admin task?) Is it possible to get an Admin token after re-authenticate and that token expires soon? (I guess this might be an issue if one is not done with all admin task but he token is not valid any more, or should that be handle in the session?)
