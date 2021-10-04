@@ -4,7 +4,7 @@ Vert.x EventBus codec manager resolves a body codec based on the type of the bod
 
 ## Proposal
 
-Modify the body codec resolution based on the type returned by `getClass()` to lookup the codec with the class or interface defined by the class or its parent class or implemented interfaces.
+Modify the body codec resolution based on the type returned by `getClass()` to lookup the codec with the class or interface defined by the class or its parent class.
 
 Resolution is performed after system codec resolution (e.g a codec for `Number` will not be used to encode `java.lang.Integer`)
 
@@ -12,6 +12,8 @@ Subclasses of system codecs are not allowed (e.g Buffer)
 
 ## Non goals
 
-- any kind of reification support (e.g `List<String>`)
+- any kind of reification support (e.g `Foo<String>`)
 - binding `java.lang.Object` is not accepted
+- resolution based on implemented interfaces rather than classes
+
 
