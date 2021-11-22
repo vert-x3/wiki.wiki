@@ -37,3 +37,8 @@ Benefits of this design:
 
 Consuming Vert.x APIs from a virtual thread requires to coordinate work with the asynchronous operation. As a context executes at most one task a time, resuming the virtual thread cannot be achieved from the virtual thread itself.
 
+#### Resources
+
+- https://github.com/eclipse-vertx/vert.x/tree/await-proto
+- https://github.com/vietj/vertx-loom/tree/loom-context-julien
+
