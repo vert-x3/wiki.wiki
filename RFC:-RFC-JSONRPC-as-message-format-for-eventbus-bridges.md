@@ -53,7 +53,7 @@ This type shall be used in the `params` field in the next examples:
 
 ```js
 // -->
-{jsonrpc: "2.0", method: "eventbusAddress", params: new Message(), id: "message-id"}
+{jsonrpc: "2.0", method: "eventbusAddress", params: aMessage, id: "message-id"}
 // <--
 {jsonrpc: "2.0", "result": aMessage, "id": "message-id"}
 // The reply address can be extracted from `aMessage.headers['X-Reply-Address']`
@@ -72,7 +72,7 @@ Broadcasts a message to all listeners on the given address:
 
 ```js
 // -->
-{jsonrpc: "2.0", method: "eventbusAddress", params: new Message()}
+{jsonrpc: "2.0", method: "eventbusAddress", params: aMessage}
 ```
 
 To signal the publishing intent, 2 things are required:
