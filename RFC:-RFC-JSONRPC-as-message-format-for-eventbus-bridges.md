@@ -40,9 +40,11 @@ For the JSON-RPC protocol, we should define a simple `Message` type.
 ```ts
 export interface Message {
   headers? : Map<String, String | List<String>>,
-  body?    : any,
+  body     : any,
 }
 ```
+
+**Headers**: For transports that can have own header processing (like HTTP) the headers can be omited from the `Message` and consumed from the transport directly. When the headers are defined in the message object, they will be the sole source of headers, no merging of headers is expected or required.
 
 This type shall be used in the `params` field in the next examples:
 
