@@ -178,6 +178,23 @@ Error handling would remain almost unmodified:
 {type: "err", message: "access_denied|address_required|unknown_address|unknown_type"}
 
 // JSON-RPC
-{error: {code: -32601, message: "access_denied|address_required|unknown_address|unknown_type"}, id: "uuid"}
+{
+  jsonrpc: "2.0",
+  error: {
+    code: -32601,
+    message: "access_denied|address_required|unknown_address|unknown_type"
+  },
+  id: "uuid"
+}
 // where id is used to correlate the source request, order is not relevant in jsonrpc
 ```
+
+The remaining JSON-RPC error codes are also supported:
+
+| code   | message          | meaning |
+| ------ | ---------------- | --------------- |
+| -32700 | Parse error      | Invalid JSON was received by the server. An error occurred on the server while parsing the JSON text. |
+| -32600 | Invalid Request  | The JSON sent is not a valid Request object. |
+| -32601 | Method not found | The method does not exist / is not available. |
+| -32602 | Invalid params   | Invalid method parameter(s). |
+| -32603 | Internal error   | Internal JSON-RPC error. |
