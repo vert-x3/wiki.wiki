@@ -56,16 +56,17 @@ The proposal is a fully backwards compatible (source code level) to the current 
 
 1. PLATFORM
 2. SECURITY_POLICY
-3. AUTHENTICATION
-4. AUTHORIZATION
-5. USER
+3. SESSION
+4. CORS
+5. REQUEST
+6. AUTHENTICATION
+7. AUTHORIZATION
+8. USER
 
 #### Platform
 
-Platform handlers are handlers that enhance the platform, for example:
+Platform handlers are handlers that enhance the platform, to perform analytics or metrics, for example:
 
-* BodyHandler
-* SessionHandler
 * LoggingHandler
 * TimeoutHandler
 * ...
@@ -85,7 +86,7 @@ Which means that code will remain source compatible.
 
 A Security Policy is mostly handlers that define HTTP security headers, while they could be mounted earlier, some may depend on a `Session` or `Body` so for safety they should be mounted after `Platform` ones. Examples:
 
-* CorsHandler
+* CSRFHandler
 * CSPHandler
 * HTSTHandler
 * ...
@@ -97,6 +98,20 @@ All these interfaces will extend a marker interface `SecurityPolicyHandler` whic
 public interface PlatformHandler extends Handler<RoutingContext> {
 }
 ```
+
+#### Session
+
+This is the regular `SessionHandler`. This is a high-priority handler, so it enforces to be mounted at a high order.
+
+#### CORS
+
+A Special security handler that depends on Session.
+
+#### Request
+
+This is the regular `BodyHandler`. This is a high-priority handler, so it enforces to be mounted at a high order.
+
+We shall mount it after the session (if present) to avoid expensive parsing when stateful applications fail to have a session. Or the session is not valid (when the CORS handler fails). 
 
 #### Authentication
 
@@ -118,6 +133,9 @@ In the `RouteState` we shall have the following extra code:
   enum Priority {
     PLATFORM,
     SECURITY_POLICY,
+    SESSION,
+    CORS,
+    REQUEST,
     AUTHENTICATION,
     AUTHORIZATION,
     USER
@@ -130,6 +148,10 @@ In the `RouteState` we shall have the following extra code:
     if (handler instanceof SecurityPolicyHandler) {
       return Priority.SECURITY_POLICY;
     }
+
+    // the next 3 entries (session, cors, request) should match explicit handlers
+    // Not sure if this is a good idea as users may have their own implementation
+
     if (handler instanceof AuthenticationHandler) {
       return Priority.AUTHENTICATION;
     }
