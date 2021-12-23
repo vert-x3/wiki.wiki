@@ -52,16 +52,15 @@ The mistake here is that `Authz` will always fail. Even though there is a `Sessi
 
 ### Definitions
 
-The proposal is a fully backwards compatible (source code level) to the current APIs. Currently, we have a large collection of handlers. We will classify these handlers in 4 groups:
+The proposal is a fully backwards compatible (source code level) to the current APIs. Currently, we have a large collection of handlers. We will classify these handlers in 7 groups:
 
 1. PLATFORM
 2. SECURITY_POLICY
 3. SESSION
-4. CORS
-5. REQUEST
-6. AUTHENTICATION
-7. AUTHORIZATION
-8. USER
+4. REQUEST
+5. AUTHENTICATION
+6. AUTHORIZATION
+7. USER
 
 #### Platform
 
@@ -86,7 +85,7 @@ Which means that code will remain source compatible.
 
 A Security Policy is mostly handlers that define HTTP security headers, while they could be mounted earlier, some may depend on a `Session` or `Body` so for safety they should be mounted after `Platform` ones. Examples:
 
-* CSRFHandler
+* CORSHandler
 * CSPHandler
 * HTSTHandler
 * ...
@@ -103,15 +102,20 @@ public interface PlatformHandler extends Handler<RoutingContext> {
 
 This is the regular `SessionHandler`. This is a high-priority handler, so it enforces to be mounted at a high order.
 
-#### CORS
-
-A Special security handler that depends on Session.
-
 #### Request
 
-This is the regular `BodyHandler`. This is a high-priority handler, so it enforces to be mounted at a high order.
+This is the regular `BodyHandler`. This is a high-priority handler, so it enforces to be mounted at a high order. It also covers other handlers that have dependencies on the ones above:
 
-We shall mount it after the session (if present) to avoid expensive parsing when stateful applications fail to have a session. Or the session is not valid (when the CORS handler fails). 
+* BodyHandler
+* CSRFHandler (depends on a session but it's irrelevant if mounted before or after BodyHandler)
+
+All these interfaces will extend a marker interface `SecurityPolicyHandler` which should look like:
+
+```java
+@VertxGen(concrete = false)
+public interface RequestHandler extends Handler<RoutingContext> {
+}
+```
 
 #### Authentication
 
@@ -134,7 +138,6 @@ In the `RouteState` we shall have the following extra code:
     PLATFORM,
     SECURITY_POLICY,
     SESSION,
-    CORS,
     REQUEST,
     AUTHENTICATION,
     AUTHORIZATION,
@@ -149,7 +152,7 @@ In the `RouteState` we shall have the following extra code:
       return Priority.SECURITY_POLICY;
     }
 
-    // the next 3 entries (session, cors, request) should match explicit handlers
+    // the next 2 entries (session, request) should match explicit handlers
     // Not sure if this is a good idea as users may have their own implementation
 
     if (handler instanceof AuthenticationHandler) {
