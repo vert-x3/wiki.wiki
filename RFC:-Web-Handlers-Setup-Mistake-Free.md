@@ -164,7 +164,7 @@ These are handlers that further enhance or validate the request. These are high-
 * BodyHandler
 * CSRFHandler (depends on a session, but it's irrelevant if mounted before or after BodyHandler)
 
-All these interfaces will extend a marker interface `SecurityPolicyHandler` which should look like:
+All these interfaces will extend a marker interface `RequestHandler` which should look like:
 
 ```java
 @VertxGen(concrete = false)
