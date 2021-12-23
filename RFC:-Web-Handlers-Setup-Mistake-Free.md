@@ -48,7 +48,7 @@ router.route()
 
 The mistake here is that `Authz` will always fail. Even though there is a `SessionHandler` that should keep the state, `Authz` requires a already present `User`. A user is populated by a `Authn` handler and persisted by the `SessionHandler`, however, we're trying to assert the `Authz` before a `Authn` set a user.
 
-## The proposal
+## The proposals
 
 ### Definitions
 
@@ -94,7 +94,7 @@ All these interfaces will extend a marker interface `SecurityPolicyHandler` whic
 
 ```java
 @VertxGen(concrete = false)
-public interface PlatformHandler extends Handler<RoutingContext> {
+public interface SecurityPolicyHandler extends Handler<RoutingContext> {
 }
 ```
 
@@ -102,12 +102,14 @@ public interface PlatformHandler extends Handler<RoutingContext> {
 
 This is the regular `SessionHandler`. This is a high-priority handler, so it enforces to be mounted at a high order.
 
+> NOTE: Should we rely on the builtin interface? This will block custom session handlers unless they also implement the `SessionHandler` interface
+
 #### Request
 
-This is the regular `BodyHandler`. This is a high-priority handler, so it enforces to be mounted at a high order. It also covers other handlers that have dependencies on the ones above:
+These are handlers that further enhance or validate the request. These are high-priority handlers, so we must enforce them to be mounted at a high order. It also covers other handlers that have dependencies on the ones above:
 
 * BodyHandler
-* CSRFHandler (depends on a session but it's irrelevant if mounted before or after BodyHandler)
+* CSRFHandler (depends on a session, but it's irrelevant if mounted before or after BodyHandler)
 
 All these interfaces will extend a marker interface `SecurityPolicyHandler` which should look like:
 
@@ -154,6 +156,12 @@ In the `RouteState` we shall have the following extra code:
 
     // the next 2 entries (session, request) should match explicit handlers
     // Not sure if this is a good idea as users may have their own implementation
+    if (handler instanceof SessionHandler) {
+      return Priority.SESSION;
+    }
+    if (handler instanceof RequestHandler) {
+      return Priority.REQUEST;
+    }
 
     if (handler instanceof AuthenticationHandler) {
       return Priority.AUTHENTICATION;
@@ -168,7 +176,7 @@ In the `RouteState` we shall have the following extra code:
 
 The choice of using instance of for these marker interfaces allows native image compilers to not miss any code due to reflection, plus the decision of using marker interfaces will reduce the area of reachable code during the static code analysis.
 
-During the addition of the handler to the route we should do:
+During the addition of the handler to the route, we should do:
 
 ```java
 int len = newState.contextHandlers.size();
@@ -185,7 +193,7 @@ if (len > 0) {
 }
 ```
 
-While it could be understandable to throw a `IllegalStateException` when the kind of handler being added isn't valid it would introduce a major behavior breaking change. To avoid this, I'm proposing to use `assert` which will allow developers to triage bugs at development / test time and will just `LOG` warnings at runtime.
+While it could be understandable to throw a `IllegalStateException` when the kind of handler being added isn't valid, it would introduce a major behavior breaking change. To avoid this, I'm proposing to use `assert` which will allow developers to triage bugs at development / test time and will just `LOG` warnings at runtime.
 
 ### Followup
 
