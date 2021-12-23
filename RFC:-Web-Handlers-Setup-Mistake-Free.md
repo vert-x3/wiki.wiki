@@ -99,7 +99,7 @@ This will also address a problem with routes shading each other. For example:
           .setupCallback(router.route("/callback"));
 ```
 
-This has a problem that due to the order this code is executed, the oauth2 handler is added to the router, and after it creates the callback route which is added **after** to the router. In order words, the callback is now behind the oauth2 handler which means that to reach it, the callback itself needs to be secure, which is not possible.
+This has a problem that due to the order this code is executed, the oauth2 handler is added to the router, and after it creates the callback route which is added **after** to the router. In other words, the callback is now behind the oauth2 handler which means that to reach it, the callback itself needs to be secure, which is not possible.
 
 ## The proposals
 
