@@ -25,13 +25,17 @@ Context can be duplicated sometimes when to model continuations (introduced in V
 
 Loom context is a combination between the event-loop context and the worker context:
 
-- a context defines a single virtual thread (similar to a worker context) that uses the event-loop as carrier thread
-- context duplication creates a new virtual thread preserving the context concurrency semantic thanks to the event-loop carrier thread
+- a context a single carrier thread
+- a context defines a single virtual thread (similar to a worker context)
+- context duplication creates a new virtual thread
 
 Benefits of this design:
 
 - use a synchronous model powered by virtual threads without the need to scale the server due like worker need to
 - provide a synchronous model that can suspend and resume
+- preserving the context concurrency semantic thanks to the single carrier thread
+
+NOTE: the context carrier thread might be the event-loop thread
 
 #### Suspending and resuming from Vert.x APIs
 
