@@ -19,6 +19,8 @@ NOTE: In this document _${version}_ denotes the release version, while _${newVer
 
 ## Maven Release Process
 
+NOTE : https://s01.oss.sonatype.org
+
 ### vert.x dependencies
 
 ----
