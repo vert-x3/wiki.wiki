@@ -23,10 +23,17 @@ A context implementation `io.vertx.core.Context` defines the execution of tasks,
 
 Context can be duplicated sometimes to model continuations (introduced in Vert.x 4 for the tracing feature), e.g when a new HTTP server request is created, the server context is duplicated in a lightweight clone of the original context. The current implementations do not change the task execution semantics which is fine for event-loop but could be a bonus for worker however this introduces races in the model.
 
-Loom context is a combination between the event-loop context and the worker context:
+Loom context can be seen as an hybrid of the event-loop and worker context
 
-- a single carrier thread for the context and its duplicates to ensure the state is accessed by a single carrier thread
-- a single virtual thread per duplicate so a single HTTP server instance remains concurrent when a virtual thread is suspended
+- context tasks are scheduled on a single carrier thread
+  - it ensure that a single task is executed at a time
+  - state access is achieved by a single platform thread
+- a task can _block_ the virtual thread using virtual thread suspend/resume
+- when a task is suspended, other tasks can be executed
+  - this is similar to an event-loop context task scheduling a callback on a future
+  - this is different from a worker context task that prevents this behavior (that would allow two concurrent tasks execution)
+
+This design uses a virtual thread pool for a context, backed by a single carrier thread.
 
 Benefits of this design:
 
