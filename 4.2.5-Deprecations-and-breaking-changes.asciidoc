@@ -4,7 +4,7 @@ NOTE: this Vert.x component is in _tech preview_ and this breaking change is don
 
 ### Wording improvements
 
-To improve wording `ProxyRequest#outboundRequest()` has been renamed to `ProxyRequest#proxiedRequest().
+To improve wording `ProxyRequest#outboundRequest()` has been renamed to `ProxyRequest#proxiedRequest()`.
 
 ### Body filtering
 
