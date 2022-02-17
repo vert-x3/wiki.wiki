@@ -1,0 +1,17 @@
+## Vertx HTTP Proxy
+
+NOTE: this Vert.x component is in _tech preview_ and this breaking change is done under this umbrella
+
+### Wording improvements
+
+To improve wording `ProxyRequest#outboundRequest()` has been renamed to `ProxyRequest#proxiedRequest().
+
+### Body filtering
+
+The `ProxyRequest#bodyFilter(filter)` and `ProxyResponse#bodyFilter(filter)` methods have been removed, users can simply set a new `Body` on the request or response to achieve it:
+
+```java
+Body body = filter(proxyResponse.getBody());
+
+proxyResponse.setBody(body);
+```
