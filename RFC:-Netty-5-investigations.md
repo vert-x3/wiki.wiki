@@ -24,6 +24,6 @@
 - Netty 5 release date: TBD
 - Netty 5 release strategy: components can be decoupled, e.g MQTT belongs to a different GitHub repository and we don't know whether they will be released together
 
+## Initial analysis
 
-
-
+The vertx-core migration sounds fairly complicated since there are many impacting changes. A bottom-up approach, starting from scratch and copying incrementally features seems a better approach
