@@ -21,7 +21,7 @@
 
 ## Netty 5 knowledge
 
-- Netty 5 release date
+- Netty 5 release date: TBD
 - Netty 5 release strategy: components can be decoupled, e.g MQTT belongs to a different GitHub repository and we don't know whether they will be released together
 
 
