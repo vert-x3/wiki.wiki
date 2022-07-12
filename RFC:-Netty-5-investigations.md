@@ -16,4 +16,5 @@
 
 ## Non goals
 
+- migrate Vert.x 4 to Netty 5
 - provide a production ready Vert.x based on Netty 5
