@@ -35,14 +35,6 @@ Loom context can be seen as an hybrid of the event-loop and worker context
 
 This design uses a virtual thread pool for a context, backed by a single carrier thread.
 
-Benefits of this design:
-
-- a synchronous programming model that can suspend and resume
-- no need to scale the server (unlike a worker context)
-- state is not shared in a non suspended block
-
-NOTE: the context carrier thread might be the event-loop thread
-
 #### Required changes in Vert.x
 
 The Loom context implementation requires a few changes in Vert.x

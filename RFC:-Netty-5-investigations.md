@@ -24,6 +24,22 @@
 - Netty 5 release date: TBD
 - Netty 5 release strategy: components can be decoupled, e.g MQTT belongs to a different GitHub repository and we don't know whether they will be released together
 
-## Initial analysis
+## Initial approach
 
 The vertx-core migration sounds fairly complicated since there are many impacting changes. A bottom-up approach, starting from scratch and copying incrementally features seems a better approach
+
+## Buffers
+
+Netty 5 has major and breaking change in the Buffer API and Buffer reference counting. This [document](https://github.com/netty/netty-incubator-buffer-api/blob/main/RATIONALE.adoc#capacity-and-max-capacity) gives an overview of the changes (some information are not accurate).
+
+### Buffer reuse
+
+The removal of buffer slices is the most impacting change on Vert.x Buffers, indeed it is not possible to have two Netty buffers pointing to the same memory region and thus a buffer has a unique pair of reader/writer offsets. Vert.x buffers are not referenced counted and can be reused multiple times for write operations relying on Netty buffer duplication (a slice) to achieve this.
+
+There are at least two approaches to maintain this behavior with Netty 5
+
+- a Netty buffer can be copied before write which can be expensive from both memory and CPU perspective. This pattern to achieve this in Netty 5 is the use of the new `makeReadOnly()` that should allow shallow copy operations (currently not implemented in Netty 5). It would be quite complicated to use this in Vert.x, since the Vert.x API does not distinguish mutable buffers.
+- a Vert.x specific Netty 5 buffer can be implemented with this behavior, this seem possible and Vert.x would rely on this.
+
+
+
