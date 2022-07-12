@@ -41,5 +41,12 @@ There are at least two approaches to maintain this behavior with Netty 5
 - a Netty buffer can be copied before write which can be expensive from both memory and CPU perspective. This pattern to achieve this in Netty 5 is the use of the new `makeReadOnly()` that should allow shallow copy operations (currently not implemented in Netty 5). It would be quite complicated to use this in Vert.x, since the Vert.x API does not distinguish mutable buffers.
 - a Vert.x specific Netty 5 buffer can be implemented with this behavior, this seem possible and Vert.x would rely on this.
 
+### Impacted API
 
+Some operations of the Vert.x Buffer API are not available anymore on Netty buffers
+
+- Endian accessors (e.g `getIntLE`): the document says to that order can be set of the buffer, but the API seem to be missing.
+- Vert.s buffer slices: Netty buffer slice is removed
+
+Adaptation will be done on a case by case basis.
 
