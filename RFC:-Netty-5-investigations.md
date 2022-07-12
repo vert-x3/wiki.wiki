@@ -18,3 +18,12 @@
 
 - migrate Vert.x 4 to Netty 5
 - provide a production ready Vert.x based on Netty 5
+
+## Netty 5 knowledge
+
+- Netty 5 release date
+- Netty 5 release strategy: components can be decoupled, e.g MQTT belongs to a different GitHub repository and we don't know whether they will be released together
+
+
+
+
