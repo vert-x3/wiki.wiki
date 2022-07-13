@@ -24,9 +24,20 @@
 - Netty 5 release date: TBD
 - Netty 5 release strategy: components can be decoupled, e.g MQTT belongs to a different GitHub repository and we don't know whether they will be released together
 
-## Initial approach
+## Prototype
 
-The vertx-core migration sounds fairly complicated since there are many impacting changes. A bottom-up approach, starting from scratch and copying incrementally features seems a better approach
+The vertx-core migration sounds fairly complicated since there are many impacting changes. A bottom-up approach, starting from scratch and copying incrementally features seems a better approach.
+
+Minimal changes to Vert.x core to ease rebase, reuse non Netty related constructs such as futures, etc...
+
+Scoped with the `io.vertx5` package name.
+
+- decouple `Context`,`Future`,`Promise` from Netty 4
+- Netty 5 buffer API backed new Vert.x `Buffer`
+- Netty 5 event-loop `Context`
+- basic TCP server/client
+
+Implementation can be found [at](https://github.com/eclipse-vertx/vert.x/pull/4438)
 
 ## Buffers
 
