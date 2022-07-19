@@ -47,10 +47,13 @@ Netty 5 has major and breaking change in the Buffer API and Buffer reference cou
 
 The removal of buffer slices is the most impacting change on Vert.x Buffers, indeed it is not possible to have two Netty buffers pointing to the same memory region and thus a buffer has a unique pair of reader/writer offsets. Vert.x buffers are not referenced counted and can be reused multiple times for write operations relying on Netty buffer duplication (a slice) to achieve this.
 
-There are at least two approaches to maintain this behavior with Netty 5
+We are experimenting three approaches to keep this behavior with Netty 5
 
-- a Netty buffer can be copied before write which can be expensive from both memory and CPU perspective. This pattern to achieve this in Netty 5 is the use of the new `makeReadOnly()` that should allow shallow copy operations (currently not implemented in Netty 5). It would be quite complicated to use this in Vert.x, since the Vert.x API does not distinguish mutable buffers.
-- a Vert.x specific Netty 5 buffer can be implemented with this behavior, this seem possible and Vert.x would rely on this.
+- a copy-on-read when the buffer is written to a channel
+- a copy-on-write when the buffer is mutated, which relies on the use of the new `makeReadOnly()` that allows shallow buffer copies. When a Vert.x buffer is written to a channel, it is made read-only, when this buffer is mutated again, the read-only data is copied
+- a shared Netty 5 buffer that shares data and makes shallow clones (i.e only copying the offsets and keep the same underlying `ByteBuffer`)
+
+We might also provide an implementation with buffer ownership.
 
 ### Impacted API
 
