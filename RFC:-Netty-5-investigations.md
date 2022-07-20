@@ -11,7 +11,8 @@
   - implementation
   - performance
 - migration
-  - estimate the time and cost to migrate to Netty 5
+  - estimate breaking changes
+  - overall cost
   - determine a migration strategy to Netty 5 of the Vert.x stack
 
 ## Non goals
