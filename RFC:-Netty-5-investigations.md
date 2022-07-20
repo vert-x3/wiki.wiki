@@ -20,6 +20,7 @@
 - migrate Vert.x 4 to Netty 5
 - provide a production ready Vert.x based on Netty 5
 - analyze all changing parts of Netty
+- investigate native build (GraalVM)
 
 ## Netty 5 knowledge
 
