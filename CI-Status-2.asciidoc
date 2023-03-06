@@ -1,7 +1,3 @@
 Test
 
-[![CI ee (5.x)](https://github.com/vietj/vertx-codegen/actions/workflows/ci-5.x.yml/badge.svg)](https://github.com/vietj/vertx-codegen/actions/workflows/ci-5.x.yml)
-4
-​
-
-
+image:https://github.com/eclipse-vertx/vertx-codegen/workflows/CI/badge.svg?branch=master["Build Status", link="https://github.com/eclipse-vertx/vertx-codegen/actions?query=workflow%3ACI"]
