@@ -2,14 +2,14 @@ Test
 
 [cols="1,1"]
 |===
-|image:https://github.com/vietj/vertx-codegen/actions/workflows/ci-5.x.yml/badge.svg["Build Status", link="https://github.com/vietj/vertx-codegen/actions/workflows/ci-5.x.yml"]
-|image:https://github.com/vietj/vertx-codegen/actions/workflows/ci-5.x.yml/badge.svg["Build Status", link="https://github.com/vietj/vertx-codegen/actions/workflows/ci-5.x.yml"]
+|vertx-codegen image:https://github.com/vietj/vertx-codegen/actions/workflows/ci-5.x.yml/badge.svg["Build Status", link="https://github.com/vietj/vertx-codegen/actions/workflows/ci-5.x.yml"]
+|vertx-codegen image:https://github.com/vietj/vertx-codegen/actions/workflows/ci-5.x.yml/badge.svg["Build Status", link="https://github.com/vietj/vertx-codegen/actions/workflows/ci-5.x.yml"]
 
-|image:https://github.com/vietj/vertx-codegen/actions/workflows/ci-5.x.yml/badge.svg["Build Status", link="https://github.com/vietj/vertx-codegen/actions/workflows/ci-5.x.yml"]
-|image:https://github.com/vietj/vertx-codegen/actions/workflows/ci-5.x.yml/badge.svg["Build Status", link="https://github.com/vietj/vertx-codegen/actions/workflows/ci-5.x.yml"]
+|vertx-codegen image:https://github.com/vietj/vertx-codegen/actions/workflows/ci-5.x.yml/badge.svg["Build Status", link="https://github.com/vietj/vertx-codegen/actions/workflows/ci-5.x.yml"]
+|vertx-codegen image:https://github.com/vietj/vertx-codegen/actions/workflows/ci-5.x.yml/badge.svg["Build Status", link="https://github.com/vietj/vertx-codegen/actions/workflows/ci-5.x.yml"]
 
-|image:https://github.com/vietj/vertx-codegen/actions/workflows/ci-5.x.yml/badge.svg["Build Status", link="https://github.com/vietj/vertx-codegen/actions/workflows/ci-5.x.yml"]
-|image:https://github.com/vietj/vertx-codegen/actions/workflows/ci-5.x.yml/badge.svg["Build Status", link="https://github.com/vietj/vertx-codegen/actions/workflows/ci-5.x.yml"]
+|vertx-codegen image:https://github.com/vietj/vertx-codegen/actions/workflows/ci-5.x.yml/badge.svg["Build Status", link="https://github.com/vietj/vertx-codegen/actions/workflows/ci-5.x.yml"]
+|vertx-codegen image:https://github.com/vietj/vertx-codegen/actions/workflows/ci-5.x.yml/badge.svg["Build Status", link="https://github.com/vietj/vertx-codegen/actions/workflows/ci-5.x.yml"]
 |=== 
 
 image:https://github.com/vietj/vertx-codegen/actions/workflows/ci-5.x.yml/badge.svg["Build Status", link="https://github.com/vietj/vertx-codegen/actions/workflows/ci-5.x.yml"]
