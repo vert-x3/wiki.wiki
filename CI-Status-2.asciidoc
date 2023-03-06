@@ -1,0 +1,3 @@
+Test
+
+https://github.com/vert-x3/vertx-codegen/workflows/CI/badge.svg?branch=master)](https://github.com/vert-x3/vertx-codegen/actions[vertx-codegen]
