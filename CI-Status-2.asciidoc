@@ -1,12 +1,7 @@
 Test
 
-[cols="1,1,1"]
-|===
-|vertx-codegen image:https://github.com/eclipse-vertx/vertx-codegen/actions/workflows/ci-5.x.yml/badge.svg["Build Status", link="https://github.com/eclipse-vertx/vertx-codegen/actions/workflows/ci-5.x.yml"]
-|vertx-codegen image:https://github.com/eclipse-vertx/vert.x/actions/workflows/ci-5.x.yml/badge.svg["Build Status", link="https://github.com/eclipse-vertx/vert.x/actions/workflows/ci-5.x.yml"]
-|vertx-codegen image:https://github.com/eclipse-vertx/vertx-sql-client/actions/workflows/ci-5.x.yml/badge.svg["Build Status", link="https://github.com/eclipse-vertx/vertx-sql-client/actions/workflows/ci-5.x.yml"]
-
-|vertx-codegen image:https://github.com/vert-x3/vertx-web/actions/workflows/ci-5.x.yml/badge.svg["Build Status", link="https://github.com/vert-x3/vertx-web/actions/workflows/ci-5.x.yml"]
-| -
-| -
-|=== 
+image:https://github.com/eclipse-vertx/vertx-codegen/actions/workflows/ci-5.x.yml/badge.svg["Build Status", link="https://github.com/eclipse-vertx/vertx-codegen/actions/workflows/ci-5.x.yml"]
+image:https://github.com/eclipse-vertx/vert.x/actions/workflows/ci-5.x.yml/badge.svg["Build Status", link="https://github.com/eclipse-vertx/vert.x/actions/workflows/ci-5.x.yml"]
+image:https://github.com/eclipse-vertx/vertx-sql-client/actions/workflows/ci-5.x.yml/badge.svg["Build Status", link="https://github.com/eclipse-vertx/vertx-sql-client/actions/workflows/ci-5.x.yml"]
+image:https://github.com/vert-x3/vertx-web/actions/workflows/ci-5.x.yml/badge.svg["Build Status", link="https://github.com/vert-x3/vertx-web/actions/workflows/ci-5.x.yml"]
+image:https://github.com/vert-x3/vertx-unit/actions/workflows/ci-5.x.yml/badge.svg["Build Status", link="https://github.com/vert-x3/vertx-unit/actions/workflows/ci-5.x.yml"]
