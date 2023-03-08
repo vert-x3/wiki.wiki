@@ -38,4 +38,5 @@ image:https://github.com/eclipse-vertx/vertx-uri-template/actions/workflows/ci-5
 image:https://github.com/eclipse-vertx/vertx-http-proxy/actions/workflows/ci-5.x.yml/badge.svg["Build Status", link="https://github.com/eclipse-vertx/vertx-http-proxy/actions/workflows/ci-5.x.yml"]
 image:https://github.com/vert-x3/vertx-config/actions/workflows/ci-5.x.yml/badge.svg["Build Status", link="https://github.com/vert-x3/vertx-config/actions/workflows/ci-5.x.yml"]
 image:https://github.com/vert-x3/vertx-io_uring-incubator/actions/workflows/ci-5.x.yml/badge.svg["Build Status", link="https://github.com/vert-x3/vertx-io_uring-incubator/actions/workflows/ci-5.x.yml"]
+image:https://github.com/vert-x3/vertx-rx/actions/workflows/ci-5.x.yml/badge.svg["Build Status", link="https://github.com/vert-x3/vertx-rx/actions/workflows/ci-5.x.yml"]
 
