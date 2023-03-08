@@ -43,4 +43,5 @@ image:https://github.com/vert-x3/vertx-lang-groovy/actions/workflows/ci-5.x.yml/
 image:https://github.com/vert-x3/vertx-lang-kotlin/actions/workflows/ci-5.x.yml/badge.svg["Build Status", link="https://github.com/vert-x3/vertx-lang-kotlin/actions/workflows/ci-5.x.yml"]
 image:https://github.com/vert-x3/vertx-hazelcast/actions/workflows/ci-5.x.yml/badge.svg["Build Status", link="https://github.com/vert-x3/vertx-hazelcast/actions/workflows/ci-5.x.yml"]
 image:https://github.com/vert-x3/vertx-infinispan/actions/workflows/ci-5.x.yml/badge.svg["Build Status", link="https://github.com/vert-x3/vertx-infinispan/actions/workflows/ci-5.x.yml"]
+image:https://github.com/vert-x3/vertx-ignite/actions/workflows/ci-5.x.yml/badge.svg["Build Status", link="https://github.com/vert-x3/vertx-ignite/actions/workflows/ci-5.x.yml"]
 
