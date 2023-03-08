@@ -6,3 +6,4 @@ image:https://github.com/vert-x3/vertx-unit/actions/workflows/ci-5.x.yml/badge.s
 image:https://github.com/eclipse-vertx/vertx-junit5/actions/workflows/ci-5.x.yml/badge.svg["Build Status", link="https://github.com/eclipse-vertx/vertx-junit5/actions/workflows/ci-5.x.yml"]
 image:https://github.com/vert-x3/vertx-reactive-streams/actions/workflows/ci-5.x.yml/badge.svg["Build Status", link="https://github.com/vert-x3/vertx-reactive-streams/actions/workflows/ci-5.x.yml"]
 image:https://github.com/vert-x3/vertx-dropwizard-metrics/actions/workflows/ci-5.x.yml/badge.svg["Build Status", link="https://github.com/vert-x3/vertx-dropwizard-metrics/actions/workflows/ci-5.x.yml"]
+image:https://github.com/vert-x3/vertx-micrometer-metrics/actions/workflows/ci-5.x.yml/badge.svg["Build Status", link="https://github.com/vert-x3/vertx-micrometer-metrics/actions/workflows/ci-5.x.yml"]
