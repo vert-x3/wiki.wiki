@@ -30,4 +30,5 @@ image:https://github.com/vert-x3/vertx-bridge-common/actions/workflows/ci-5.x.ym
 image:https://github.com/vert-x3/vertx-tcp-eventbus-bridge/actions/workflows/ci-5.x.yml/badge.svg["Build Status", link="https://github.com/vert-x3/vertx-tcp-eventbus-bridge/actions/workflows/ci-5.x.yml"]
 image:https://github.com/vert-x3/vertx-stomp/actions/workflows/ci-5.x.yml/badge.svg["Build Status", link="https://github.com/vert-x3/vertx-stomp/actions/workflows/ci-5.x.yml"]
 image:https://github.com/vert-x3/vertx-proton/actions/workflows/ci-5.x.yml/badge.svg["Build Status", link="https://github.com/vert-x3/vertx-proton/actions/workflows/ci-5.x.yml"]
+image:https://github.com/vert-x3/vertx-amqp-client/actions/workflows/ci-5.x.yml/badge.svg["Build Status", link="https://github.com/vert-x3/vertx-amqp-client/actions/workflows/ci-5.x.yml"]
 
