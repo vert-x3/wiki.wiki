@@ -16,4 +16,5 @@ image:https://github.com/vert-x3/vertx-sockjs-service-proxy/actions/workflows/ci
 image:https://github.com/vert-x3/vertx-service-discovery/actions/workflows/ci-5.x.yml/badge.svg["Build Status", link="https://github.com/vert-x3/vertx-service-discovery/actions/workflows/ci-5.x.yml"]
 image:https://github.com/vert-x3/vertx-grpc/actions/workflows/ci-5.x.yml/badge.svg["Build Status", link="https://github.com/vert-x3/vertx-grpc/actions/workflows/ci-5.x.yml"]
 image:https://github.com/vert-x3/vertx-mqtt/actions/workflows/ci-5.x.yml/badge.svg["Build Status", link="https://github.com/vert-x3/vertx-mqtt/actions/workflows/ci-5.x.yml"]
+image:https://github.com/vert-x3/vertx-auth/actions/workflows/ci-5.x.yml/badge.svg["Build Status", link="https://github.com/vert-x3/vertx-auth/actions/workflows/ci-5.x.yml"]
 
