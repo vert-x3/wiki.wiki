@@ -26,4 +26,5 @@ image:https://github.com/vert-x3/vertx-rabbitmq-client/actions/workflows/ci-5.x.
 image:https://github.com/vert-x3/vertx-kafka-client/actions/workflows/ci-5.x.yml/badge.svg["Build Status", link="https://github.com/vert-x3/vertx-kafka-client/actions/workflows/ci-5.x.yml"]
 image:https://github.com/vert-x3/vertx-consul-client/actions/workflows/ci-5.x.yml/badge.svg["Build Status", link="https://github.com/vert-x3/vertx-consul-client/actions/workflows/ci-5.x.yml"]
 image:https://github.com/vert-x3/vertx-cassandra-client/actions/workflows/ci-5.x.yml/badge.svg["Build Status", link="https://github.com/vert-x3/vertx-cassandra-client/actions/workflows/ci-5.x.yml"]
+image:https://github.com/vert-x3/vertx-bridge-common/actions/workflows/ci-5.x.yml/badge.svg["Build Status", link="https://github.com/vert-x3/vertx-bridge-common/actions/workflows/ci-5.x.yml"]
 
